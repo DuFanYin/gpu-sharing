@@ -1,0 +1,93 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 19.2,
+    "profile": 22.8,
+    "startup": 111.4,
+    "warm": 112.3,
+    "kv_tokens": 112.3,
+    "extended": 112.3,
+    "ready": 113.3
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.356233
+   ],
+   "profile": [
+    18.15
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.08,
+    0.46
+   ],
+   "warm": [
+    85.38,
+    0.07,
+    2.08,
+    2.08,
+    1.04,
+    1992.0,
+    17.51,
+    28.5
+   ],
+   "kv_tokens": [
+    127488.0
+   ],
+   "extended": [
+    1992.0,
+    17.51
+   ],
+   "ready": [],
+   "launch": 0.7,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "non_kv_used_gib": 8.85,
+   "proc_mib_ready": 1364.0,
+   "proc_mib_woken": 27690.0
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "seq",
+   "t": {
+    "load_done": 129.7
+   },
+   "errors": [
+    "AssertionError: Error in memory profiling. Initial free memory 67.24 GiB, current free memory 91.06 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init",
+    "AssertionError: Error in memory profiling. Initial free memory 67.24 GiB, current free memory 91.06 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.614239
+   ],
+   "launch": 113.9,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": 0.0
+  }
+ ],
+ "events": {
+  "t0": 1795055727.3272195,
+  "launch a": 1795055728.017564,
+  "ready a": 1795055840.7725606,
+  "launch b": 1795055841.243151,
+  "sleep a": 1795055858.331346,
+  "exit b": 1795055864.6158776,
+  "wake a http=200": 1795055864.9505355
+ },
+ "total_mib": 97887.0
+}

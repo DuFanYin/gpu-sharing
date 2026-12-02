@@ -1,0 +1,1 @@
+VLLM_BATCH_INVARIANT=1, NIXIE=0. All 80 requests match the baseline, 0 failed; concurrent phase 7.3 s (batch-invariant mode is slower). Log: `VLLM_USE_BREAKABLE_CUDAGRAPH=1` is turned on automatically.

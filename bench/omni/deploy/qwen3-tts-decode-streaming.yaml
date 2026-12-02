@@ -1,0 +1,6 @@
+# Qwen3-TTS's default deploy with the stateful streaming decoder on (StreamingCode2Wav, which captures one graph per frame length at load).
+base_config: /opt/vllm-omni/vllm_omni/deploy/qwen3_tts.yaml
+connectors:
+  connector_of_shared_memory:
+    extra:
+      decode_streaming: true

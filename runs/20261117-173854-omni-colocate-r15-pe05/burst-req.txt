@@ -1,0 +1,151 @@
+req P300r0p5-1u: 3.6s text 372 chars audio 1036230 bytes ttft 0.14 ttfa 0.27
+req P300r0p5-3u: 7.3s text 389 chars audio 1147635 bytes ttft 0.15 ttfa 0.69
+req P300r0p5-5b: 6.7s text 246 chars audio 751935 bytes ttft 0.74 ttfa 1.83
+req P300r0p5-6b: 5.2s text 229 chars audio 774975 bytes ttft 0.65 ttfa 0.96
+req P300r0p5-4t: 16.0s text 2140 chars audio 0 bytes ttft 0.41
+req P300r0p5-8u: 8.1s text 383 chars audio 1090035 bytes ttft 0.33 ttfa 0.53
+req P300r0p5-9t: 18.4s text 2154 chars audio 0 bytes ttft 0.43
+req P300r0p5-10t: 18.1s text 2176 chars audio 0 bytes ttft 0.44
+req P300r0p5-16b: 6.6s text 229 chars audio 644370 bytes ttft 0.79 ttfa 1.10
+req P300r0p5-13t: 16.9s text 2177 chars audio 0 bytes ttft 0.76
+req P300r0p5-17u: 8.9s text 397 chars audio 1228320 bytes ttft 0.45 ttfa 0.75
+req P300r0p5-18u: 7.6s text 419 chars audio 1128435 bytes ttft 0.58 ttfa 0.83
+req P300r0p5-24u: 11.6s text 421 chars audio 1086195 bytes ttft 0.89 ttfa 1.25
+req P300r0p5-26b: 8.8s text 239 chars audio 717375 bytes ttft 1.12 ttfa 1.50
+req P300r0p5-2u: 56.8s text 2376 chars audio 7409760 bytes ttft 0.19 ttfa 0.31
+req P300r0p5-27u: 11.6s text 354 chars audio 1032390 bytes ttft 0.46 ttfa 1.41
+req P300r0p5-23t: 21.1s text 2189 chars audio 0 bytes ttft 1.11
+req P300r0p5-29b: 8.1s text 229 chars audio 655890 bytes ttft 0.75 ttfa 1.19
+req P300r0p5-30b: 7.5s text 229 chars audio 686610 bytes ttft 0.90 ttfa 1.26
+req P300r0p5-7u: 58.5s text 2344 chars audio 7259955 bytes ttft 0.29 ttfa 0.45
+req P300r0p5-31u: 9.6s text 346 chars audio 1017030 bytes ttft 0.45 ttfa 0.93
+req P300r0p5-28t: 19.8s text 2132 chars audio 0 bytes ttft 0.87
+req P300r0p5-33u: 9.1s text 329 chars audio 1005510 bytes ttft 0.32 ttfa 0.57
+req P300r0p5-34u: 9.9s text 402 chars audio 1159155 bytes ttft 0.53 ttfa 0.81
+req P300r0p5-12u: 60.9s text 2412 chars audio 7129350 bytes ttft 0.45 ttfa 0.66
+req P300r0p5-36b: 6.8s text 229 chars audio 702015 bytes ttft 0.93 ttfa 1.24
+req P300r0p5-14u: 58.2s text 2347 chars audio 6887295 bytes ttft 0.40 ttfa 0.59
+req P300r0p5-11u: 62.5s text 2339 chars audio 7340640 bytes ttft 0.21 ttfa 0.73
+req P300r0p5-37b: 6.6s text 255 chars audio 744255 bytes ttft 0.92 ttfa 1.25
+req P300r0p5-40b: 6.7s text 255 chars audio 690495 bytes ttft 1.05 ttfa 1.62
+req P300r0p5-15u: 63.2s text 2435 chars audio 7651815 bytes ttft 0.52 ttfa 0.81
+req P300r0p5-35t: 20.4s text 2113 chars audio 0 bytes ttft 0.93
+req P300r0p5-39u: 10.9s text 398 chars audio 1090035 bytes ttft 0.60 ttfa 2.02
+req P300r0p5-41u: 10.5s text 372 chars audio 1036230 bytes ttft 1.07 ttfa 1.30
+req P300r0p5-20u: 57.6s text 2117 chars audio 6337905 bytes ttft 0.69 ttfa 1.47
+req P300r0p5-49b: 10.0s text 229 chars audio 686610 bytes ttft 1.89 ttfa 4.08
+req P300r0p5-21u: 62.2s text 2289 chars audio 6791250 bytes ttft 1.12 ttfa 1.38
+req P300r0p5-50b: 9.9s text 229 chars audio 690495 bytes ttft 1.23 ttfa 2.86
+req P300r0p5-19u: 64.4s text 2308 chars audio 7056345 bytes ttft 0.65 ttfa 0.89
+req P300r0p5-22u: 62.1s text 2311 chars audio 6779730 bytes ttft 0.49 ttfa 0.75
+req P300r0p5-51b: 11.0s text 229 chars audio 663570 bytes ttft 2.29 ttfa 2.76
+req P300r0p5-25u: 56.5s text 2048 chars audio 6295665 bytes ttft 0.38 ttfa 1.54
+req P300r0p5-54b: 11.9s text 255 chars audio 717375 bytes ttft 2.73 ttfa 3.12
+req P300r0p5-48u: 20.2s text 402 chars audio 1209120 bytes ttft 4.23 ttfa 6.42
+req P300r0p5-38t: 32.2s text 2163 chars audio 0 bytes ttft 0.91
+req P300r0p5-55b: 10.0s text 255 chars audio 682770 bytes ttft 0.92 ttfa 2.30
+req P300r0p5-56b: 9.7s text 247 chars audio 736575 bytes ttft 1.01 ttfa 1.42
+req P300r0p5-42t: 30.7s text 2220 chars audio 0 bytes ttft 1.64
+req P300r0p5-59b: 8.1s text 229 chars audio 717375 bytes ttft 0.92 ttfa 1.30
+req P300r0p5-47t: 31.2s text 2182 chars audio 0 bytes ttft 3.25
+req P300r0p5-60u: 8.6s text 344 chars audio 940185 bytes ttft 0.40 ttfa 0.65
+req P300r0p5-53t: 26.7s text 2117 chars audio 0 bytes ttft 2.32
+req P300r0p5-32u: 61.7s text 2245 chars audio 7275315 bytes ttft 0.37 ttfa 0.63
+req P300r0p5-64b: 6.5s text 255 chars audio 713535 bytes ttft 0.92 ttfa 1.24
+req P300r0p5-67b: 6.0s text 229 chars audio 632850 bytes ttft 0.90 ttfa 1.21
+req P300r0p5-70b: 8.1s text 247 chars audio 698175 bytes ttft 1.50 ttfa 1.87
+req P300r0p5-68u: 11.1s text 376 chars audio 982470 bytes ttft 0.35 ttfa 0.59
+req P300r0p5-62t: 24.1s text 2237 chars audio 0 bytes ttft 0.90
+req P300r0p5-63t: 23.4s text 2219 chars audio 0 bytes ttft 0.92
+req P300r0p5-71u: 10.8s text 361 chars audio 1051590 bytes ttft 1.70 ttfa 1.98
+req P300r0p5-72b: 10.7s text 229 chars audio 705855 bytes ttft 4.63 ttfa 5.01
+req P300r0p5-77b: 8.3s text 229 chars audio 694335 bytes ttft 1.67 ttfa 2.04
+req P300r0p5-74b: 14.7s text 255 chars audio 748095 bytes ttft 5.68 ttfa 6.09
+req P300r0p5-69t: 26.1s text 2192 chars audio 0 bytes ttft 0.91
+req P300r0p5-45u: 75.1s text 2268 chars audio 6737445 bytes ttft 5.80 ttfa 8.70
+req P300r0p5-43u: 77.1s text 2437 chars audio 7609575 bytes ttft 1.02 ttfa 1.32
+req P300r0p5-52u: 68.2s text 2309 chars audio 6725925 bytes ttft 1.38 ttfa 1.85
+req P300r0p5-44u: 80.5s text 2472 chars audio 7117785 bytes ttft 6.51 ttfa 8.82
+req P300r0p5-57u: 63.1s text 2205 chars audio 6695205 bytes ttft 0.39 ttfa 0.68
+req P300r0p5-85b: 7.3s text 229 chars audio 632850 bytes ttft 1.36 ttfa 1.72
+req P300r0p5-46u: 83.6s text 2412 chars audio 7671015 bytes ttft 5.95 ttfa 8.22
+req P300r0p5-58u: 66.0s text 2375 chars audio 7094745 bytes ttft 0.54 ttfa 0.82
+req P300r0p5-82u: 11.8s text 353 chars audio 1028550 bytes ttft 1.23 ttfa 2.91
+req P300r0p5-73t: 35.6s text 2166 chars audio 0 bytes ttft 4.94
+req P300r0p5-76t: 32.0s text 2197 chars audio 0 bytes ttft 2.33
+req P300r0p5-86u: 9.9s text 376 chars audio 1063110 bytes ttft 0.55 ttfa 0.82
+req P300r0p5-88b: 9.5s text 238 chars audio 705855 bytes ttft 1.73 ttfa 2.78
+req P300r0p5-61u: 64.8s text 2395 chars audio 7121625 bytes ttft 0.74 ttfa 1.08
+req P300r0p5-92b: 6.7s text 239 chars audio 713535 bytes ttft 0.94 ttfa 2.01
+req P300r0p5-65u: 63.3s text 2458 chars audio 7167750 bytes ttft 0.44 ttfa 0.69
+req P300r0p5-66u: 60.4s text 2173 chars audio 6756690 bytes ttft 0.87 ttfa 1.18
+req P300r0p5-97b: 8.2s text 239 chars audio 667410 bytes ttft 2.17 ttfa 2.53
+req P300r0p5-79t: 36.9s text 2168 chars audio 0 bytes ttft 0.95
+req P300r0p5-99b: 9.3s text 238 chars audio 702015 bytes ttft 3.17 ttfa 3.52
+req P300r0p5-80t: 39.3s text 2197 chars audio 0 bytes ttft 0.93
+req P300r0p5-81t: 39.0s text 2331 chars audio 0 bytes ttft 1.50
+req P300r0p5-83t: 37.6s text 2204 chars audio 0 bytes ttft 1.71
+req P300r0p5-101b: 8.6s text 229 chars audio 675090 bytes ttft 0.92 ttfa 1.55
+req P300r0p5-100u: 11.3s text 371 chars audio 1036230 bytes ttft 0.54 ttfa 0.80
+req P300r0p5-87t: 34.7s text 2225 chars audio 0 bytes ttft 0.97
+req P300r0p5-89t: 33.5s text 2169 chars audio 0 bytes ttft 1.46
+req P300r0p5-91t: 31.3s text 2172 chars audio 0 bytes ttft 0.96
+req P300r0p5-93t: 29.4s text 2212 chars audio 0 bytes ttft 1.25
+req P300r0p5-95t: 27.1s text 2144 chars audio 0 bytes ttft 0.92
+req P300r0p5-96t: 27.0s text 2293 chars audio 0 bytes ttft 2.43
+req P300r0p5-105u: 10.6s text 345 chars audio 982470 bytes ttft 0.92 ttfa 1.28
+req P300r0p5-75u: 70.8s text 2415 chars audio 7298355 bytes ttft 1.53 ttfa 1.95
+req P300r0p5-106u: 9.4s text 392 chars audio 1086195 bytes ttft 0.50 ttfa 0.79
+req P300r0p5-111b: 7.5s text 229 chars audio 644370 bytes ttft 1.05 ttfa 2.06
+req P300r0p5-110b: 8.6s text 247 chars audio 713535 bytes ttft 0.82 ttfa 1.97
+req P300r0p5-78u: 78.6s text 2339 chars audio 7440525 bytes ttft 0.84 ttfa 1.16
+req P300r0p5-112u: 9.1s text 362 chars audio 955545 bytes ttft 0.72 ttfa 1.05
+req P300r0p5-115b: 8.1s text 238 chars audio 748095 bytes ttft 0.92 ttfa 2.01
+req P300r0p5-113u: 13.9s text 447 chars audio 1255200 bytes ttft 0.48 ttfa 0.75
+req P300r0p5-117b: 9.9s text 229 chars audio 632850 bytes ttft 0.94 ttfa 2.56
+req P300r0p5-121b: 8.7s text 247 chars audio 713535 bytes ttft 1.80 ttfa 2.32
+req P300r0p5-108t: 26.2s text 2200 chars audio 0 bytes ttft 0.87
+req P300r0p5-109t: 25.6s text 2175 chars audio 0 bytes ttft 0.90
+req P300r0p5-94u: 61.1s text 2093 chars audio 5949885 bytes ttft 0.60 ttfa 0.89
+req P300r0p5-84u: 82.0s text 2365 chars audio 7252275 bytes ttft 2.07 ttfa 3.22
+req P300r0p5-120u: 11.4s text 360 chars audio 1032390 bytes ttft 1.83 ttfa 2.29
+req P300r0p5-90u: 73.2s text 2354 chars audio 6868095 bytes ttft 0.65 ttfa 0.91
+req P300r0p5-116t: 22.1s text 2183 chars audio 0 bytes ttft 1.55
+req P300r0p5-98u: 67.4s text 2387 chars audio 7098585 bytes ttft 1.28 ttfa 1.55
+req P300r0p5-104u: 58.5s text 2312 chars audio 6495435 bytes ttft 2.63 ttfa 2.94
+req P300r0p5-103u: 59.1s text 2378 chars audio 6714405 bytes ttft 1.03 ttfa 1.33
+req P300r0p5-102u: 64.0s text 2356 chars audio 7405920 bytes ttft 0.50 ttfa 0.75
+req P300r0p5-107u: 50.4s text 2011 chars audio 5853840 bytes ttft 0.39 ttfa 0.65
+req P300r0p5-122t: 22.4s text 2194 chars audio 0 bytes ttft 0.94
+req P300r0p5-128b: 11.1s text 255 chars audio 740415 bytes ttft 0.90 ttfa 2.32
+req P300r0p5-129b: 11.3s text 239 chars audio 728895 bytes ttft 1.61 ttfa 2.34
+req P300r0p5-133b: 11.2s text 247 chars audio 755775 bytes ttft 1.41 ttfa 2.43
+req P300r0p5-124t: 29.5s text 2148 chars audio 0 bytes ttft 0.89
+req P300r0p5-125t: 28.7s text 2220 chars audio 0 bytes ttft 0.91
+req P300r0p5-127t: 27.0s text 2199 chars audio 0 bytes ttft 0.91
+req P300r0p5-132u: 15.5s text 406 chars audio 1136115 bytes ttft 2.02 ttfa 3.04
+req P300r0p5-134u: 15.3s text 422 chars audio 1251360 bytes ttft 1.13 ttfa 1.74
+req P300r0p5-137u: 13.1s text 388 chars audio 1120755 bytes ttft 0.42 ttfa 0.70
+req P300r0p5-140b: 9.4s text 229 chars audio 698175 bytes ttft 0.96 ttfa 1.39
+req P300r0p5-141b: 8.5s text 247 chars audio 721215 bytes ttft 0.95 ttfa 1.34
+req P300r0p5-139u: 13.1s text 354 chars audio 1020870 bytes ttft 0.91 ttfa 1.35
+req P300r0p5-114u: 60.1s text 2336 chars audio 7056345 bytes ttft 0.54 ttfa 0.84
+req P300r0p5-136t: 21.0s text 2217 chars audio 0 bytes ttft 0.90
+req P300r0p5-143b: 7.3s text 247 chars audio 721215 bytes ttft 1.30 ttfa 1.65
+req P300r0p5-119u: 65.4s text 2379 chars audio 7559610 bytes ttft 0.76 ttfa 1.08
+req P300r0p5-118u: 67.0s text 2396 chars audio 7574970 bytes ttft 1.61 ttfa 2.55
+req P300r0p5-144t: 22.0s text 2126 chars audio 0 bytes ttft 0.89
+req P300r0p5-145t: 22.1s text 2183 chars audio 0 bytes ttft 0.92
+req P300r0p5-146t: 21.5s text 2197 chars audio 0 bytes ttft 0.92
+req P300r0p5-123u: 67.1s text 2389 chars audio 6998700 bytes ttft 0.80 ttfa 1.09
+req P300r0p5-149u: 16.4s text 389 chars audio 1082355 bytes ttft 7.20 ttfa 7.46
+req P300r0p5-126u: 65.9s text 2263 chars audio 7048665 bytes ttft 1.25 ttfa 1.58
+req P300r0p5-138u: 51.0s text 2122 chars audio 6299505 bytes ttft 0.53 ttfa 0.84
+req P300r0p5-130u: 59.5s text 2350 chars audio 6725925 bytes ttft 0.99 ttfa 1.30
+req P300r0p5-135u: 55.0s text 2370 chars audio 6579960 bytes ttft 0.67 ttfa 1.76
+req P300r0p5-148t: 24.1s text 2275 chars audio 0 bytes ttft 5.67
+req P300r0p5-150t: 23.3s text 2164 chars audio 0 bytes ttft 6.26
+req P300r0p5-151t: 21.5s text 2105 chars audio 0 bytes ttft 5.40
+req P300r0p5-131u: 60.8s text 2359 chars audio 7498125 bytes ttft 0.80 ttfa 2.78
+req P300r0p5-142u: 46.5s text 2269 chars audio 7163910 bytes ttft 0.75 ttfa 1.88
+req P300r0p5-147u: 44.7s text 2328 chars audio 6848895 bytes ttft 7.96 ttfa 8.25

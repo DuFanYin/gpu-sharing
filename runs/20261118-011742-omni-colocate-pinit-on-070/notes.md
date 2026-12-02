@@ -1,0 +1,1 @@
+# Fails to start: vllm serve does not accept --parallel-stage-init (OrchestratorArgs has the field and serve.py:1389 reads it, but the parser never registers the argument). This is the evidence that "the argument is not registered"; for the parallel start with the argument added locally, see `20261118-012010-omni-colocate-pinit-on-070b`.

@@ -1,0 +1,1 @@
+Upstream main 9a519c058 as is (L2 fix stashed). N=1, `--kv-cache-memory-bytes 2g --gpu-memory-utilization 0.92`: startup failed, `Free memory on device cuda:0 (21.25/95.01 GiB) on startup is less than desired GPU memory utilization (0.92, 87.41 GiB)`. Same finding as on 0.33.0.

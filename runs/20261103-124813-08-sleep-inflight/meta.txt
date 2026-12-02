@@ -1,0 +1,9 @@
+id: 20261103-124813-08-sleep-inflight
+script: bench/scripts/08-sleep-inflight.sh 
+env: 
+start: 2026-11-03T12:48:13+08:00
+repo: eebf583 main (src dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T12:48:58+08:00
+exit: 0

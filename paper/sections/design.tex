@@ -1,0 +1,172 @@
+\section{Design}
+\label{sec:design}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, text=ink,
+  stage/.style={fill=fillc, rounded corners=2pt, minimum width=2.05cm, minimum height=1.05cm, align=center, inner sep=2pt},
+  agent/.style={fill=cB600, text=white, rounded corners=1.5pt, font=\tiny\bfseries, inner sep=1.5pt, minimum width=0.9cm},
+  flow/.style={-{Stealth[length=3pt]}, ink2, line width=0.6pt}]
+\node[stage] (th) at (1.025,2.55) {\textbf{Thinker}\\[-1pt] {\tiny replayable}\\[6pt]};
+\node[stage] (ta) at (3.9,2.55) {\textbf{Talker}\\[-1pt] {\tiny\color{cOrange} non-replayable}\\[6pt]};
+\node[stage] (cw) at (6.775,2.55) {\textbf{Code2Wav}\\[-1pt] {\tiny no KV}\\[6pt]};
+\foreach \s in {th,ta,cw} {\node[agent] (ag\s) at ([yshift=0.2cm]\s.south) {agent};}
+\draw[flow] (th.east) -- node[above, font=\tiny, text=ink2]{text} (ta.west);
+\draw[flow] (ta.east) -- node[above, font=\tiny, text=ink2]{codes} (cw.west);
+\node[draw=ink2, line width=0.4pt, rounded corners=2pt, minimum width=7.8cm, minimum height=0.45cm, font=\tiny, text=ink] (ledger) at (3.9,1.25)
+  {shared ledger: committed, used, base, demand, priority of each stage};
+\foreach \s in {th,ta,cw} {\draw[{Stealth[length=2.5pt]}-{Stealth[length=2.5pt]}, ink2, line width=0.4pt] (ag\s.south) -- (ag\s.south |- ledger.north);}
+\begin{scope}[yshift=0.05cm]
+\fill[fillc!70!gridc] (0.000,0) rectangle (5.505,0.42); \node[font=\tiny, text=ink] at (2.753,0.21) {weights \SI{66}{GiB}};
+\fill[cB250] (5.535,0) rectangle (6.621,0.42); \node[font=\tiny, text=ink] at (6.078,0.21) {KV};
+\fill[fillc] (6.651,0) rectangle (7.401,0.42); \node[font=\tiny, text=ink2, anchor=north east] at (7.401,-0.02) {act./caches};
+\fill[cO150] (7.431,0) rectangle (7.770,0.42); \node[font=\tiny, text=ink2, anchor=south east] at (7.770,0.43) {graphs};
+\end{scope}
+\node[font=\tiny, text=ink2, anchor=north west] at (0,-0.02) {one GPU, $\approx$\SI{93}{GiB} usable};
+\end{tikzpicture}
+\Description{Three stage processes connected in a pipeline, each with an agent that reads and writes a shared ledger; below them, GPU memory divided into weights, KV chunks, activations and graph pools.}
+\caption{\sys{} overview. An agent inside each stage process resizes that stage's memory; agents coordinate only through a shared ledger. The bar shows how one GPU is used under the static split S3 (to scale).}
+\label{fig:overview}
+\end{figure}
+
+\sys{} adds an agent to every stage process (Fig.~\ref{fig:overview}). The
+agent owns its stage's KV pool and its other memory and acts only on its own
+process; agents coordinate through a shared ledger in which every stage
+publishes, every \SI{50}{ms}, its committed and used KV blocks, its base, its
+outstanding demand in bytes, and whether it is draining. There is no central
+coordinator and no change to how stages exchange data.
+
+\subsection{Elastic KV pools}
+
+vLLM allocates a stage's KV cache as one buffer at startup and slices it into
+per-layer K and V views; the block pool never changes size. \sys{} replaces
+the buffer with a CUDA virtual-memory reservation for the stage's maximum
+capacity and commits physical memory in \SI{8}{MiB} chunks. A pool of $n$
+blocks needs, in each per-layer segment, the chunks that cover its first $n$
+blocks; growing maps the missing chunks and appends new blocks to vLLM's free
+queue, and shrinking unmaps the chunks only blocks $\geq n'$ use. Chunked
+commit is what makes shrinking possible at all: vLLM's own extensible KV maps
+one handle per segment and can release nothing, while with \SI{32}{MiB}
+chunks a \SI{36.5}{GiB} pool shrinks to a quarter in \SI{0.1}{s}. At startup
+only the base is committed. vLLM's warmup touches blocks beyond it, so every
+uncommitted chunk is mapped to one shared \SI{8}{MiB} alias page, following
+kvcached~\cite{prism}. Newly mapped chunks are zeroed on a side stream so the
+running forward pass does not wait.
+
+Shrinking \emph{drains} the tail of the pool. Free blocks at or above the
+target index leave the free queue immediately; blocks in use are not returned
+to the queue when freed; once no block above the target is in use, the agent
+unmaps the chunks and truncates the pool. To keep the tail drainable, blocks
+above the base---borrowed ones---are moved to the end of the free queue and
+are allocated last. Draining waits for the requests that hold tail blocks;
+\S\ref{sec:squeeze} shortens that wait.
+
+\subsection{Bases: lend when idle, reclaim when needed}
+
+Every stage has a \emph{base} number of blocks, set to a static split's KV size (S3's in our evaluation).
+A stage that needs memory can reclaim up to its base from stages above
+theirs, so it is never worse off than under the static split for long; until
+then, memory a stage is not using serves the others. The policy, evaluated by
+each agent every tick, is:
+\begin{itemize}
+\item \textbf{Hungry.} A stage needs memory when its KV usage exceeds 85\% or
+when the request at the head of its waiting queue cannot be admitted for lack
+of free blocks; a queue caused by compute (e.g.\ many prefills) does not
+count, or the Thinker grows without bound and starves activations.
+\item \textbf{Grow.} A hungry stage grows by \SI{1}{GiB} if the GPU's free
+memory stays above a \SI{3}{GiB} headroom afterwards; otherwise it publishes a
+demand.
+\item \textbf{Lend.} A stage whose usage is below 30\% shrinks to cover the
+largest outstanding demand, keeping its used blocks, the reserve of its
+admission rule (\S\ref{sec:admission}) and a 25\% margin.
+\item \textbf{Return.} A stage above its base that has been idle for \SI{2}{s}
+shrinks back to its base.
+\item \textbf{Reclaim.} When a stage below its base demands memory, a stage
+above its base gives back what it can spare down to its base, keeping blocks
+in use. When the demand comes from a stage earlier in the priority order
+(Code2Wav, Talker, Thinker), the lender drains back to its base even if those
+blocks are in use (\S\ref{sec:squeeze}).
+\item \textbf{Cancel.} A lend or reclaim drain still pending \SI{1}{s} after
+it began is cancelled as soon as no stage has an outstanding demand, and its
+detached blocks rejoin the free queue.
+\end{itemize}
+A base is a claim, not a holding: a stage below its base grows back only when
+the GPU has spare memory and no one is waiting; holding it instead made an
+idle Talker refuse to lend while 52 Thinker requests waited.
+
+\subsection{Admission for stages that cannot replay}
+\label{sec:admission}
+
+vLLM admits a waiting request as soon as its next prefill chunk fits and
+preempts later if running requests outgrow the pool. On a non-replayable
+stage that policy converts every overcommit into a failure, and no headroom
+setting avoids it: requests admitted while the pool looks empty keep growing.
+\sys{} instead holds back admissions. For each running request $r$, admitted
+with $a_r$ tokens and now holding $n_r$, it reserves the blocks of its
+remaining expected growth, $\lceil \max(0,\, g - (n_r - a_r)) / B \rceil$,
+where $B$ is the block size and $g$ the expected growth (streamed input and
+generated tokens alike); a new request is admitted only if the free pool
+covers its own prefill plus $\lceil g/B \rceil$ on top of the sum over
+running requests. The check
+reuses vLLM's \texttt{reserved\_blocks} argument, which the scheduler already
+passes for asynchronous KV loads, so a request that does not fit simply stays
+in the waiting queue. Running requests always proceed, and a stage with no
+running request always admits, so admission cannot deadlock.
+
+The expected growth $g$ is learned: the largest number of tokens a finished
+request added after admission, decayed with a 30-minute half-life. For the
+Talker, a request is admitted with about 464 blocks and grows to about 590,
+so only a fifth of its footprint is uncertain. A short memory makes it
+fragile: a maximum over the last 32 requests expected 217 tokens of growth
+after a phase of short answers, for requests that then grew by about 2{,}100.
+A request that grows more than any before it can still be preempted.
+
+\subsection{Preemption-cost-aware reclaim}
+\label{sec:squeeze}
+
+Reclaiming from a busy stage waits for the requests that hold its borrowed
+tail blocks, which took 30--90\,s in our experiments. When the stage being
+drained can replay preemption (the Thinker), \sys{} uses the stage's own
+scheduler to move faster: during a priority reclaim it also withholds the free blocks
+below the target, for at most \SI{10}{s}. The stage's next allocation fails,
+and vLLM preempts its newest running request, which is also the one holding
+the most recently allocated, highest-numbered blocks. Preempted requests are
+recomputed later through vLLM's normal path, so no state is lost. In a
+controlled test on Qwen3-4B, a squeeze drained 74 in-use tail blocks in
+\SI{0.16}{s} by preempting 16 requests, and the outputs matched the unmodified
+engine token for token in batch-invariant mode. Non-replayable stages are
+never squeezed, which is also why the priority order puts Code2Wav and the
+Talker ahead of the Thinker: memory flows toward the stages that cannot
+recover from a shortage and is taken back from the one that can.
+
+\subsection{Memory beyond KV}
+
+\paragraph{Activations and allocator caches.} Instead of a per-stage
+activation reserve, \sys{} keeps one shared headroom of \SI{3}{GiB} on the
+GPU before any stage grows its KV. This covers the growth of the \emph{sum}
+of the stages' in-use tensors (1.2--\SI{1.4}{GiB} under S3, \SI{2.6}{GiB} in
+an elastic run; \S\ref{sec:background}) plus a margin; reserving each
+stage's own reserved-memory growth (\SI{8}{GiB} in total) left the Talker
+unable to borrow and brought preemption failures back.
+Allocator caches are trimmed (\texttt{empty\_cache}) only when another stage
+is actually short, and at most once every \SI{5}{s} per process: a trim can
+stall the stage (up to \SI{1.7}{s} on the Thinker) and the cache is usually
+re-allocated immediately.
+
+\paragraph{CUDA-graph pools.} Code2Wav's 25 CUDA graphs keep a private pool
+that \texttt{empty\_cache} cannot release, and its warmup leaves a cache
+that is never reused. Right after startup the agent
+drops the graphs once and re-captures them, which returns about
+\SI{3}{GiB} of warmup cache to the shared budget for the whole run. When Code2Wav has been idle for
+\SI{5}{s} and another stage is waiting for memory, its agent drops the graphs
+and their static tensors and empties the cache; decoding falls back to eager
+execution. As soon as the upstream Talker has a running request---audio is
+about to arrive---the agent re-captures the graphs, demanding memory at the
+highest priority if needed. The graphs themselves take \SI{1.5}{GiB};
+re-capturing them takes 0.4--\SI{1.0}{s}. The rest of the \SI{4.4}{GiB}
+that a first drop frees is cached eager activations from the warmup: after
+the startup re-capture Code2Wav holds \SI{2.2}{GiB} instead of
+\SI{5.3}{GiB}, and at most \SI{2.6}{GiB} for the rest of a run
+(\SI{3.1}{GiB} with idle releases). In our runs the idle release fires once,
+about \SI{2}{s} into the first text-only burst, frees \SI{1.5}{GiB} in
+20--\SI{110}{ms}, and the graphs come back with the next audio.

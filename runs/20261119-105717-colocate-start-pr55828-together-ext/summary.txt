@@ -1,0 +1,9 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.50      1     18     22    112    113      92.82     8.27   18.16    16.0    17.58    27.12  ready
+      ~ Other processes on cuda:0 changed their device memory usage by 4.13 GiB while this instance was loading and profiling
+b    Qwen3-0.6B       0.06    5.70      1     18     21    109    110      92.82     1.89    1.76   16.54     1.31     4.31  ready
+      ~ Other processes on cuda:0 changed their device memory usage by 12.79 GiB while this instance was loading and profiling
+c    Qwen3-0.6B       0.06    5.70      1     18     21    109    110      92.89     1.89    1.76    15.8     1.31     4.31  ready
+      ~ Other processes on cuda:0 changed their device memory usage by 14.96 GiB while this instance was loading and profiling
+events: launch b 0.6, launch a 0.6, launch c 0.6, ready b 110.2, ready c 111.2, ready a 113.2
+device used at ready: 35.77 GiB of 95.59

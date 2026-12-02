@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 17.1,
+    "profile": 32.2,
+    "startup": 112.0,
+    "warm": 114.9,
+    "kv_tokens": 114.9,
+    "extended": 114.9,
+    "ready": 115.8
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.283075
+   ],
+   "profile": [
+    18.15
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.08,
+    0.46
+   ],
+   "warm": [
+    85.38,
+    0.07,
+    2.08,
+    2.08,
+    1.04,
+    1992.0,
+    17.51,
+    28.5
+   ],
+   "kv_tokens": [
+    127488.0
+   ],
+   "extended": [
+    1992.0,
+    17.51
+   ],
+   "ready": [],
+   "launch": 0.3,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "non_kv_used_gib": 8.85,
+   "proc_mib_ready": 1364.0,
+   "proc_mib_woken": 27690.0
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "115",
+   "t": {
+    "load_done": 133.5,
+    "profile": 136.5,
+    "startup": 218.3,
+    "warm": 221.3,
+    "kv_tokens": 221.3,
+    "extended": 221.3,
+    "ready": 222.3
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.630432
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    67.24,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.31
+   ],
+   "warm": [
+    90.59,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    258.0,
+    1.76,
+    5.7
+   ],
+   "kv_tokens": [
+    16512.0
+   ],
+   "extended": [
+    258.0,
+    1.8
+   ],
+   "ready": [],
+   "launch": 117.6,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": -23.4,
+   "proc_mib_ready": 4922.0,
+   "proc_mib_woken": 4922.0
+  }
+ ],
+ "events": {
+  "t0": 1795055202.571238,
+  "launch a": 1795055202.8698728,
+  "ready a": 1795055318.5489542,
+  "launch b": 1795055320.132908,
+  "sleep a": 1795055358.9900496,
+  "ready b": 1795055424.9416754,
+  "wake a http=200": 1795055425.3734221
+ },
+ "total_mib": 97887.0
+}

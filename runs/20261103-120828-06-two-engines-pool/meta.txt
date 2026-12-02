@@ -1,0 +1,8 @@
+id: 20261103-120828-06-two-engines-pool
+script: scripts/06-two-engines-pool.sh 
+env: 
+start: 2026-11-03T12:08:28+08:00
+repo: none (dirty)
+nixie: eebf583 ours (dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB

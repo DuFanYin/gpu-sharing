@@ -1,0 +1,12 @@
+id: 20261119-103523-colocate-start-sleep-ref15-noext
+script: vllm-upstream/scripts/colocate-start.sh 
+env: GPU=3 INST=a:Qwen/Qwen3-4B:0.30:0 b:Qwen/Qwen3-0.6B:0.06:seq KV=noext LABEL=sleep-ref15-noext SLEEP=a:15 SLEEP_REF=b WAKE=1 
+start: 2026-11-19T10:35:23+08:00
+repo: ce91934 main (script dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 26690 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-19T10:38:10+08:00
+exit: 0

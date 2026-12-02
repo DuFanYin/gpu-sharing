@@ -1,0 +1,1 @@
+A starts first, B 70 s later (A is warming up). Extensible KV: B's profiling is fine (1.76 GiB), but its post-warmup measurement comes at 161 s, and A has already grown 17.6 GiB of KV at 101 s → B non_kv 17.14 GiB → No available memory (…CUDA graphs and warmup…), a failure point new in 0.34. A KV 14.77 GiB (B's memory counted into A, non_kv 11.64 vs 8.84).

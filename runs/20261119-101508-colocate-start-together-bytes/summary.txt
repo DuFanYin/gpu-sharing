@@ -1,0 +1,6 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.68      1     19      -      -    106          -        -       -       -        -    13.42  ready
+b    Qwen3-0.6B       0.06    5.74      1     18      -      -    106          -        -       -       -        -     6.82  ready
+c    Qwen3-0.6B       0.06    5.74      1     18      -      -    106          -        -       -       -        -     6.82  ready
+events: launch a 0.7, launch c 0.7, launch b 0.8, ready a 106.3, ready c 106.3, ready b 106.3
+device used at ready: 27.07 GiB of 95.59

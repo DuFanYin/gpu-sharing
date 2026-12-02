@@ -1,0 +1,1 @@
+With the vLLM #55828 (per-process accounting) patch ported to v0.34.0 (local:vllm-upstream/patches/pr55828-v0.34.0, not in this repo; 5 files mounted read-only). Extensible KV off, A sleeps at B start +15 s (AssertionError on main): B ready, KV 1.45 GiB = baseline; A wakes normally.

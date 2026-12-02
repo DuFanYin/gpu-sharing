@@ -1,0 +1,352 @@
+req a48-10a: 77.1s text 2043 chars audio 5993174 bytes
+req a48-12a: 78.5s text 2198 chars audio 6142934 bytes
+req a48-1a: 78.6s text 2043 chars audio 6150614 bytes
+req a48-8a: 80.6s text 2043 chars audio 6346454 bytes
+req a48-9a: 80.9s text 2043 chars audio 6369494 bytes
+req a48-2a: 82.1s text 2043 chars audio 6496214 bytes
+req a48-19a: 82.4s text 2198 chars audio 6534614 bytes
+req a48-29a: 83.0s text 2241 chars audio 6573014 bytes
+req a48-41a: 83.1s text 2241 chars audio 6569174 bytes
+req a48-37a: 83.2s text 2241 chars audio 6584534 bytes
+req a48-39a: 83.8s text 2241 chars audio 6642134 bytes
+req a48-11a: 84.1s text 2043 chars audio 6703574 bytes
+req a48-18a: 85.1s text 2371 chars audio 6803414 bytes
+req a48-45a: 85.1s text 2415 chars audio 6776534 bytes
+req a48-38a: 86.5s text 2241 chars audio 6933974 bytes
+req a48-20a: 86.7s text 2371 chars audio 6972374 bytes
+req a48-35a: 86.7s text 2241 chars audio 6968534 bytes
+req a48-42a: 87.3s text 2241 chars audio 7029974 bytes
+req a48-6a: 87.3s text 2371 chars audio 7045334 bytes
+req a48-32a: 87.6s text 2241 chars audio 7049174 bytes
+req a48-40a: 87.6s text 2241 chars audio 7045334 bytes
+req a48-3a: 87.6s text 2371 chars audio 7091414 bytes
+req a48-15a: 87.6s text 2371 chars audio 7079894 bytes
+req a48-31a: 87.7s text 2241 chars audio 7102934 bytes
+req a48-36a: 88.3s text 2415 chars audio 7202774 bytes
+req a48-24a: 88.5s text 2371 chars audio 7229654 bytes
+req a48-27a: 88.6s text 2371 chars audio 7248854 bytes
+req a48-48a: 88.6s text 2415 chars audio 7218134 bytes
+req a48-21a: 88.9s text 2371 chars audio 7310294 bytes
+req a48-22a: 88.9s text 2371 chars audio 7314134 bytes
+req a48-17a: 89.6s text 2371 chars audio 7444694 bytes
+req a48-4a: 89.7s text 2371 chars audio 7475414 bytes
+req a48-44a: 89.9s text 2415 chars audio 7486934 bytes
+req a48-14a: 90.0s text 2371 chars audio 7525334 bytes
+req a48-26a: 90.1s text 2371 chars audio 7521494 bytes
+req a48-5a: 90.3s text 2198 chars audio 7605974 bytes
+req a48-25a: 90.8s text 2371 chars audio 7713494 bytes
+req a48-43a: 91.1s text 2415 chars audio 7771094 bytes
+req a48-34a: 91.3s text 2371 chars audio 7836374 bytes
+req a48-33a: 91.3s text 2415 chars audio 7832534 bytes
+req a48-30a: 91.6s text 2241 chars audio 7913174 bytes
+req a48-28a: 91.8s text 2371 chars audio 7974614 bytes
+req a48-13a: 91.9s text 2371 chars audio 8009174 bytes
+req a48-46a: 92.2s text 2415 chars audio 8085974 bytes
+req a48-16a: 92.4s text 2371 chars audio 8139734 bytes
+req a48-47a: 92.4s text 2415 chars audio 8120534 bytes
+req a48-23a: 92.6s text 2371 chars audio 8193494 bytes
+req a48-7a: 92.8s text 2345 chars audio 8258774 bytes
+req a64-10a: 87.8s text 2226 chars audio 5904854 bytes
+req a64-54a: 91.5s text 2214 chars audio 6192854 bytes
+req a64-2a: 92.4s text 2103 chars audio 6292694 bytes
+req a64-64a: 92.9s text 2214 chars audio 6292694 bytes
+req a64-55a: 93.4s text 2214 chars audio 6319574 bytes
+req a64-3a: 93.9s text 2103 chars audio 6392534 bytes
+req a64-17a: 94.3s text 2103 chars audio 6419414 bytes
+req a64-16a: 95.1s text 2103 chars audio 6480854 bytes
+req a64-51a: 96.1s text 2214 chars audio 6542294 bytes
+req a64-5a: 96.4s text 2226 chars audio 6607574 bytes
+req a64-7a: 96.5s text 2226 chars audio 6622934 bytes
+req a64-22a: 96.7s text 2322 chars audio 6622934 bytes
+req a64-52a: 96.8s text 2214 chars audio 6603734 bytes
+req a64-8a: 97.2s text 2103 chars audio 6665174 bytes
+req a64-27a: 97.5s text 2425 chars audio 6695894 bytes
+req a64-15a: 97.6s text 2322 chars audio 6703574 bytes
+req a64-4a: 97.7s text 2226 chars audio 6722774 bytes
+req a64-50a: 98.4s text 2214 chars audio 6741974 bytes
+req a64-18a: 98.4s text 2322 chars audio 6765014 bytes
+req a64-45a: 98.4s text 2214 chars audio 6734294 bytes
+req a64-13a: 99.6s text 2103 chars audio 6914774 bytes
+req a64-6a: 99.7s text 2322 chars audio 6914774 bytes
+req a64-19a: 100.2s text 2425 chars audio 6949334 bytes
+req a64-57a: 100.3s text 2214 chars audio 6933974 bytes
+req a64-43a: 100.4s text 2425 chars audio 6953174 bytes
+req a64-40a: 100.4s text 2425 chars audio 6968534 bytes
+req a64-11a: 101.0s text 2103 chars audio 7022294 bytes
+req a64-46a: 101.0s text 2425 chars audio 6995414 bytes
+req a64-36a: 101.0s text 2425 chars audio 7010774 bytes
+req a64-21a: 101.1s text 2425 chars audio 7037654 bytes
+req a64-48a: 101.2s text 2214 chars audio 7033814 bytes
+req a64-12a: 101.4s text 2322 chars audio 7087574 bytes
+req a64-59a: 101.6s text 2214 chars audio 7056854 bytes
+req a64-53a: 101.6s text 2214 chars audio 7068374 bytes
+req a64-32a: 102.3s text 2425 chars audio 7191254 bytes
+req a64-58a: 102.6s text 2214 chars audio 7206614 bytes
+req a64-44a: 103.4s text 2425 chars audio 7310294 bytes
+req a64-23a: 103.4s text 2425 chars audio 7321814 bytes
+req a64-9a: 103.5s text 2322 chars audio 7344854 bytes
+req a64-41a: 103.5s text 2425 chars audio 7344854 bytes
+req a64-14a: 103.5s text 2322 chars audio 7360214 bytes
+req a64-1a: 103.6s text 2289 chars audio 7417814 bytes
+req a64-20a: 104.0s text 2322 chars audio 7471574 bytes
+req a64-24a: 104.1s text 2425 chars audio 7475414 bytes
+req a64-26a: 104.2s text 2425 chars audio 7490774 bytes
+req a64-30a: 104.5s text 2425 chars audio 7490774 bytes
+req a64-29a: 104.5s text 2425 chars audio 7490774 bytes
+req a64-28a: 104.5s text 2425 chars audio 7490774 bytes
+req a64-47a: 104.5s text 2425 chars audio 7502294 bytes
+req a64-33a: 105.0s text 2425 chars audio 7652054 bytes
+req a64-42a: 105.3s text 2425 chars audio 7698134 bytes
+req a64-39a: 105.3s text 2425 chars audio 7690454 bytes
+req a64-25a: 105.4s text 2425 chars audio 7759574 bytes
+req a64-31a: 105.6s text 2425 chars audio 7790294 bytes
+req a64-37a: 105.8s text 2425 chars audio 7828694 bytes
+req a64-35a: 106.0s text 2425 chars audio 7874774 bytes
+req a64-34a: 107.4s text 2425 chars audio 8231894 bytes
+req a64-38a: 108.9s text 2425 chars audio 8596694 bytes
+req a64-49a: 110.7s text 2214 chars audio 9053654 bytes
+req a64-63a: 123.7s text 2214 chars audio 6269654 bytes
+req a64-61a: 124.2s text 2214 chars audio 6388694 bytes
+req a64-62a: 124.4s text 2214 chars audio 6400214 bytes
+req a64-60a: 126.5s text 2214 chars audio 7183574 bytes
+req a64-56a: 126.8s text 2214 chars audio 7321814 bytes
+req b32-6b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b5ef99030b521d13', 'error_stage_id': 
+req b32-1b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b4f8be19c39683e3', 'error_stage_id': 
+req b32-5b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9451f571f194d003', 'error_stage_id': 
+req b32-2b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8905ccc5418fe0c7', 'error_stage_id': 
+req b32-9b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b7ab6d56256285ca', 'error_stage_id': 
+req b32-13b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8c526389422ef637', 'error_stage_id': 
+req b32-16b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b65fbf4638b393c', 'error_stage_id': 
+req b32-10b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-84bdd4093c1103c6', 'error_stage_id': 
+req b32-18b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b5a7456bf3431722', 'error_stage_id': 
+req b32-8b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b438e52b8dd60d89', 'error_stage_id': 
+req b32-19b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-85beffb6a0de2746', 'error_stage_id': 
+req b32-20b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-90b45f031b28c021', 'error_stage_id': 
+req b32-15b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-95272655433eb758', 'error_stage_id': 
+req b32-4b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b74f17a5998869f3', 'error_stage_id': 
+req b32-26b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a7dd076e2dddf93', 'error_stage_id': 
+req b32-24b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bf00edc96a0b7d69', 'error_stage_id': 
+req b32-23b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ab684cea1bf1712e', 'error_stage_id': 
+req b32-30b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-993a8884bd3f5daa', 'error_stage_id': 
+req b32-32b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a7fb8a4f77577b21', 'error_stage_id': 
+req b32-28b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b1a9a4947139f46f', 'error_stage_id': 
+req b32-31b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8767e053beeade18', 'error_stage_id': 
+req b32-21b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b4a9c68058b7a571', 'error_stage_id': 
+req b32-11b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-95a54a2766f6e543', 'error_stage_id': 
+req b32-3b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9e830c8cb62cca80', 'error_stage_id': 
+req b32-12b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-97955b168e050a64', 'error_stage_id': 
+req b32-7b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9119de3fab2ee3ac', 'error_stage_id': 
+req b32-29b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-93908edcdade6708', 'error_stage_id': 
+req b32-14b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b40a4d7081ff757', 'error_stage_id': 
+req b32-27b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bdb5c09a7a6b5f08', 'error_stage_id': 
+req b32-25b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9ce33dfec37a3016', 'error_stage_id': 
+req b32-17b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9a6362687214b93c', 'error_stage_id': 
+req b32-22b: 1.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fa0fd59a4db9dad', 'error_stage_id': 
+req b48-5b: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a7689c0999a05a63', 'error_stage_id': 
+req b48-6b: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-92f00c280990ae21', 'error_stage_id': 
+req b48-3b: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-88881cd1a185f7fc', 'error_stage_id': 
+req b48-2b: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-99a8afe5d138deda', 'error_stage_id': 
+req b48-1b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9df3172c4a70190c', 'error_stage_id': 
+req b48-7b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-982878e01e8dda53', 'error_stage_id': 
+req b48-13b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-83f1925469ffd07f', 'error_stage_id': 
+req b48-14b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b407b837ef28a121', 'error_stage_id': 
+req b48-12b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-96a1b14e3f41b35c', 'error_stage_id': 
+req b48-8b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9544b280b250e8d4', 'error_stage_id': 
+req b48-15b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-84a5d606c9a30d63', 'error_stage_id': 
+req b48-10b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b80bd631c306597c', 'error_stage_id': 
+req b48-9b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9faf15afb1aada40', 'error_stage_id': 
+req b48-18b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bb986351878a30c2', 'error_stage_id': 
+req b48-4b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-94a5bacbde160f00', 'error_stage_id': 
+req b48-16b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-837c65f239d9567f', 'error_stage_id': 
+req b48-19b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a7d6d064341462c3', 'error_stage_id': 
+req b48-23b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-afe486f719e73b6f', 'error_stage_id': 
+req b48-11b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-89fd3f4e5604973d', 'error_stage_id': 
+req b48-22b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-94cfabb03f8fa281', 'error_stage_id': 
+req b48-20b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-af69fac8a7a3ed92', 'error_stage_id': 
+req b48-17b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f61c3998ec565fe', 'error_stage_id': 
+req b48-24b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b5d1233afd329998', 'error_stage_id': 
+req b48-29b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b916a1f49cfd0384', 'error_stage_id': 
+req b48-27b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bf4c22d2d0849860', 'error_stage_id': 
+req b48-30b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-93f30ca6f96d4f67', 'error_stage_id': 
+req b48-31b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b6bb81729e143449', 'error_stage_id': 
+req b48-28b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a85fabcfb1fdcf8d', 'error_stage_id': 
+req b48-25b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9497ca465465f3b1', 'error_stage_id': 
+req b48-21b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bef3707a9cdff99f', 'error_stage_id': 
+req b48-26b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae39edcea54f9f15', 'error_stage_id': 
+req b48-33b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-96ba5d4e9fbfdc59', 'error_stage_id': 
+req b48-36b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a81e6dede37c4b6f', 'error_stage_id': 
+req b48-35b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-984a3a1f9f88d258', 'error_stage_id': 
+req b48-38b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8e2395081414ba5f', 'error_stage_id': 
+req b48-34b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-99ae27b83e03198e', 'error_stage_id': 
+req b48-32b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b001accabb4a7055', 'error_stage_id': 
+req b48-39b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fff42e915b09ef8', 'error_stage_id': 
+req b48-37b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-862a4c744bb65cdd', 'error_stage_id': 
+req b48-40b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a5cc29047dba7099', 'error_stage_id': 
+req b48-45b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a4a514c33874a0c7', 'error_stage_id': 
+req b48-44b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8619b0925df22531', 'error_stage_id': 
+req b48-46b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9d5639932787b050', 'error_stage_id': 
+req b48-43b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bfec1e8617ee3014', 'error_stage_id': 
+req b48-41b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b77ea25c824b9ed4', 'error_stage_id': 
+req b48-42b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b707cc29c7a25760', 'error_stage_id': 
+req b48-47b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bd414edeb765e05e', 'error_stage_id': 
+req b48-48b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-80e98ba31c01b330', 'error_stage_id': 
+req t32-5t: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a261394cf461da0', 'error_stage_id': 
+req t32-4t: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9bd3505ef328efc4', 'error_stage_id': 
+req t32-2t: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f8b7dbf44abe974', 'error_stage_id': 
+req t32-3t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a0e18ac05f4d40a2', 'error_stage_id': 
+req t32-7t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a02b3c2b29056ba7', 'error_stage_id': 
+req t32-9t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9ca3c537de28b961', 'error_stage_id': 
+req t32-13t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-96839f470ae13a48', 'error_stage_id': 
+req t32-8t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a45e7e7c5942b187', 'error_stage_id': 
+req t32-10t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-82199fc988e6242d', 'error_stage_id': 
+req t32-1t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f49cf3330a2aa21', 'error_stage_id': 
+req t32-11t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9e3e00c2d3a1e852', 'error_stage_id': 
+req t32-17t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ac49d9dbd8ee789d', 'error_stage_id': 
+req t32-12t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b32b9e98a53f4af6', 'error_stage_id': 
+req t32-20t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-92f80cffdcc9a5c7', 'error_stage_id': 
+req t32-14t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b6356e6c8ad5b2b', 'error_stage_id': 
+req t32-24t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a1f194529cea0efd', 'error_stage_id': 
+req t32-18t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-827134f1ad36ef66', 'error_stage_id': 
+req t32-19t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a8746b107a30f848', 'error_stage_id': 
+req t32-6t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b4eca323235a313a', 'error_stage_id': 
+req t32-22t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9d9f87fbb76015c8', 'error_stage_id': 
+req t32-21t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a444ce0bc94a5f36', 'error_stage_id': 
+req t32-16t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8204408d07ca8577', 'error_stage_id': 
+req t32-15t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a05bfd687e841079', 'error_stage_id': 
+req t32-23t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a1a21ea8eb9a38dd', 'error_stage_id': 
+req t32-26t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a1bd2c93e6a9301b', 'error_stage_id': 
+req t32-27t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9dace062deb88a0b', 'error_stage_id': 
+req t32-29t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b34130e1691b707f', 'error_stage_id': 
+req t32-32t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a24eb0aaea4af5f4', 'error_stage_id': 
+req t32-28t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b6698adff0c6776e', 'error_stage_id': 
+req t32-25t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a8bf5ce196df9e46', 'error_stage_id': 
+req t32-31t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9da029cc433a5210', 'error_stage_id': 
+req t32-30t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a5f3afc7b6c05af9', 'error_stage_id': 
+req t64-4t: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f16e91a17c9791a', 'error_stage_id': 
+req t64-6t: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9189f9ea250fac7d', 'error_stage_id': 
+req t64-2t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9bd3ee3a7b0bf47d', 'error_stage_id': 
+req t64-5t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bd298019b5a427bc', 'error_stage_id': 
+req t64-10t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a63cbe6d24aa2c9f', 'error_stage_id': 
+req t64-3t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8313aad8c03777df', 'error_stage_id': 
+req t64-11t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8195b4c26ddcd83a', 'error_stage_id': 
+req t64-1t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-920091144bd7163d', 'error_stage_id': 
+req t64-12t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b26d3b213d945ff5', 'error_stage_id': 
+req t64-9t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9c64b4b6e80f35e1', 'error_stage_id': 
+req t64-8t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-82bd0448392c423f', 'error_stage_id': 
+req t64-13t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a9e6f13e30b5da3b', 'error_stage_id': 
+req t64-15t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-83a9470b8a5b96ed', 'error_stage_id': 
+req t64-17t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a8e750b6ece84496', 'error_stage_id': 
+req t64-16t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a0181b5cc92e548e', 'error_stage_id': 
+req t64-7t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b9e47ab6effdfdb', 'error_stage_id': 
+req t64-20t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9af286ad8af129bd', 'error_stage_id': 
+req t64-18t: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-995923601aaf7ab5', 'error_stage_id': 
+req t64-19t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bcc54fcd0763a7db', 'error_stage_id': 
+req t64-14t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a01168feb5daf74f', 'error_stage_id': 
+req t64-24t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-af40a425868df2f7', 'error_stage_id': 
+req t64-22t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aa5ea0fb123ddf8a', 'error_stage_id': 
+req t64-28t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-97a9a42ffb53abb9', 'error_stage_id': 
+req t64-21t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b05fdc3eb47ff505', 'error_stage_id': 
+req t64-25t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9d159cdaff22f004', 'error_stage_id': 
+req t64-26t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8d92f588fd48bdb5', 'error_stage_id': 
+req t64-29t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fd02d4c14049331', 'error_stage_id': 
+req t64-36t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-96ed689523eef237', 'error_stage_id': 
+req t64-23t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-980170691aed9021', 'error_stage_id': 
+req t64-31t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-93834de2f25e068c', 'error_stage_id': 
+req t64-30t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-92d4f30785102026', 'error_stage_id': 
+req t64-33t: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bf93808eae46d3c7', 'error_stage_id': 
+req t64-34t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b0c9a85d93444ee3', 'error_stage_id': 
+req t64-35t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8ccf5969c7a51c55', 'error_stage_id': 
+req t64-32t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-88e873d7b2137816', 'error_stage_id': 
+req t64-38t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae2f173c24239069', 'error_stage_id': 
+req t64-37t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a8b22d8be413d755', 'error_stage_id': 
+req t64-27t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-97ae6c8f93a4144e', 'error_stage_id': 
+req t64-39t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a68d26343c81050d', 'error_stage_id': 
+req t64-42t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a09cba21ca2c954', 'error_stage_id': 
+req t64-45t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a241e0fe313791a4', 'error_stage_id': 
+req t64-40t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ad0950c62061c1b6', 'error_stage_id': 
+req t64-50t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a0b0f0b03e2edea5', 'error_stage_id': 
+req t64-44t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8256e8ed7eb1e1a9', 'error_stage_id': 
+req t64-43t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f12e4d9357cde2e', 'error_stage_id': 
+req t64-41t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b9d81d34c4f4c023', 'error_stage_id': 
+req t64-51t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fc9f713b353925a', 'error_stage_id': 
+req t64-49t: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8619c76747a4fff6', 'error_stage_id': 
+req t64-46t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9bd30012ba7acdc9', 'error_stage_id': 
+req t64-48t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b0ec32e62bdc4388', 'error_stage_id': 
+req t64-47t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b38313a1494dac10', 'error_stage_id': 
+req t64-52t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bd251cd742449b1c', 'error_stage_id': 
+req t64-54t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-92980da5d14dab55', 'error_stage_id': 
+req t64-57t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9f73c1b56dd15ac9', 'error_stage_id': 
+req t64-56t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-968622caefcfae73', 'error_stage_id': 
+req t64-53t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fa8ed0a33022ac3', 'error_stage_id': 
+req t64-55t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-accbe089414f6ec8', 'error_stage_id': 
+req t64-60t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9b12337e9e6abf3f', 'error_stage_id': 
+req t64-62t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-982f06087e5535d4', 'error_stage_id': 
+req t64-58t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9a2c05a833252520', 'error_stage_id': 
+req t64-59t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-99c11b465bc0413f', 'error_stage_id': 
+req t64-64t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b7fa69b32ce7a7c7', 'error_stage_id': 
+req t64-63t: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-acaa9cc0b59f0872', 'error_stage_id': 
+req t64-61t: 0.5s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9b4d725465e79feb', 'error_stage_id': 
+req m64-1a: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a0bbe45dfd0c56d', 'error_stage_id': 
+req m64-2b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-89c7a9a6c27dcab2', 'error_stage_id': 
+req m64-15a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bc97cda5cca6e23a', 'error_stage_id': 
+req m64-8b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a08662010424a7f', 'error_stage_id': 
+req m64-5a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aa473fcad9ac385d', 'error_stage_id': 
+req m64-3a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-902e05935534f4e7', 'error_stage_id': 
+req m64-7a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b7f44d1872c0f662', 'error_stage_id': 
+req m64-14b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ba3f464e0e41ecd4', 'error_stage_id': 
+req m64-4b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a988864440e51115', 'error_stage_id': 
+req m64-11a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-84fdba57224770fe', 'error_stage_id': 
+req m64-12b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a796477dbbf0ba05', 'error_stage_id': 
+req m64-9a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b93cedd66a98013b', 'error_stage_id': 
+req m64-13a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a6a57e7d25a924d1', 'error_stage_id': 
+req m64-6b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-888bdcfb630f3c17', 'error_stage_id': 
+req m64-10b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b5349bd614ce474', 'error_stage_id': 
+req m64-19a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bec4ba01da8938e9', 'error_stage_id': 
+req m64-20b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8ae1122cda02e4ab', 'error_stage_id': 
+req m64-16b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b22bd9cd6181a0ed', 'error_stage_id': 
+req m64-17a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b85ee23ecd4e19b7', 'error_stage_id': 
+req m64-21a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a8d31fd9062ed3d3', 'error_stage_id': 
+req m64-18b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aa13ad429deb09d3', 'error_stage_id': 
+req m64-22b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aea495f002904649', 'error_stage_id': 
+req m64-27a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bebd53eafba452d1', 'error_stage_id': 
+req m64-24b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8d2f55c0b11783fa', 'error_stage_id': 
+req m64-23a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9808ba9713fc609c', 'error_stage_id': 
+req m64-26b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-919bceaca9860bc2', 'error_stage_id': 
+req m64-25a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-af02d547ecfb7960', 'error_stage_id': 
+req m64-28b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a3f54bd0955a192', 'error_stage_id': 
+req m64-29a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8cf3676e304b20aa', 'error_stage_id': 
+req m64-31a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9843260e5a1029cc', 'error_stage_id': 
+req m64-35a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a906cf68c9a1595e', 'error_stage_id': 
+req m64-33a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8bcd8a43290bfd39', 'error_stage_id': 
+req m64-30b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8c3d2cf58da35717', 'error_stage_id': 
+req m64-32b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9315d153f774c365', 'error_stage_id': 
+req m64-39a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a07cf27f2db10c1e', 'error_stage_id': 
+req m64-34b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-98789c04ec3016db', 'error_stage_id': 
+req m64-36b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-905018d6d84281f8', 'error_stage_id': 
+req m64-37a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a4395eebe7eccc8', 'error_stage_id': 
+req m64-41a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fa374d3e50fe977', 'error_stage_id': 
+req m64-38b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ab5d592dcdc08541', 'error_stage_id': 
+req m64-45a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bce0c354cec2406c', 'error_stage_id': 
+req m64-46b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8bdc327765242049', 'error_stage_id': 
+req m64-42b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ad25e8cf5d51ffca', 'error_stage_id': 
+req m64-40b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a085391ad6de4d30', 'error_stage_id': 
+req m64-47a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a830a72bbfbb9240', 'error_stage_id': 
+req m64-49a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae28b7b7e7294585', 'error_stage_id': 
+req m64-52b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-87e128eda4d82d74', 'error_stage_id': 
+req m64-43a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae4ec2cac4d18264', 'error_stage_id': 
+req m64-48b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-913198bcc923a5db', 'error_stage_id': 
+req m64-51a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9982f4b8719f3095', 'error_stage_id': 
+req m64-44b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f64791921369e8f', 'error_stage_id': 
+req m64-55a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ac0d3981633825fe', 'error_stage_id': 
+req m64-53a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8f04ecaa69a85b09', 'error_stage_id': 
+req m64-54b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a6dc680a0b5d259f', 'error_stage_id': 
+req m64-59a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-adf0611074d8a695', 'error_stage_id': 
+req m64-50b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-be5389d5141dbcaa', 'error_stage_id': 
+req m64-56b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b3d111e8c6b98a34', 'error_stage_id': 
+req m64-60b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b0715ba70dbcc193', 'error_stage_id': 
+req m64-61a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9a1226a978baf663', 'error_stage_id': 
+req m64-63a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-919c2f9feb9214b9', 'error_stage_id': 
+req m64-62b: 0.5s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aaa7f1296c363700', 'error_stage_id': 
+req m64-57a: 0.5s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8101eb73d3d0ce10', 'error_stage_id': 
+req m64-58b: 0.5s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-918b039a8f557c4b', 'error_stage_id': 
+req m64-64b: 0.5s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b1965fb889f64fa2', 'error_stage_id': 

@@ -1,0 +1,1 @@
+Qwen3-4B (weights 7.56 GiB), KV 2g, util 0.15. Restart to ready 45.19 s (first time) / 26.11 / 28.13 s. Sleep L1 wake 0.22–0.23 s, sleep 2.47 s (first time) / 0.20 s; the first request after the round-1 L1 wake 0.556 s, the rest 0.222 s. Sleep L2 wake plus reload 0.77–0.82 s, sleep 0.04 s. Awake 12302 MiB, asleep 1998 MiB. CUDA graph 0.46 GiB.

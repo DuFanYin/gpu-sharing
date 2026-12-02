@@ -1,0 +1,1 @@
+TIER=warm (L1), same two models. Awake / RSS → parked: e0 11712 / 2707 → 1408 / 14091, e1 13098 / 3091 → 1466 / 17017 MiB. 3 rounds of rotation, all output correct. Parking the previous one e0 0.222–0.223, e1 0.191–0.194 s; restore e0 0.211–0.221, e1 0.246 s.

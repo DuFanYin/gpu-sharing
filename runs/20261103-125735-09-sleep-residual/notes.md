@@ -1,0 +1,1 @@
+`EAGER=1` (no CUDA graph capture), otherwise same as 125636. Process / torch allocated / reserved / outside torch (MiB): context only 676 / 0 / 2 / 674; awake 6168 / 3988 / 5732 / 436; asleep 980 (torch stats 3988 / 4456); still 980 after `empty_cache`; 4892 after wake. Output same as non-eager.

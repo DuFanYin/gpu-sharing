@@ -1,0 +1,9 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.50      1     19     24    115    116      94.30     8.27   18.15    8.85    17.51     1.33  ready
+b    Qwen3-0.6B       0.06    5.74    117    133      -      -      -          -        -       -       -        -        -  exit
+      ! AssertionError: Error in memory profiling. Initial free memory 67.24 GiB, current free memory 91.06 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init
+      ! AssertionError: Error in memory profiling. Initial free memory 67.24 GiB, current free memory 91.06 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+events: launch a 0.7, ready a 116.5, launch b 116.8, sleep a 132.1, exit b 139.3, wake a http=200 139.7
+after wake (GiB): a 27.04
+device used at ready: 1.36 GiB of 95.59

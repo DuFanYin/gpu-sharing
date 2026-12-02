@@ -1,0 +1,1 @@
+B 70 s later, extensible KV off: B fails at profiling (-0.70 GiB): A's CUDA graph capture and the like after B's snapshot are counted against B. The miscount is an order of magnitude smaller than with extensible KV, but B's share is small, so it fails anyway. A is normal (17.72).

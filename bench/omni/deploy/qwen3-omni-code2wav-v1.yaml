@@ -1,0 +1,5 @@
+# Qwen3-Omni's default deploy with only stage 2 (Code2Wav) on Model Runner V1: to see when Code2Wav's graphs are captured on V1's compile_or_warm_up_model path.
+base_config: /opt/vllm-omni/vllm_omni/deploy/qwen3_omni_moe.yaml
+stages:
+  - stage_id: 2
+    model_runner: v1

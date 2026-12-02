@@ -1,0 +1,1 @@
+Same config as 112542, warm cache. Same output, 32 tokens in 66.4 ms. init 7.56 s (compile 0.08 s), CUDA graph capture 2 s / 2 s, memory 0.24 / 0.12 GiB; KV cache 4.40 GiB. No processes left after cleanup.

@@ -1,0 +1,1 @@
+START=seq KV=util UTIL=0.06: three Qwen3-0.6B started one after another. All ready (24–26 s), each got 2.5 GiB of KV (23,392 tokens); the free memory read at startup was 21.25 / 15.75 / 10.24 GiB in turn. Requests normal.

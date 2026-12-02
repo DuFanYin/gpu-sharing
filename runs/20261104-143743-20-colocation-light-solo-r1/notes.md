@@ -1,0 +1,1 @@
+- Exit 143 comes from stop_samplers: gpm.py, stopped by SIGTERM, returns 143, which became the script's exit code. Both engines' measurements and summaries are complete (two `req ·` lines in output.txt). From 14:42 on, coloc.sh's stop_samplers returns 0; this changes only the exit code, not the measurement.

@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# Run one experiment. Run ID = <time>-<script name>[-LABEL].
+#   local/runs/<ID>/  all raw output (the script writes it into $OUT); read-only once the run ends, not committed.
+#   runs/<ID>/        the committed part: meta.txt (without host), notes.md, src.diff if not empty,
+#                     and the result files matched by runs/KEEP (one glob per line, relative to the run
+#                     directory, * can cross /); a single file over 1 MiB is not copied, only reported in the output.
+# Usage (tools/ on PATH): record <script>.sh [args...]
+set -uo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+script=$(realpath "$1"); shift
+case "$script" in "$root"/*/*) ;; *) echo "script is not inside a subdirectory of the repo: $script"; exit 2;; esac
+name=$(basename "$script" .sh)
+id="$(date +%Y%m%d-%H%M%S)-$name${LABEL:+-$LABEL}"   # LABEL: optional suffix (the cell name in a matrix)
+out="$root/local/runs/$id"
+keep_dir="$root/runs/$id"
+mkdir -p "$out" "$keep_dir"
+# Run the copy in the run directory (together with lib/): editing the source during a run does not affect it
+# (bash reads the script by offset as it executes), and the run directory keeps exactly the code that ran.
+cp "$script" "$out/script.sh"
+cp -r "$(dirname "$script")/lib" "$out/lib"
+
+{
+  echo "id: $id"
+  echo "script: ${script#$root/} $*"
+  echo "env: $(env | grep -E '^(MODEL|MODELS|KV_BYTES|UTIL|DEVICE_LIMIT|POOL|REPEAT|ROUNDS|LEVEL|OFFLOAD_GRAPH|EAGER|MODES|TIER|N|START|KV|CYCLES|ORDERS|MODEL_A|MODEL_B|LOAD|SAMPLES|NIXIE|CONC|REQS|VLLM_BATCH_INVARIANT|VLLM_BIN|ARM|MEAS|MEAS_[0-9]|BG|MPS|MPS_PCT_[0-9]|MPS_SM|NSYS|NSYS_DELAY|TIMESLICE|NSYS_DUR|MAX_SEQS|MBT|EXTRA|LABEL|GPU|CASES|SECS|TS_[0-9]|INST|SLEEP|SLEEP_REF|WAKE|IMAGE|PATCH|SRC|ARGS|PY|QKV_DIR|STEPS|LAYER_SET|ENGINE|CORPUS|REPS|FRESH|SHAPE|PROJECT)=' | sort | tr '\n' ' ')"
+  echo "start: $(date -Iseconds)"
+  echo "host: $(hostname)"
+  echo "repo: $(git -C "$root" rev-parse --short HEAD) $(git -C "$root" branch --show-current)$(git -C "$root" diff --quiet HEAD -- third_party/nixie/src third_party/nixie/Cargo.toml || echo ' (src dirty)')$([ -z "$(git -C "$root" status --porcelain -- "$script" "$(dirname "$script")/lib")" ] || echo ' (script dirty)')"
+  git -C "$root" diff HEAD -- third_party/nixie/src third_party/nixie/Cargo.toml > "$out/src.diff"
+  echo "vllm: $("$(dirname "${VLLM_BIN:-$root/.venv/bin/vllm}")/python" -c 'import vllm, torch; print(vllm.__version__, "torch", torch.__version__)' 2>/dev/null)"
+  echo "gpu: $(nvidia-smi --query-gpu=name,driver_version,memory.used,memory.total --format=csv,noheader)"
+} > "$out/meta.txt"
+nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv,noheader > "$out/gpu-before.txt"
+
+finish() {   # normal exit and interruption by timeout / Ctrl-C both end here, so both records are closed out
+  [ -n "${finished:-}" ] && return; finished=1
+  nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv,noheader > "$out/gpu-after.txt"
+  { echo "end: $(date -Iseconds)"; echo "exit: $code"; } >> "$out/meta.txt"
+  grep -v '^host:' "$out/meta.txt" > "$keep_dir/meta.txt"
+  [ -s "$out/src.diff" ] && cp "$out/src.diff" "$keep_dir/"
+  if [ -f "$root/runs/KEEP" ]; then
+    grep -v -e '^#' -e '^[[:space:]]*$' "$root/runs/KEEP" | while read -r pat; do
+      find "$out" -type f -path "$out/$pat" ! -path "$out/lib/*" | while read -r f; do
+        rel=${f#"$out"/}
+        if [ "$(stat -c %s "$f")" -gt 1048576 ]; then echo "record: $rel is over 1 MiB, kept only in local"; continue; fi
+        mkdir -p "$keep_dir/$(dirname "$rel")" && cp "$f" "$keep_dir/$rel"
+      done
+    done
+  fi
+  : > "$keep_dir/notes.md"
+  find "$out" -type f -exec chmod a-w {} +
+  find "$keep_dir" -type f ! -name notes.md -exec chmod a-w {} +
+  echo "$id exit=$code"
+}
+
+code=130
+trap 'kill "$child" 2>/dev/null; wait "$child" 2>/dev/null; code=143; finish; exit 143' TERM
+trap 'kill "$child" 2>/dev/null; wait "$child" 2>/dev/null; code=130; finish; exit 130' INT
+ROOT="$root" OUT="$out" bash "$out/script.sh" "$@" > "$out/output.txt" 2>&1 &
+child=$!
+wait "$child"
+code=$?
+finish
+exit "$code"

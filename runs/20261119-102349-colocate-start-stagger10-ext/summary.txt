@@ -1,0 +1,8 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.50      0     17     20    108    109      94.30     8.27   18.16   11.78    14.62    24.16  ready
+b    Qwen3-0.6B       0.06    5.70     10     26     28    113      -      84.96     1.89    1.76   17.14        -        -  exit
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cach
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cach
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+events: launch a 0.3, launch b 10.2, ready a 108.8, exit b 115.0
+device used at ready: 24.17 GiB of 95.59

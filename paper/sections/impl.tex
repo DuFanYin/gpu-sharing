@@ -1,0 +1,24 @@
+\section{Implementation}
+\label{sec:impl}
+
+The prototype is about 1{,}050 lines of Python that run on unmodified vLLM~0.33.0 and
+vLLM-Omni (commit \texttt{d64649c41}). An import hook in each stage process patches
+two vLLM modules as they load: the KV allocation routine, whose single
+\texttt{torch.zeros} buffer becomes a VMM-backed buffer exposed through
+\texttt{\_\_cuda\_array\_interface\_\_} (driver calls via \texttt{ctypes}), and
+the engine core, which starts the agent. Agents share state through small
+JSON files in a shared directory. Code2Wav runs a reduced agent that publishes
+its memory, trims caches and drops or re-captures the graphs of vLLM-Omni's
+decoder wrapper, which falls back to eager execution for missing shapes.
+
+\paragraph{Where the agent runs.} The agent shares one lock with the engine
+loop; on a background thread it starved under load, so it runs between engine
+steps on the engine's own thread, at most every \SI{50}{ms}, and on a
+background thread only while the engine is idle.
+
+\paragraph{Correctness.} In vLLM's batch-invariant mode on Qwen3-4B, the VMM
+buffer, lazy commit with the alias page, resizing while serving, admission and
+squeezing each produce output identical to the unmodified engine. Without
+batch invariance outputs can differ, because resizing changes when requests
+join a batch. With vLLM~0.34's extensible KV the buffer replacement can be
+dropped; chunked commit and draining are still needed.

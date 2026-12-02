@@ -1,0 +1,1 @@
+As above, PR head `84456179f` (without #11031): 48 concurrent 705.9 s, 48/48; 64 concurrent 884.3 s, 58 ok and 6 "Timed out waiting for connector input after 600s", a knock-on effect of #10966's slowdown pushing queueing past 600 s.

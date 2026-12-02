@@ -1,0 +1,1 @@
+#10594 after rebase (081cc15ad), parallel on vLLM 0.34: fails to start. Profiling is fine (Thinker 3.08 / Talker 6.4 GiB), but 0.34's extensible KV cache is recomputed from init_snapshot after warmup, so the usage of the other stages on the same GPU is counted as its own → No available memory. This led to plan A.

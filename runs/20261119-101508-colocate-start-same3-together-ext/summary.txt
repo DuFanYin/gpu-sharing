@@ -1,0 +1,15 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-0.6B       0.06    5.74      1     18     20      -      -          -        -   -3.99       -        -        -  exit
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+b    Qwen3-0.6B       0.06    5.74      1     18     20      -      -          -        -   -1.51       -        -        -  exit
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+c    Qwen3-0.6B       0.06    5.74      1     18     20      -      -          -        -   -8.09       -        -        -  exit
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+events: launch c 0.7, launch a 0.8, launch b 0.8, exit c 24.7, exit a 24.7, exit b 25.2
+device used at ready: 0.00 GiB of 95.59

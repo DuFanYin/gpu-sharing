@@ -1,0 +1,1 @@
+Direction C (all three stages on GPU0, 0.75/0.15/0.05): up in 291 s; sequential requests 2.3–2.5 s, 8 concurrent 3.1–3.5 s, all with audio. thinker 71.9 GB and talker 14.5 GB stay within budget; code2wav's budget is 4.75 GiB, but it is at 5.6 GB right after startup and 7.4 GB after 8 concurrent; whole-card peak 93.9 / 95.6 GiB. The script's wait hung (fixed).

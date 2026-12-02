@@ -1,0 +1,3 @@
+TIER=cold, Qwen3-0.6B / 1.7B / 4B, KV 2g. After each engine comes up: sleep L1 (mode=wait), then CUDA checkpoint from outside. Awake memory / awake RSS → parked memory / RSS: e0 4986 / 2643 → 0 / 6812; e1 7232 / 2644 → 0 / 9662; e2 11712 / 2708 → 0 / 15453 MiB. With all three parked, total GPU memory is 0.
+
+3 rounds of rotation, all output correct. Parking the previous one (sleep + checkpoint) 0.461–0.750 s; restoring the target (restore + wake_up): e0 0.414–0.637 s, e1 0.531–0.666 s, e2 0.798–0.963 s; requests e0 0.065–0.073, e1 0.113, e2 0.219–0.220 s. Before cleanup the other engines were restored; processes exited normally, nothing left behind.

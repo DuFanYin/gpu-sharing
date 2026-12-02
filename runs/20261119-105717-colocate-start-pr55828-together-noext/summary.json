@@ -1,0 +1,128 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 18.5,
+    "profile": 44.8,
+    "kv_tokens": 44.8,
+    "startup": 110.3,
+    "ready": 112.0
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.208077
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 10.39 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    18.16
+   ],
+   "kv_tokens": [
+    132160.0
+   ],
+   "startup": [
+    92.39,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.08,
+    2.3
+   ],
+   "ready": [],
+   "launch": 0.6,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "proc_mib_ready": 30426.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 17.7,
+    "profile": 42.6,
+    "kv_tokens": 42.6,
+    "startup": 106.6,
+    "ready": 108.5
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.830553
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 15.33 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    1.76
+   ],
+   "kv_tokens": [
+    16512.0
+   ],
+   "startup": [
+    93.05,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.04
+   ],
+   "ready": [],
+   "launch": 0.5,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "proc_mib_ready": 6884.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 17.9,
+    "profile": 41.8
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.814332
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 13.38 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    -4.03
+   ],
+   "launch": 0.6,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795057040.906174,
+  "launch b": 1795057041.4449892,
+  "launch c": 1795057041.4569879,
+  "launch a": 1795057041.5066316,
+  "exit c": 1795057087.1396468,
+  "ready b": 1795057150.0536973,
+  "ready a": 1795057153.0984743
+ },
+ "total_mib": 97887.0
+}

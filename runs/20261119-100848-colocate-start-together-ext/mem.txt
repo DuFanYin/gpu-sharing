@@ -1,0 +1,4 @@
+ready a 24600
+ready b 0
+ready c 0
+ready device 24610

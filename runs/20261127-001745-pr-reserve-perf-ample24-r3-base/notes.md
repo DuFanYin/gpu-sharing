@@ -1,0 +1,1 @@
+vllm-omni#10508 normal-load A/B (24 concurrent; in one service lifetime: burst-A → one long answer → burst-B), ample KV (Talker default 4,448 blocks), main side `2280fd690` (the merge commit of #11031): burst-A 24/24, 52.7 s (held/preempt log lines 0 / 0); long 1/1, 42.4 s (held/preempt 0 / 0); burst-B 24/24, 55.8 s (held/preempt 0 / 0). Cited in the PR description.

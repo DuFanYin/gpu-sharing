@@ -1,0 +1,1 @@
+vllm-omni#10507 reproduction (0.34, main `964e65d5d`, without #11031): 48 concurrent 602.1 s, 36 ok / 12 failed on preemption; 64 concurrent 792.7 s, 53 / 11. 6–7× slower than on 0.33, because of vllm-omni#10966 (the Talker's MTP falls back to eager), fixed in vllm-omni#11031. The script's exit=1 is only the last grep finding no reserve log line on main.

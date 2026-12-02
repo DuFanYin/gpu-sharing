@@ -1,0 +1,91 @@
+\section{Background and Motivation}
+\label{sec:background}
+
+\subsection{Omni-modal serving on one GPU}
+
+vLLM-Omni~\cite{vllmomni} serves Qwen3-Omni as three engine processes. The
+Thinker and Talker are autoregressive vLLM~\cite{vllm} engines with their own scheduler
+and paged KV cache; Code2Wav is a non-autoregressive generation stage. Stages
+stream partial outputs: the Talker starts on the first text chunk and keeps
+receiving input while it decodes, and Code2Wav decodes audio codes in chunks.
+Each autoregressive stage reserves a fraction of GPU memory
+(\texttt{gpu\_memory\_utilization}) at startup, which fixes its weights,
+activation profile and KV pool. Code2Wav's share is nominal: nothing bounds
+its allocator cache or its 25 CUDA graphs, which together with the cache
+their warmup leaves hold \SI{4.4}{GiB} that \texttt{empty\_cache} cannot
+return. Placing all stages on one
+GPU is attractive whenever a replica should fit a workstation or a single
+data-center GPU. Qwen3-Omni's weights take \SI{66}{GiB} (Thinker 59.5,
+Talker 6.3, Code2Wav 0.5), which leaves about \SI{25}{GiB} of a 96\,GB RTX
+PRO 6000 for all KV caches, activations, graphs and runtime state together.
+
+Stages differ in what preemption costs. vLLM handles a full KV pool by
+preempting the newest running request and recomputing it later. The Talker,
+however, builds its decode state from streamed Thinker output that is gone by
+then, so vLLM-Omni declares such stages \texttt{recompute\_preemption: fail}
+and finishes a preempted request with an error; 14 stages in 11 vLLM-Omni
+pipelines are declared this way. For the Talker, running out of KV is a
+failure, not a slowdown.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[paper, width=\columnwidth, height=3.7cm, xmin=-5, xmax=175, ymin=0, ymax=108,
+  ytick={0,25,50,75,100}, xlabel={Time since first burst (s)}, ylabel={KV blocks in use (\%)},
+  legend columns=2, legend style={at={(0.5,1.10)}, anchor=south, /tikz/every even column/.append style={column sep=6pt}},
+  clip=false]
+\addplot[ycomb, gridc!60!ink2, line width=0.4pt, no markers, forget plot] table[x=t, y expr=100, col sep=comma] {data/e1a_bursts.csv};
+\addplot[cBlue, line width=0.9pt, no markers] table[x=t, y=thinker, col sep=comma] {data/e1a_kv.csv};
+\addplot[cOrange, line width=0.9pt, no markers] table[x=t, y=talker, col sep=comma] {data/e1a_kv.csv};
+\node[font=\tiny, text=ink2, anchor=south] at (axis cs:0,100) {1};
+\node[font=\tiny, text=ink2, anchor=south] at (axis cs:22.2,100) {4};
+\node[font=\tiny, text=ink2, anchor=south] at (axis cs:50.8,100) {16};
+\node[font=\tiny, text=ink2, anchor=south] at (axis cs:95.3,100) {32};
+\legend{Thinker (\SI{7.4}{GiB} pool), Talker (\SI{5.8}{GiB} pool)}
+\end{axis}
+\end{tikzpicture}
+\Description{Line chart of KV cache usage over time for the Thinker and the Talker. The Talker rises to over 90 percent during the larger bursts while the Thinker stays near zero.}
+\caption{KV usage of the Thinker and Talker on one GPU (split 0.75/0.15/0.05, default context length, vLLM-Omni \texttt{8ff8b02c1}; all requests share one prompt) under bursts of 1, 4, 16 and 32 long spoken answers (vertical lines mark burst starts, labeled with the burst size); maximum per \SI{0.5}{s}. While the Talker is above 80\%, the Thinker's pool is empty.}
+\label{fig:e1a}
+\end{figure}
+
+\subsection{Static splits waste memory\ldots}
+
+We sampled every stage process every \SI{20}{ms} (PyTorch allocated and
+reserved bytes and vLLM KV block usage) with the split used by vLLM-Omni's
+single-GPU configuration (0.75/0.15/0.05). With a $\approx$7.5k-token prompt and
+512-token spoken answers the Talker's pool peaks at 93\% and averages 42\% from the first burst to the last,
+while the Thinker's peaks at 28\% and averages 4\% (Fig.~\ref{fig:e1a}). The
+demand is staggered: at all 1{,}799 samples where the Talker is above 80\%, the
+Thinker's KV usage is zero, because the Thinker finishes writing long before
+the Talker finishes speaking. The direction depends on the workload: these
+requests share one prompt, so the Thinker's prefix cache serves most of
+their prefill; with distinct prompts the Thinker's pool is the full one
+(\S\ref{sec:e7}). Meanwhile Code2Wav uses at most \SI{1}{GiB} of
+the \SIrange{5.6}{6.0}{GiB} it holds.
+
+\subsection{\ldots and break under load}
+
+Fragility comes from two sources. First, preemption failures: on the
+0.75/0.15/0.05 split, 14 of 48 and 13--15 of 64 concurrent long spoken answers
+fail in every run, all through Talker preemption. Second, memory that no budget accounts
+for. We swept static splits (shares summing to 0.95) over a sequence of workload
+phases (\S\ref{sec:eval}). With 0.75/0.15, all three runs crashed: after a
+phase of long spoken answers, Code2Wav's reserved memory had grown to
+\SI{6.9}{GiB} (\SI{0.77}{GiB} in use) and the Talker's to \SI{14.5}{GiB},
+leaving \SI{186}{MiB} on the GPU, and the Thinker's next \SI{256}{MiB}
+prefill allocation failed. With 0.72/0.18, two of three runs crashed the same
+way. Most of Code2Wav's memory is cache left by its graph warmup: after one
+re-capture at startup it stays below \SI{2.6}{GiB} and 0.75/0.15 no longer
+crashes (\S\ref{sec:eval}). The split 0.70/0.20 (S3) survived, but still dropped 2 of 64 spoken
+answers in every run and left the Thinker \SI{2.7}{GiB} of KV, so long text
+answers take twice as long as under \sys{} (\S\ref{sec:eval}).
+
+\paragraph{The budget is tight but sufficient.} Under S3
+the memory in use---tensors plus KV blocks---peaks at \SI{81}{GiB}, while
+\SIrange{90}{92}{GiB} is held: the graph pool, allocator caches and unused KV
+fill the gap. During a run (three runs, from the first burst on) the
+stages' in-use memory \emph{summed} grows by only 1.2--\SI{1.4}{GiB}, while
+each stage's own in-use peak grows by 2.0--\SI{2.1}{GiB} in total and its
+reserved memory by 2.3--\SI{3.5}{GiB}. A static split must provision each stage for its own
+peak; a shared budget needs only the peak of the sum.

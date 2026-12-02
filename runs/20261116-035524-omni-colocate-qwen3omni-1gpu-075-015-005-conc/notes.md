@@ -1,0 +1,1 @@
+Direction C (all three stages on one GPU), finding: Code2Wav is not bound by gpu_memory_utilization. 5.5 GiB at startup (budget 4.75), 6.9 GiB at 8 concurrent, 9.7 GiB at 32, OOM at 64 (= max_num_seqs) (in the conv1d of qwen3_omni_code2wav.py). thinker 70.3 GiB and talker 14.2 GiB keep to their budgets.

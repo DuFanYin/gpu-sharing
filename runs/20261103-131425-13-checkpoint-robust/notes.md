@@ -1,0 +1,1 @@
+Same as 131035, but the L2 restore wakes in steps (`wake_up?tags=weights` → `reload_weights` → `wake_up?tags=kv_cache`), 10 rounds. Park 0.409–0.438 s, restore 0.584–0.835 s, 0 GPU memory while parked. The request after each round matched the baseline 10/10; the requests sent while parked in even rounds all waited, and after restore matched the baseline 5/5.

@@ -1,0 +1,6 @@
+ready a 1364
+ready b 4418
+ready device 5813
+woken a 27690
+woken b 4418
+woken device 32139

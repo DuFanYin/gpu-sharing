@@ -1,0 +1,4 @@
+# Result files that record copies from the local run directory into runs/<ID>/ when a run ends (globs, relative to the run directory; * can match across /)
+bench-e[0-9].json
+long-*.json
+completion.json

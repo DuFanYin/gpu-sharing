@@ -1,0 +1,487 @@
+diff --git a/tests/core/sched/test_omni_ar_scheduler_preemption_reserve.py b/tests/core/sched/test_omni_ar_scheduler_preemption_reserve.py
+new file mode 100644
+index 000000000..b36090994
+--- /dev/null
++++ b/tests/core/sched/test_omni_ar_scheduler_preemption_reserve.py
+@@ -0,0 +1,150 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM-Omni project
++"""Preemption reserve through the real OmniARScheduler and KV cache manager."""
++
++import types
++from types import SimpleNamespace
++from unittest.mock import Mock
++
++import pytest
++import torch
++from vllm.config import CacheConfig, SchedulerConfig, VllmConfig
++from vllm.sampling_params import SamplingParams
++from vllm.v1.core.single_type_kv_cache_manager import register_all_kvcache_specs
++from vllm.v1.kv_cache_interface import FullAttentionSpec, KVCacheConfig, KVCacheGroupSpec
++from vllm.v1.outputs import ModelRunnerOutput
++from vllm.v1.request import Request, RequestStatus
++from vllm.v1.structured_output import StructuredOutputManager
++
++from vllm_omni.core.sched.omni_ar_scheduler import OmniARScheduler
++
++pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
++
++BLOCK = 16
++
++
++def _scheduler(num_blocks, max_batched=256, mode="fail", max_len=256, max_seqs=8):
++    config = VllmConfig()
++    config.model_config = SimpleNamespace(
++        multimodal_config=None,
++        uses_mrope=False,
++        is_encoder_decoder=False,
++        max_model_len=max_len,
++        runner_type="generate",
++        is_diffusion=False,
++        supports_multimodal_inputs=False,
++        return_sampling_mask=False,
++        recompute_preemption=mode,
++    )
++    config.scheduler_config = SchedulerConfig(
++        max_model_len=max_len,
++        max_num_seqs=max_seqs,
++        max_num_batched_tokens=max_batched,
++        is_encoder_decoder=False,
++    )
++    config.cache_config = CacheConfig(block_size=BLOCK, enable_prefix_caching=False)
++    config.cache_config.num_gpu_blocks = num_blocks
++    register_all_kvcache_specs(config)
++    kv_config = KVCacheConfig(
++        num_blocks=num_blocks,
++        kv_cache_tensors=[],
++        kv_cache_groups=[
++            KVCacheGroupSpec(
++                ["layer"], FullAttentionSpec(block_size=BLOCK, num_kv_heads=1, head_size=8, dtype=torch.float16)
++            )
++        ],
++    )
++    return OmniARScheduler(config, kv_config, Mock(spec=StructuredOutputManager), BLOCK)
++
++
++def _request(rid, prompt_len, max_tokens):
++    r = Request(rid, list(range(2, 2 + prompt_len)), SamplingParams(max_tokens=max_tokens, ignore_eos=True), None)
++    r.additional_information = None
++    return r
++
++
++def _run(scheduler, requests, steps=200):
++    """Drive schedule / update_from_output, sampling one token once a request's prompt is computed."""
++    for r in requests:
++        scheduler.add_request(r)
++    for _ in range(steps):
++        out = scheduler.schedule()
++        ids = list(out.num_scheduled_tokens)
++        sampled = [
++            [1] if scheduler.requests[rid].num_computed_tokens >= scheduler.requests[rid].num_tokens else []
++            for rid in ids
++        ]
++        scheduler.update_from_output(
++            out,
++            ModelRunnerOutput(
++                req_ids=ids,
++                req_id_to_index={rid: i for i, rid in enumerate(ids)},
++                sampled_token_ids=sampled,
++                logprobs=None,
++                prompt_logprobs_dict={},
++                pooler_output=[],
++            ),
++        )
++        if not scheduler.requests:
++            return
++    raise AssertionError("requests did not finish")
++
++
++def _uninstall(scheduler):
++    scheduler._preemption_reserve = None
++    manager = scheduler.kv_cache_manager
++    manager.allocate_slots = types.MethodType(type(manager).allocate_slots, manager)
++
++
++@pytest.mark.parametrize("reserve", [True, False])
++def test_requests_that_would_be_preempted_wait_instead(reserve):
++    # 5 usable blocks; each request needs 1 block of prompt + 2 blocks of growth.
++    scheduler = _scheduler(num_blocks=6)
++    if not reserve:
++        _uninstall(scheduler)
++    requests = [_request(f"r{i}", 16, 32) for i in range(3)]
++    _run(scheduler, requests)
++    statuses = [r.status for r in requests]
++    if reserve:
++        assert statuses == [RequestStatus.FINISHED_LENGTH_CAPPED] * 3
++        assert not scheduler._preemption_reserve.admitted
++    else:  # control: without the reserve the same load drops requests
++        assert RequestStatus.FINISHED_ERROR in statuses
++
++
++def test_chunked_prefill_reserves_the_rest_of_the_prompt():
++    # 48-token prompts split into 32-token chunks; 6 usable blocks, 4 per request at completion.
++    scheduler = _scheduler(num_blocks=7, max_batched=32)
++    requests = [_request("a", 48, 16), _request("b", 48, 16)]
++    _run(scheduler, requests)
++    assert [r.status for r in requests] == [RequestStatus.FINISHED_LENGTH_CAPPED] * 2
++
++
++def test_abort_clears_the_reserve_and_finishes_teach_the_growth():
++    scheduler = _scheduler(num_blocks=12)
++    reserve = scheduler._preemption_reserve
++    a, b = _request("a", 16, 32), _request("b", 16, 32)
++    scheduler.add_request(a)
++    scheduler.add_request(b)
++    scheduler.schedule()
++    assert set(reserve.admitted) == {"a", "b"}
++    scheduler.finish_requests(["a", "b"], RequestStatus.FINISHED_ABORTED)
++    assert not reserve.admitted and reserve.max_growth is None
++    _run(scheduler, [_request("c", 16, 8)])
++    assert reserve.max_growth == 8
++
++
++def test_growth_beyond_the_estimate_can_still_be_preempted():
++    # The estimate is learned: after a 2-token request, 48-token requests outgrow their reserve.
++    scheduler = _scheduler(num_blocks=6)
++    reserve = scheduler._preemption_reserve
++    _run(scheduler, [_request("short", 16, 2)])
++    assert reserve.max_growth == 2
++    requests = [_request(f"l{i}", 16, 48) for i in range(3)]
++    _run(scheduler, requests)
++    assert RequestStatus.FINISHED_ERROR in [r.status for r in requests]
++    assert not reserve.admitted  # the failed request is released through on_free too
++
++
++def test_not_installed_for_stages_that_allow_recompute_preemption():
++    assert _scheduler(num_blocks=6, mode="allow")._preemption_reserve is None
+diff --git a/tests/core/sched/test_preemption_reserve.py b/tests/core/sched/test_preemption_reserve.py
+new file mode 100644
+index 000000000..3d131d21f
+--- /dev/null
++++ b/tests/core/sched/test_preemption_reserve.py
+@@ -0,0 +1,147 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM-Omni project
++"""Admission reserve arithmetic for stages that fail recompute preemption (fake KV manager)."""
++
++from types import SimpleNamespace
++
++import pytest
++from vllm.v1.core.single_type_kv_cache_manager import FullAttentionManager
++from vllm.v1.request import RequestStatus
++
++from vllm_omni.core.sched.preemption_reserve import install_preemption_reserve
++
++pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
++
++BLOCK = 16
++
++
++def _full_attention(cls=FullAttentionManager):
++    manager = cls.__new__(cls)
++    manager.block_size = BLOCK
++    return manager
++
++
++class FakeManager:
++    """Grants a request iff free blocks minus ``reserved_blocks`` cover its new tokens."""
++
++    def __init__(self, free_blocks, managers=None):
++        self.free = free_blocks
++        self.calls = []
++        self.coordinator = SimpleNamespace(
++            single_type_managers=managers if managers is not None else [_full_attention()]
++        )
++
++    def allocate_slots(self, request, num_new_tokens, reserved_blocks=0, **kwargs):
++        need = -(-num_new_tokens // BLOCK)
++        self.calls.append((request.request_id, reserved_blocks))
++        if self.free - reserved_blocks < need:
++            return None
++        self.free -= need
++        return ["blocks"]
++
++
++def req(rid, num_tokens, max_tokens, computed=0, status=RequestStatus.WAITING, resumable=False):
++    return SimpleNamespace(
++        request_id=rid,
++        num_tokens=num_tokens,
++        num_computed_tokens=computed,
++        max_tokens=max_tokens,
++        status=status,
++        resumable=resumable,
++    )
++
++
++def test_first_admission_and_running_requests_are_not_held():
++    mgr = FakeManager(free_blocks=100)
++    reserve = install_preemption_reserve(mgr)
++    a = req("a", num_tokens=160, max_tokens=320)
++    assert mgr.allocate_slots(a, 160) is not None  # empty stage: no reserve
++    assert mgr.calls[-1] == ("a", 0)
++    a.status, a.num_computed_tokens, a.num_tokens = RequestStatus.RUNNING, 160, 176
++    assert mgr.allocate_slots(a, 16) is not None  # admitted: no reserve
++    assert mgr.calls[-1] == ("a", 0)
++    assert list(reserve.admitted) == ["a"]
++
++
++def test_waiting_request_reserves_remaining_need_of_admitted_and_its_own():
++    mgr = FakeManager(free_blocks=100)
++    install_preemption_reserve(mgr)
++    a = req("a", num_tokens=160, max_tokens=320)
++    mgr.allocate_slots(a, 160)
++    a.status, a.num_tokens, a.num_computed_tokens = RequestStatus.RUNNING, 160 + 64, 160 + 64  # grew 64 of 320
++    b = req("b", num_tokens=160, max_tokens=320)
++    mgr.allocate_slots(b, 160)
++    # a: 480 tokens at completion = 30 blocks, 14 computed -> 16; b: 30 - the 10 this call covers -> 20
++    assert mgr.calls[-1] == ("b", 16 + 20)
++
++
++def test_unfinished_prompt_chunks_are_reserved():
++    mgr = FakeManager(free_blocks=100)
++    install_preemption_reserve(mgr)
++    a = req("a", num_tokens=48, max_tokens=16)
++    mgr.allocate_slots(a, 16)  # first 16-token chunk of a 48-token prompt
++    a.num_computed_tokens = 16
++    b = req("b", num_tokens=48, max_tokens=16)
++    mgr.allocate_slots(b, 16)
++    # a: 64 tokens = 4 blocks, 1 computed -> 3; b: 4 blocks, this call covers 1 -> 3
++    assert mgr.calls[-1] == ("b", 3 + 3)
++
++
++def test_holds_back_when_the_pool_cannot_carry_admitted_requests_to_completion():
++    mgr = FakeManager(free_blocks=40)
++    reserve = install_preemption_reserve(mgr)
++    a = req("a", num_tokens=160, max_tokens=320)
++    assert mgr.allocate_slots(a, 160) is not None  # 10 blocks, 30 left
++    a.status, a.num_computed_tokens = RequestStatus.RUNNING, 160
++    b = req("b", num_tokens=160, max_tokens=320)
++    # 30 free - (20 for a + 20 for b) < 10 for b's prefill
++    assert mgr.allocate_slots(b, 160) is None
++    assert "b" not in reserve.admitted
++
++
++def test_growth_estimate_learns_from_normal_finishes_and_is_capped_by_max_tokens():
++    mgr = FakeManager(free_blocks=1000)
++    reserve = install_preemption_reserve(mgr)
++    a = req("a", num_tokens=100, max_tokens=4096)
++    mgr.allocate_slots(a, 100)
++    assert reserve.growth(a) == 4096  # nothing finished yet
++    a.num_tokens, a.status = 100 + 2000, RequestStatus.FINISHED_STOPPED
++    reserve.on_free(a)
++    assert reserve.max_growth == 2000 and not reserve.admitted
++    assert reserve.growth(req("c", 10, max_tokens=4096)) == 2000
++    assert reserve.growth(req("d", 10, max_tokens=64)) == 64
++
++    e = req("e", num_tokens=100, max_tokens=4096)
++    mgr.allocate_slots(e, 100)
++    e.num_tokens, e.status = 100 + 5, RequestStatus.FINISHED_ABORTED
++    reserve.on_free(e)  # aborted: not a growth sample
++    assert reserve.max_growth == 2000
++
++
++def test_caller_reservation_is_added_not_replaced():
++    mgr = FakeManager(free_blocks=100)
++    install_preemption_reserve(mgr)
++    a = req("a", 160, max_tokens=32)
++    mgr.allocate_slots(a, 160)
++    a.num_computed_tokens = 160
++    mgr.allocate_slots(req("b", 160, max_tokens=32), 160, reserved_blocks=3)
++    assert mgr.calls[-1] == ("b", 3 + 2 + 2)
++
++
++def test_resumable_sessions_pass_through_untracked():
++    mgr = FakeManager(free_blocks=100)
++    reserve = install_preemption_reserve(mgr)
++    mgr.allocate_slots(req("a", 160, max_tokens=320), 160)
++    s = req("s", 160, max_tokens=1, resumable=True)
++    assert mgr.allocate_slots(s, 160) is not None
++    assert mgr.calls[-1] == ("s", 0) and "s" not in reserve.admitted
++
++
++def test_not_installed_without_a_single_full_attention_group():
++    class BoundedFullAttention(FullAttentionManager):  # e.g. sliding / circular-buffer subclasses
++        pass
++
++    for managers in ([object(), object()], [_full_attention(BoundedFullAttention)]):
++        mgr = FakeManager(free_blocks=100, managers=managers)
++        assert install_preemption_reserve(mgr) is None
++        assert "allocate_slots" not in vars(mgr)
+diff --git a/vllm_omni/core/sched/omni_ar_scheduler.py b/vllm_omni/core/sched/omni_ar_scheduler.py
+index 92c9c0daf..5221b6d7d 100644
+--- a/vllm_omni/core/sched/omni_ar_scheduler.py
++++ b/vllm_omni/core/sched/omni_ar_scheduler.py
+@@ -27,6 +27,7 @@ from vllm.v1.spec_decode.metrics import SpecDecodingStats
+ from vllm_omni.core.sched.duplex_stage_work import perf_chunk_from_buffer, set_request_perf_chunk
+ from vllm_omni.core.sched.fast_allocate import install_decode_allocate_fast_path
+ from vllm_omni.core.sched.omni_scheduler_mixin import OmniSchedulerMixin
++from vllm_omni.core.sched.preemption_reserve import install_preemption_reserve
+ from vllm_omni.core.sched.utils import (
+     free_kv_blocks_in_physical_order,
+ )
+@@ -217,6 +218,11 @@ class OmniARScheduler(OmniSchedulerMixin, VLLMScheduler):
+         # _emit_kv_wait_output for the engine-core → orchestrator carry.
+         self._kv_wait_start_ts: dict[str, float] = {}
+         self._init_omni_io_scheduling_state()
++        # A stage that cannot replay drops a preempted request (#9249): keep the
++        # expected growth of admitted requests in reserve when admitting more.
++        self._preemption_reserve = (
++            install_preemption_reserve(self.kv_cache_manager) if self.recompute_preemption_fails else None
++        )
+         # Snapshot prompt length for each streaming input update
+         self._new_prompt_len_snapshot: dict[str, int] = {}
+         self._finished_req_output_token_ids: dict[str, list[int]] = {}
+@@ -2108,6 +2114,8 @@ class OmniARScheduler(OmniSchedulerMixin, VLLMScheduler):
+         assert request.is_finished()
+ 
+         self._omits_kv_transfer_cache.pop(request.request_id, None)
++        if getattr(self, "_preemption_reserve", None) is not None:
++            self._preemption_reserve.on_free(request)
+ 
+         # [Upstream compat] Discard request from in-flight prefills set added
+         # upstream for routed-experts in-flight reservation tracking.
+diff --git a/vllm_omni/core/sched/preemption_reserve.py b/vllm_omni/core/sched/preemption_reserve.py
+new file mode 100644
+index 000000000..2d716e2f4
+--- /dev/null
++++ b/vllm_omni/core/sched/preemption_reserve.py
+@@ -0,0 +1,139 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM-Omni project
++"""Hold back admissions that would likely force a preemption on a stage that cannot replay.
++
++A stage declared with ``recompute_preemption: fail`` finishes a request with an
++error when the scheduler has to preempt it (#9249). The upstream scheduler still
++admits a waiting request as soon as its next prefill chunk fits, so under load
++the admitted requests later outgrow the pool and the newest are dropped.
++
++This wraps ``kv_cache_manager.allocate_slots`` so that a request which is not yet
++admitted gets blocks only if the free pool also covers what every admitted
++request is still expected to need (rest of its prompt and its expected growth)
++plus its own. It reuses ``reserved_blocks``, the argument the upstream scheduler
++passes for async KV loads to avoid predictable preemptions. Requests that do not
++fit stay waiting.
++
++Expected growth (tokens added after admission) is an estimate: the largest
++growth seen on a request that finished normally, capped by the request's
++``max_tokens``; ``max_tokens`` until a request finishes. A request that grows
++more than that can still be preempted and fails as before. Not covered:
++resumable streaming sessions (passed through untracked), and KV layouts other
++than a single full-attention group (not installed).
++"""
++
++from __future__ import annotations
++
++import time
++from typing import TYPE_CHECKING, Any
++
++from vllm.logger import init_logger
++from vllm.v1.request import RequestStatus
++
++if TYPE_CHECKING:
++    from vllm.v1.core.kv_cache_manager import KVCacheManager
++    from vllm.v1.request import Request
++
++logger = init_logger(__name__)
++
++_NORMAL_FINISH = (RequestStatus.FINISHED_STOPPED, RequestStatus.FINISHED_LENGTH_CAPPED)
++_LOG_INTERVAL_S = 30.0
++
++
++def _arg(args: tuple, kwargs: dict, index: int, name: str) -> int:
++    """An ``allocate_slots`` argument after ``request``, positional or keyword."""
++    if name in kwargs:
++        return int(kwargs[name] or 0)
++    return int(args[index] or 0) if len(args) > index else 0
++
++
++class PreemptionReserve:
++    def __init__(self, block_size: int):
++        self.block_size = int(block_size)
++        # request_id -> (request, num_tokens when it was admitted)
++        self.admitted: dict[str, tuple[Request, int]] = {}
++        self.max_growth: int | None = None
++        self._last_log = 0.0
++
++    def _blocks(self, tokens: int) -> int:
++        return -(-max(0, tokens) // self.block_size)
++
++    def growth(self, request: Request) -> int:
++        cap = int(request.max_tokens)
++        return cap if self.max_growth is None else min(cap, self.max_growth)
++
++    def remaining_blocks(self, request: Request, admitted_at: int, covered_tokens: int) -> int:
++        """Blocks ``request`` may still need beyond the first ``covered_tokens`` tokens."""
++        target = max(admitted_at + self.growth(request), request.num_tokens)
++        return max(0, self._blocks(target) - self._blocks(covered_tokens))
++
++    def reserved_blocks(self) -> int:
++        """Blocks the admitted requests may still need (unfinished prompt chunks included)."""
++        return sum(self.remaining_blocks(req, at, req.num_computed_tokens) for req, at in self.admitted.values())
++
++    def on_free(self, request: Request) -> None:
++        entry = self.admitted.pop(request.request_id, None)
++        if entry is not None and request.status in _NORMAL_FINISH:
++            grown = request.num_tokens - entry[1]
++            self.max_growth = grown if self.max_growth is None else max(self.max_growth, grown)
++
++    def log_held(self, reserved: int, own: int) -> None:
++        now = time.monotonic()
++        if now - self._last_log >= _LOG_INTERVAL_S:
++            self._last_log = now
++            logger.info(
++                "Preemption reserve: admission held; %d admitted request(s) may still need %d block(s), "
++                "the next waiting request %d more",
++                len(self.admitted),
++                reserved,
++                own,
++            )
++
++
++def install_preemption_reserve(kv_cache_manager: KVCacheManager) -> PreemptionReserve | None:
++    """Wrap ``kv_cache_manager.allocate_slots`` on this instance; return the bookkeeping object.
++
++    Only for a single full-attention KV cache group, where one token takes one
++    slot of one block; otherwise the block estimate would be wrong, so nothing
++    is installed.
++    """
++    from vllm.v1.core.single_type_kv_cache_manager import FullAttentionManager
++
++    managers = getattr(getattr(kv_cache_manager, "coordinator", None), "single_type_managers", None)
++    # Exact type, as in fast_allocate: subclasses (sliding, circular-buffer, sink, ...) bound KV differently.
++    if managers is None or len(managers) != 1 or type(managers[0]) is not FullAttentionManager:
++        logger.warning("Preemption reserve not enabled: it supports a single full-attention KV cache group only")
++        return None
++    reserve = PreemptionReserve(managers[0].block_size)
++    original = kv_cache_manager.allocate_slots
++    running = RequestStatus.RUNNING
++
++    def allocate_slots(request: Request, *args: Any, **kwargs: Any):
++        rid = request.request_id
++        if (
++            rid in reserve.admitted
++            or not reserve.admitted
++            or request.status == running
++            or getattr(request, "resumable", False)
++        ):
++            result = original(request, *args, **kwargs)
++        else:
++            covered = (
++                request.num_computed_tokens
++                + _arg(args, kwargs, 1, "num_new_computed_tokens")
++                + _arg(args, kwargs, 4, "num_external_computed_tokens")
++                + _arg(args, kwargs, 0, "num_new_tokens")
++            )
++            reserved = reserve.reserved_blocks()
++            own = reserve.remaining_blocks(request, request.num_tokens, covered)
++            kwargs["reserved_blocks"] = kwargs.get("reserved_blocks", 0) + reserved + own
++            result = original(request, *args, **kwargs)
++            if result is None:
++                reserve.log_held(reserved, own)
++        if result is not None and rid not in reserve.admitted and not getattr(request, "resumable", False):
++            reserve.admitted[rid] = (request, request.num_tokens)
++        return result
++
++    kv_cache_manager.allocate_slots = allocate_slots
++    logger.info("Preemption reserve enabled: admissions keep the expected growth of running requests in reserve")
++    return reserve

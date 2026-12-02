@@ -1,0 +1,1 @@
+All three started at once, extensible KV: B / C fail at profiling (Available KV -11.06 / -11.62 GiB, No available memory); A comes up but with KV 14.48 GiB (baseline 17.58). A's post-warmup measurement uses the free memory after B / C exited and comes out higher (non_kv 7.33 < the real 8.84), but it is capped by the capacity of 1647 blocks that profiling gave.

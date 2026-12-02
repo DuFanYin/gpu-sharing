@@ -1,0 +1,11 @@
+# qwen3-omni-pr9584.yaml + Code2Wav (stage 2) without CUDA graphs: measures the cost of Code2Wav running eager
+# (in the paper's elastic version, after Code2Wav's graph pool is released, requests run eager until recapture finishes).
+base_config: /opt/vllm-omni/vllm_omni/deploy/qwen3_omni_moe.yaml
+connectors:
+  connector_of_shared_memory:
+    extra:
+      code_predictor_fused_sampling: true
+      codec_graph_batch_sizes: [2, 4]
+stages:
+  - stage_id: 2
+    enforce_eager: true

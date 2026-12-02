@@ -1,0 +1,12 @@
+id: 20261118-100415-omni-colocate-final-c2w-main-e63-v1runner-g2
+script: omni/scripts/omni-colocate.sh 
+env: CONC=8 32 GPU=2 LABEL=final-c2w-main-e63-v1runner-g2 N=2 
+start: 2026-11-18T10:04:15+08:00
+repo: 5f413ac main (script dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 32186 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-18T10:09:26+08:00
+exit: 1

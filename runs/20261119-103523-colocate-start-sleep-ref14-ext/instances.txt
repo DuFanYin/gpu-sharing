@@ -1,0 +1,2 @@
+a Qwen/Qwen3-4B 0.30 0 18160
+b Qwen/Qwen3-0.6B 0.06 seq 18161

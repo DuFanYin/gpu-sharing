@@ -1,0 +1,12 @@
+id: 20261105-201253-20-colocation-saturated-shared_eager-r2
+script: bench/scripts/20-colocation.sh 
+env: ARM=shared EXTRA=--enforce-eager KV_BYTES=8g LABEL=saturated-shared_eager-r2 MEAS_0=512 256 32 640 MEAS_1=512 256 32 640 MODELS=Qwen/Qwen3-4B Qwen/Qwen3-1.7B 
+start: 2026-11-05T20:12:53+08:00
+repo: 8c7df8a main
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-05T20:16:22+08:00
+exit: 0

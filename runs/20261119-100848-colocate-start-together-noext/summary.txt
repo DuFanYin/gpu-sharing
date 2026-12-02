@@ -1,0 +1,12 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.50      2     20     45      -    119      92.82    18.97    7.45       -     7.45    19.01  ready
+b    Qwen3-0.6B       0.06    5.74      2     19     44      -      -          -        -  -16.25       -        -        -  exit
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+c    Qwen3-0.6B       0.06    5.74      2     19     44      -      -          -        -  -19.24       -        -        -  exit
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+events: launch a 1.7, launch c 1.8, launch b 1.8, exit c 48.4, exit b 48.4, ready a 119.5
+device used at ready: 19.02 GiB of 95.59

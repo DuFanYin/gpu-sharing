@@ -1,0 +1,1 @@
+Baseline: started one after another, extensible KV off. KV A 17.72, B / C 1.45 GiB; process memory 29.27 / 6.41 / 6.41 GiB, all about 0.7 GiB over their shares (28.50 / 5.70) (the profiling sizing does not include the CUDA context and the like). With extensible KV they are all within their shares.

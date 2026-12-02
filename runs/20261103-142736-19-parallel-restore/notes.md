@@ -1,0 +1,1 @@
+TIER=warm (L1), Qwen3-0.6B and 1.7B. Restore one after another: e0 0.055–0.061 s, e1 0.105–0.108 s, total 0.160–0.169 s; restore at the same time: total 0.151–0.168 s, of which e0 0.104–0.118 s, e1 0.151–0.168 s. Requests normal after each round. The last line `[ "$tier" = cold ] && unpark` has a false condition, which gives exit 1; not a failure.

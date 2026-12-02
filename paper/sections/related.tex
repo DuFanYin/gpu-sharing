@@ -1,0 +1,49 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Elastic memory across co-located models.} MuxServe~\cite{muxserve}
+multiplexes LLMs on shared GPUs with a unified KV space whose quotas move
+between models, but keeps a fixed activation region. Prism and its kvcached
+library~\cite{prism} back each model's KV with CUDA virtual memory, lend KV
+between models through a per-GPU ledger and swap idle models' weights out;
+the ledger accounts for KV only. Aegaeon~\cite{aegaeon} switches models at
+token granularity with self-managed GPU memory and also fixes the activation
+region. These systems share memory between \emph{independent} models, each
+of which can preempt and recompute. \sys{}'s KV mechanism is close to
+kvcached's; what is new is the policy for the stages of \emph{one} request,
+whose demand is staggered by the pipeline, one of which cannot be preempted,
+and whose memory beyond KV decides whether the GPU crashes.
+
+\paragraph{Virtual-memory KV caches.} GMLake~\cite{gmlake} stitches
+virtual memory to defragment training memory, and vTensor~\cite{vtensor}
+manages LLM tensors through virtual memory. vAttention~\cite{vattention} replaces
+paged KV with contiguous virtual memory and on-demand physical mapping and
+reports the cost of small-page operations; vLLM~0.34's extensible KV reserves
+virtual memory but sizes the pool once at startup and maps one handle per
+segment. vLLM's sleep mode~\cite{vllmsleep} and
+torch\_memory\_saver~\cite{tms} release an engine's KV cache (and optionally
+weights) through virtual memory while it is paused, e.g.\ between RL rollout
+and training; they suspend an engine rather than resize it while it serves.
+\sys{} builds on the same driver API but commits in chunks so that a
+pool can shrink while serving, and drains blocks through the scheduler rather
+than migrating them.
+
+\paragraph{Admission and preemption.} Serving schedulers avoid preemption by
+reserving decode space: SGLang~\cite{sglang} admits against an estimated
+fraction of each request's remaining tokens and retracts requests when the
+estimate is wrong, and Llumnix~\cite{llumnix} migrates requests between
+instances to relieve memory pressure. \sys{}'s admission is the same kind of
+reservation, applied only where retraction is impossible.
+
+\paragraph{Activation memory.} eLLM~\cite{ellm} unifies activation and KV
+memory within one engine and Xema~\cite{xema} plans diffusion activations
+offline; \sys{} budgets the summed activations of several processes and
+releases CUDA-graph pools at run time.
+
+\paragraph{Omni-modal and multi-stage serving.} vLLM-Omni~\cite{vllmomni}
+gives each stage a static budget. HorizonServe~\cite{horizonserve} serves
+omni pipelines on one GPU and partitions SMs between stages with green
+contexts but leaves memory capacity static; OmniCast~\cite{omnicast} offloads
+KV within one stage; GenServe~\cite{genserve} co-locates diffusion models and
+preempts at denoising steps. \sys{} moves memory capacity between the stages
+of a pipeline.

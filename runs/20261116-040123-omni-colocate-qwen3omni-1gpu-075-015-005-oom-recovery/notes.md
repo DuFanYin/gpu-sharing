@@ -1,0 +1,1 @@
+Direction C (all three stages on one GPU): the OOM at 64 concurrent reproduced again; afterwards the Code2Wav process is gone, /health stays at 503, even a single request gets 500, and a restart is required. thinker 71.3 GiB, talker 14.25 GiB.

@@ -1,0 +1,107 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 19.8,
+    "profile": 45.4,
+    "kv_tokens": 45.4,
+    "startup": 109.0,
+    "ready": 119.2
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.252616
+   ],
+   "profile": [
+    7.45
+   ],
+   "kv_tokens": [
+    54208.0
+   ],
+   "startup": [
+    92.82,
+    95.01,
+    0.3,
+    28.5,
+    18.97,
+    2.08,
+    0.22
+   ],
+   "ready": [],
+   "launch": 1.7,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "proc_mib_ready": 19464.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 19.4,
+    "profile": 44.2
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.898432
+   ],
+   "profile": [
+    -16.25
+   ],
+   "launch": 1.8,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 19.4,
+    "profile": 43.9
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.876877
+   ],
+   "profile": [
+    -19.24
+   ],
+   "launch": 1.8,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795054132.1170907,
+  "launch a": 1795054133.8334854,
+  "launch c": 1795054133.8737094,
+  "launch b": 1795054133.888572,
+  "exit c": 1795054180.5124853,
+  "exit b": 1795054180.5138354,
+  "ready a": 1795054251.6169949
+ },
+ "total_mib": 97887.0
+}

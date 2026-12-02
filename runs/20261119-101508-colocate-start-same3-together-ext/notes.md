@@ -1,0 +1,1 @@
+Three Qwen3-0.6B (util 0.06) started at once, extensible KV: all fail at profiling (-3.99 / -1.51 / -8.09 GiB). Consistent with the 11-03 results on 0.33 / main 9a519c058 (runs/20261103-*-12-concurrent-start).

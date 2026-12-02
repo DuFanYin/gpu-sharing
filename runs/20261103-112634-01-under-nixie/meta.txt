@@ -1,0 +1,9 @@
+id: 20261103-112634-01-under-nixie
+script: VLLM_USE_FLASHINFER_SAMPLER=0 timeout 900 experiments/01-under-nixie/run.sh
+start: not recorded (backfilled; the directory time is the modification time of the last artifact)
+repo: none (no commits yet)
+nixie: eebf583
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+exit: 143
+backfilled: a run from before bin/record. script.sh is the original file from the time; the 00 script it calls is the version with OUT added but without setsid yet. Exit 143 comes from the SIGTERM at cleanup; the request itself succeeded.

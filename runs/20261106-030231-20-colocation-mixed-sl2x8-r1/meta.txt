@@ -1,0 +1,12 @@
+id: 20261106-030231-20-colocation-mixed-sl2x8-r1
+script: bench/scripts/20-colocation.sh 
+env: ARM=shared KV_BYTES=8g LABEL=mixed-sl2x8-r1 MEAS_0=2048 64 16 960 MEAS_1=128 512 16 320 MODELS=Qwen/Qwen3-4B Qwen/Qwen3-1.7B TS_0=2048 TS_1=8192 
+start: 2026-11-06T03:02:31+08:00
+repo: aaf90ff main
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-06T03:13:18+08:00
+exit: 0

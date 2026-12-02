@@ -1,0 +1,1 @@
+The main side of the Recovery table in the vllm-omni#10508 description: 0.34, main + #11031 (`91da82fae`, same tree as `2280fd690`): 48 concurrent 95.7 s, 35 ok / 13 failed on preemption; 64 concurrent 115.4 s, 49 / 15. Ran at the same time as `-005618-…-after-034-fix11031` (GPU 2 / 3).

@@ -1,0 +1,1 @@
+Direction C mitigation, the defaults proposed in vllm-omni#9584 ([2, 4] + fused sampling, `bench/omni/deploy/qwen3-omni-pr9584.yaml`): Code2Wav 5.9 → 6.0 / 6.3 / 6.6 GiB (8 / 32 / 64 concurrent); both rounds at 64 all pass, latency comparable to the default. We posted the data as a comment on #9584.

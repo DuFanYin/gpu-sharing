@@ -1,0 +1,4 @@
+ready a 13738
+ready b 6982
+ready c 6982
+ready device 27722

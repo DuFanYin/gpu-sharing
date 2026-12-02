@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Follow runs that start after this command: key output lines, a heartbeat every HB seconds, suspected hangs;
+# exit after N runs have ended.
+# Usage: watch-runs [N=1] [HB=90]      (meant for Monitor: each output line is one event)
+set -uo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+want=${1:-1}; hb=${2:-90}
+seen_ends=$(mktemp); trap 'rm -f "$seen_ends"' EXIT   # runs whose end was already reported; state is not written into run directories (run records are append-only)
+start=$(date +%s); cur=""; seen=0; finished=0; last_hb=0; last_growth=$start; prev=0
+pattern='on GPU|req ·|[Ee]xit|[Nn]ot ready|[Ff]ail|[Nn]ot clean|[Uu]nclean|MPS|Error|Traceback'
+while true; do
+  now=$(date +%s)
+  d=$(command ls -td "$root"/local/runs/*/ 2>/dev/null | head -1)
+  if [ -n "$d" ] && [ "$d" != "$cur" ] && [ "$(stat -c %Y "$d")" -ge "$start" ]; then
+    cur=$d; seen=0
+    echo "run $(basename "$d") ($(grep -o -E '(ARM|MPS|MODELS)=[^ ]*' "$d/meta.txt" | tr '\n' ' '))"
+  fi
+  if [ -n "$cur" ]; then
+    n=$(wc -l < "$cur/output.txt" 2>/dev/null || echo 0)
+    if [ "$n" -gt "$seen" ]; then
+      sed -n "$((seen + 1)),${n}p" "$cur/output.txt" | grep -E "$pattern" | cut -c1-220
+      seen=$n
+    fi
+    size=$(du -sb "$cur" | cut -f1)
+    [ "$size" != "$prev" ] && { last_growth=$now; prev=$size; }
+  fi
+  # The end check scans every run that started after launch, not just the current one: when the next run
+  # starts within 15 s of the previous one ending, looking only at the current directory misses that end.
+  for r in "$root"/local/runs/*/; do
+    [ "$(stat -c %Y "$r")" -ge "$start" ] || continue
+    if grep -q '^exit:' "$r/meta.txt" 2>/dev/null && ! grep -qxF "$r" "$seen_ends"; then
+      echo "$r" >> "$seen_ends"
+      echo "end $(basename "$r") $(grep '^exit:' "$r/meta.txt")"
+      finished=$((finished + 1))
+      [ "$finished" -ge "$want" ] && exit 0
+    fi
+  done
+  util=$(nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits | tr -d ' ' | paste -sd/)
+  if [ $((now - last_hb)) -ge "$hb" ]; then
+    mark=$([ -n "$cur" ] && tail -1 "$cur/marks.txt" 2>/dev/null | cut -d' ' -f2-)
+    echo "[hb $(date +%H:%M:%S)] mark='${mark:-}' gpu%=$util engines=$(pgrep -fc '[v]llm serve') clients=$(pgrep -fc '[v]llm bench')"
+    last_hb=$now
+  fi
+  busy=$(echo "$util" | tr '/' '\n' | awk '$1 > 5 {b = 1} END {print b + 0}')
+  if [ -n "$cur" ] && [ $((now - last_growth)) -ge 180 ] && [ "$busy" = 0 ]; then
+    echo "STALL? run dir unchanged $((now - last_growth))s and GPUs idle; last: $(tail -1 "$cur/output.txt" | cut -c1-120)"
+    last_growth=$now
+  fi
+  sleep 15
+done

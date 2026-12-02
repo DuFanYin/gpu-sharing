@@ -1,0 +1,12 @@
+id: 20261124-005618-pr-reserve-repro-after-034-fix11031
+script: bench/scripts/pr-reserve-repro.sh 
+env: GPU=3 IMAGE=omni-dev:v0.34.0 LABEL=after-034-fix11031 SRC=<src>/vllm-omni-wt/ctl-10508-11031 
+start: 2026-11-24T00:56:18+08:00
+repo: a3f1182 main
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 21804 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 56510 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-24T01:05:14+08:00
+exit: 0

@@ -1,0 +1,3 @@
+A = Qwen3-1.7B, B = Qwen3-0.6B, both resident (KV 2g, util 0.08). B sends 20 back-to-back 32-token requests: B alone p50 0.065 / p90 0.065 / max 0.067 s; with A under 16 concurrent streams (max_tokens 512 each, temperature 0.8) p50 0.134 / p90 0.138 / max 0.139 s. A's generation throughput meanwhile was about 1309 token/s (A's log).
+
+The bare `wait` at the end of the script also waited for the two background engines, and hung until the outer `timeout 900` killed bench/record, so meta.txt has no end / exit lines; the EXIT trap cleaned up the processes, after which memory was back at 74,803 MiB. The script now waits only for the load loop.

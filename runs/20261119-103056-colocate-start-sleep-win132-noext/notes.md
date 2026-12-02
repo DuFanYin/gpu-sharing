@@ -1,0 +1,1 @@
+Extensible KV off, A sleeps at 136.4 s (inside B's profiling window): B reports AssertionError: Error in memory profiling. Initial free memory 67.17 GiB, current free memory 68.09 GiB (#56830 reproduced on 0.34). A wakes normally.

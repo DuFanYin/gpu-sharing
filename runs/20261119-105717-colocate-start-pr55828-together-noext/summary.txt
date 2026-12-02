@@ -1,0 +1,12 @@
+inst model            util  budget launch   load   prof   warm  ready  init_free consumed prof_kv  non_kv final_kv proc_GiB  status
+a    Qwen3-4B         0.30   28.50      1     18     45      -    112      92.39     8.27   18.16       -    18.16    29.71  ready
+      ~ Other processes on cuda:0 changed their device memory usage by 10.39 GiB while this instance was loading and profiling
+b    Qwen3-0.6B       0.06    5.70      0     18     43      -    108      93.05     1.89    1.76       -     1.76     6.72  ready
+      ~ Other processes on cuda:0 changed their device memory usage by 15.33 GiB while this instance was loading and profiling
+c    Qwen3-0.6B       0.06    5.74      1     18     42      -      -          -        -   -4.03       -        -        -  exit
+      ~ Other processes on cuda:0 changed their device memory usage by 13.38 GiB while this instance was loading and profiling
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:
+      ! RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+events: launch b 0.5, launch c 0.6, launch a 0.6, exit c 46.2, ready b 109.1, ready a 112.2
+device used at ready: 36.45 GiB of 95.59

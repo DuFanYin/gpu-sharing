@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 34.4,
+    "profile": 62.7,
+    "kv_tokens": 62.7,
+    "startup": 132.7,
+    "ready": 134.7
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.227448
+   ],
+   "profile": [
+    17.71
+   ],
+   "kv_tokens": [
+    128960.0
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.52,
+    2.17
+   ],
+   "ready": [],
+   "launch": 1.7,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "proc_mib_ready": 1256.0,
+   "proc_mib_woken": 27790.0
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "115",
+   "t": {
+    "load_done": 132.6
+   },
+   "errors": [
+    "AssertionError: Error in memory profiling. Initial free memory 67.17 GiB, current free memory 68.09 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init",
+    "AssertionError: Error in memory profiling. Initial free memory 67.17 GiB, current free memory 68.09 GiB. This happens when other processes sharing the same container release GPU memory while vLLM is profiling during init",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.875379
+   ],
+   "launch": 115.4,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": 0.0
+  }
+ ],
+ "events": {
+  "t0": 1795055460.7199233,
+  "launch a": 1795055462.3820333,
+  "launch b": 1795055576.0708458,
+  "ready a": 1795055595.4978428,
+  "sleep a": 1795055597.0757785,
+  "exit b": 1795055624.0281773,
+  "wake a http=200": 1795055624.4231486
+ },
+ "total_mib": 97887.0
+}

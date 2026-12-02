@@ -1,0 +1,1 @@
+#10594 final code (99203619d), serial, run alone: 396 s (the compile cache was cold when started alone); extensible KV grows to 2.25 / 5.43 GiB as usual; the three processes' memory 67166 / 14190 / 5638 MiB, exactly the same as main; 8/8, 32/32.

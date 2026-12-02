@@ -1,0 +1,4 @@
+ready a 0
+ready b 0
+ready c 0
+ready device 2

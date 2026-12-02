@@ -1,0 +1,9 @@
+id: 20261103-134300-17-concurrent-swap
+script: bench/scripts/17-concurrent-swap.sh 
+env: NIXIE=1 VLLM_BATCH_INVARIANT=1 
+start: 2026-11-03T13:43:00+08:00
+repo: eebf583 main (src dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T13:44:01+08:00
+exit: 0

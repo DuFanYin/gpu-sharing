@@ -1,0 +1,3 @@
+# Observations (2026-11-05)
+- shared + TIMESLICE=2 + NSYS, light, 80 requests per engine. compute-policy showed Medium during the run and was set back to Default at the end.
+- Timeline almost the same as with the default time slice (125741): the two engines strictly alternate, segment length p50 about 2.20 ms, about one swapped-out kernel per segment, each engine executing about 44% of the time. Throughput 4B about 245 / 1.7B about 438 tok/s, same as default. → On this card (RTX PRO 6000 Max-Q, driver 610.43.02), nvidia-smi compute-policy --set-timeslice has no measurable effect on the compute time slice across processes.

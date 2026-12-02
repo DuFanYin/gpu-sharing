@@ -1,0 +1,78 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 17.0,
+    "profile": 40.5,
+    "kv_tokens": 40.5,
+    "startup": 104.5,
+    "ready": 106.3
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.237426
+   ],
+   "profile": [
+    17.72
+   ],
+   "kv_tokens": [
+    128960.0
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.52,
+    6.37
+   ],
+   "ready": [],
+   "launch": 0.3,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "proc_mib_ready": 29976.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "70",
+   "t": {
+    "load_done": 86.1,
+    "profile": 110.9
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine (this flag also controls CPU memory reservation on the CPU backend, despite its name). See https:",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.563414
+   ],
+   "profile": [
+    -0.7
+   ],
+   "launch": 70.2,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795055032.648942,
+  "launch a": 1795055032.9133873,
+  "launch b": 1795055102.8986318,
+  "ready a": 1795055139.4308727,
+  "exit b": 1795055147.5939426
+ },
+ "total_mib": 97887.0
+}

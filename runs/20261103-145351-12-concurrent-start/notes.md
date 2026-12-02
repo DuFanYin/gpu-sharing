@@ -1,0 +1,1 @@
+main as is. START=together KV=util UTIL=0.06: all three failed (26 s), `Available KV cache memory` -3.57 / -1.03 / -2.27 GiB, error `No available memory for the cache blocks. The extensible KV cache already takes all device memory left after the model and its activations; ...` (the wording differs from 0.33.0; the cause is the same).

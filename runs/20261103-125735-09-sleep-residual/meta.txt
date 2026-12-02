@@ -1,0 +1,9 @@
+id: 20261103-125735-09-sleep-residual
+script: bench/scripts/09-sleep-residual.sh 
+env: EAGER=1 
+start: 2026-11-03T12:57:35+08:00
+repo: eebf583 main (src dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T12:57:58+08:00
+exit: 0

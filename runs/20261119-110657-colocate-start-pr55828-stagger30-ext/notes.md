@@ -1,0 +1,1 @@
+With the vLLM #55828 patch ported to v0.34.0 (local:vllm-upstream/patches/pr55828-v0.34.0, not in this repo). B 30 s later, extensible KV: both ready, KV 17.58 / 1.31 GiB = baseline (on main, B fails the post-warmup measurement).

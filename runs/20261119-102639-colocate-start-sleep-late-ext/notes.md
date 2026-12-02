@@ -1,0 +1,1 @@
+After A (sleep mode) is ready, B starts at 117.6 s, and A sleeps at 156 s (after B's profiling, before its post-warmup measurement). Extensible KV: B measures non_kv -23.4 GiB (what A freed counts as negative), is capped by the profiling capacity, and ends at 1.80 GiB, process 4.81 GiB, within its share; A wakes normally (27.04 GiB).

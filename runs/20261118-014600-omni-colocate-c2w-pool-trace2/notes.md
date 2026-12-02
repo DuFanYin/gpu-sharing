@@ -1,0 +1,1 @@
+# Same as above, also logging the allocator's live config: in the Code2Wav process it is max_split_size_mb:20 (set by `_scoped_allocator_max_split` in vLLM's GPUWorker.load_model), not in the environment variables. Root cause.

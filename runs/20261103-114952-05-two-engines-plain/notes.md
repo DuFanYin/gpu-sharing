@@ -1,0 +1,1 @@
+Without Nixie, two Qwen3-0.6B, each `--kv-cache-memory-bytes 3g --gpu-memory-utilization 0.06`, same request order as 02. All 14 requests correct, 0.064–0.071 s; switching engines makes no difference. CUDA graph 0.31 GiB (02 measured 0.06 GiB under Nixie), init 3.9 s.

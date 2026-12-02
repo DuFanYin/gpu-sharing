@@ -1,0 +1,95 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 18.2,
+    "profile": 20.2
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.777169
+   ],
+   "profile": [
+    -3.99
+   ],
+   "launch": 0.8,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 18.4,
+    "profile": 20.4
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.908336
+   ],
+   "profile": [
+    -1.51
+   ],
+   "launch": 0.8,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 18.0,
+    "profile": 20.1
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cache it defaults to 1.0)",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    3.027978
+   ],
+   "profile": [
+    -8.09
+   ],
+   "launch": 0.7,
+   "status": "exit",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795054512.0087142,
+  "launch c": 1795054512.695713,
+  "launch a": 1795054512.782826,
+  "launch b": 1795054512.8286607,
+  "exit c": 1795054536.6746364,
+  "exit a": 1795054536.6752534,
+  "exit b": 1795054537.1981957
+ },
+ "total_mib": 97887.0
+}

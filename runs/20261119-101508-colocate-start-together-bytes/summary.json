@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 18.7,
+    "kv_tokens": 20.4,
+    "ready": 105.8
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.333186
+   ],
+   "kv_tokens": [
+    13504.0
+   ],
+   "ready": [],
+   "launch": 0.7,
+   "status": "ready",
+   "budget_gib": 28.68,
+   "proc_mib_ready": 13738.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 18.3,
+    "kv_tokens": 20.5,
+    "ready": 105.8
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.908647
+   ],
+   "kv_tokens": [
+    17408.0
+   ],
+   "ready": [],
+   "launch": 0.8,
+   "status": "ready",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 6982.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 18.2,
+    "kv_tokens": 20.5,
+    "ready": 105.8
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.883584
+   ],
+   "kv_tokens": [
+    17408.0
+   ],
+   "ready": [],
+   "launch": 0.7,
+   "status": "ready",
+   "budget_gib": 5.74,
+   "proc_mib_ready": 6982.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795054512.0943139,
+  "launch a": 1795054512.7633393,
+  "launch c": 1795054512.8170626,
+  "launch b": 1795054512.8466852,
+  "ready a": 1795054618.3760898,
+  "ready c": 1795054618.3785183,
+  "ready b": 1795054618.3883617
+ },
+ "total_mib": 97887.0
+}

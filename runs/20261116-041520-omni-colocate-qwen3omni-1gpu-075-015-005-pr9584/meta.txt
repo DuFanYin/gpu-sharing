@@ -1,0 +1,12 @@
+id: 20261116-041520-omni-colocate-qwen3omni-1gpu-075-015-005-pr9584
+script: omni/scripts/omni-colocate.sh 
+env: CONC=8 32 64 64 LABEL=qwen3omni-1gpu-075-015-005-pr9584 N=1 
+start: 2026-11-16T04:15:20+08:00
+repo: 273dcaf main (script dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 32186 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-16T04:20:26+08:00
+exit: 1

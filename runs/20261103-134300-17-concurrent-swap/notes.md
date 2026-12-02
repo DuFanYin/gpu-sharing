@@ -1,0 +1,1 @@
+VLLM_BATCH_INVARIANT=1, NIXIE=1, `--pool 10g`. All 80 requests match the baseline, 0 failed; concurrent phase 7.3 s. The daemon log has 6 migration tasks, including two-way migrations of 1.88–2.75 GiB during the concurrent phase (for example 13:43:49 "shm -> gpu 2.75 GiB, gpu -> shm 1.88 GiB"); SHM 1.88 GiB at the end.

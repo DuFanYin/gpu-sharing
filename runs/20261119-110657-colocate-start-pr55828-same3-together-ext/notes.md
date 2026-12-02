@@ -1,0 +1,1 @@
+With the vLLM #55828 patch ported to v0.34.0 (local:vllm-upstream/patches/pr55828-v0.34.0, not in this repo). Three Qwen3-0.6B started at once, extensible KV: all ready, KV 1.31 GiB × 3 = baseline (all fail on main).

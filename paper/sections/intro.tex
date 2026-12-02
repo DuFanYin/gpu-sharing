@@ -1,0 +1,77 @@
+\section{Introduction}
+\label{sec:intro}
+
+Omni-modal models generate text and speech in one request by chaining models.
+Qwen3-Omni~\cite{qwen3omni} feeds a 30B mixture-of-experts \emph{Thinker} that
+writes text into a \emph{Talker} that turns it into audio codec tokens, and a
+\emph{Code2Wav} vocoder that turns the codes into a waveform. Serving systems
+such as vLLM-Omni~\cite{vllmomni} run each stage as its own engine process,
+stream partial outputs from stage to stage, and give every stage a fixed share
+of GPU memory at startup. On a single GPU---a workstation or edge box, or a
+small deployment that does not want three GPUs per replica---the three
+stages share one memory budget that is split once and never revisited.
+
+We measured Qwen3-Omni on one 96\,GB GPU. The stages need memory at
+different times, and which stage needs it depends on the workload: when long
+spoken answers share a prompt, the Talker's KV cache is 93\% full while the
+Thinker's \SI{7.4}{GiB} pool is empty, because the Thinker has finished
+writing and the Talker is still speaking; when every prompt is distinct, the
+Thinker's pool is full while the Talker's stays below a third (under S3)
+(\S\ref{sec:background}, \S\ref{sec:e7}). Static splits also fail outright.
+A Talker that runs out of KV blocks preempts requests, and in vLLM-Omni a
+preempted Talker request cannot be replayed: its decode state was built from
+streamed upstream input, so the request fails; on the default single-GPU
+split, 14 of 48 and 13--15 of 64 concurrent long spoken answers fail in every
+run. Splits that favor the Thinker crash the whole service when the vocoder's
+memory, which no stage budget covers, fills the GPU. Both failures have
+static fixes: admission control for the Talker, and re-capturing the
+vocoder's CUDA graphs once after startup, which drops \SI{3}{GiB} of cache
+its warmup leaves behind. With them, vLLM-Omni's default split serves every
+request---but no static split is best for every phase, because the stage that
+needs memory changes.
+
+Making stage memory elastic is harder than resizing a KV pool:
+\begin{itemize}
+\item \textbf{Not all memory is KV.} Allocator caches and CUDA-graph pools
+hold 7--8\,GiB of the GPU and are never returned.
+\item \textbf{Some stages must never be preempted.} Lending a non-replayable
+stage too little memory turns a slowdown into failures.
+\item \textbf{Lent memory must come back quickly.} Waiting for the requests
+that hold lent blocks took 30--90\,s in our first prototypes, longer than
+the burst that needed them.
+\end{itemize}
+
+We present \sys{}, a memory controller for stages that share one GPU. Each
+stage's KV pool is backed by CUDA virtual memory and committed in \SI{8}{MiB}
+chunks, so a stage can return memory to the driver and another can map it
+within milliseconds. Each stage keeps a \emph{base} equal to a static split
+and lends memory only while idle; a stage below its base gets it back
+when it needs it. A non-replayable stage admits a request only when its free
+pool also covers the expected growth of every running request, so it queues
+instead of preempting. When memory must come back from a replayable stage,
+\sys{} makes that stage's own scheduler preempt its newest requests, which
+releases borrowed blocks in \SI{0.16}{s} instead of waiting for requests to
+finish. Finally, \sys{} treats memory other than KV as part of the budget: it
+reserves headroom for the peak of the \emph{sum} of activations, trims
+allocator caches only when another stage is short, and drops the vocoder's
+CUDA graphs while it is idle and re-captures them before the next audio
+arrives.
+
+Our contributions are:
+\begin{itemize}
+\item A measurement of per-stage memory demand when an omni-modal pipeline
+shares one GPU, showing staggered KV demand, non-replayable preemption and a
+warmup cache that crashes static splits, with static fixes for the last two
+(\S\ref{sec:background}, \S\ref{sec:eval}).
+\item The design of \sys{}: lending with reclaimable bases, admission for
+non-replayable stages, preemption-cost-aware reclaim and release of CUDA-graph
+pools (\S\ref{sec:design}).
+\item A prototype that injects into unmodified vLLM~0.33 and vLLM-Omni in
+about 1{,}050 lines of Python (\S\ref{sec:impl}); the admission rule has been
+submitted to upstream vLLM-Omni.
+\item An evaluation against the best static split for each phase: from the
+default split, \sys{} finishes long text bursts 17--21\% and the largest
+spoken-answer burst 7\% sooner, stays within 4\% elsewhere and matches the
+best first-audio latency under Poisson arrivals, at the cost of Thinker
+recomputation (\S\ref{sec:eval}).
+\end{itemize}

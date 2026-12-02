@@ -1,0 +1,9 @@
+id: 20261103-112853-02-two-engines-swap
+script: timeout 1200 experiments/02-two-engines-swap/run.sh
+start: not recorded (backfilled; the directory time is the modification time of the last artifact)
+repo: none (no commits yet)
+nixie: eebf583
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+exit: 1
+backfilled: a run from before bin/record. script.sh is the original file from the time.

@@ -1,0 +1,352 @@
+req a48-46a: 61.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-47a: 68.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-48a: 76.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-40a: 84.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-15a: 84.6s text 2161 chars audio 6730454 bytes
+req a48-24a: 85.7s text 2372 chars audio 6826454 bytes
+req a48-1a: 86.2s text 2397 chars audio 6899414 bytes
+req a48-32a: 86.3s text 2372 chars audio 6880214 bytes
+req a48-10a: 86.3s text 2372 chars audio 6907094 bytes
+req a48-3a: 86.5s text 2161 chars audio 6918614 bytes
+req a48-11a: 87.1s text 2161 chars audio 6980054 bytes
+req a48-29a: 87.2s text 2373 chars audio 6976214 bytes
+req a48-4a: 87.6s text 2397 chars audio 7033814 bytes
+req a48-5a: 87.9s text 2295 chars audio 7076054 bytes
+req a48-28a: 88.1s text 2373 chars audio 7072214 bytes
+req a48-13a: 88.1s text 2161 chars audio 7072214 bytes
+req a48-6a: 88.1s text 2397 chars audio 7076054 bytes
+req a48-39a: 89.4s text 2373 chars audio 7268054 bytes
+req a48-2a: 89.7s text 2397 chars audio 7325654 bytes
+req a48-20a: 89.9s text 2372 chars audio 7321814 bytes
+req a48-30a: 89.9s text 2372 chars audio 7337174 bytes
+req a48-21a: 90.1s text 2372 chars audio 7371734 bytes
+req a48-25a: 90.2s text 2372 chars audio 7387094 bytes
+req a48-18a: 90.5s text 2372 chars audio 7429334 bytes
+req a48-12a: 90.6s text 2372 chars audio 7452374 bytes
+req a48-9a: 90.9s text 2372 chars audio 7498454 bytes
+req a48-45a: 90.9s text 2373 chars audio 7479254 bytes
+req a48-38a: 91.0s text 2373 chars audio 7490774 bytes
+req a48-19a: 91.2s text 2372 chars audio 7544534 bytes
+req a48-16a: 91.6s text 2372 chars audio 7605974 bytes
+req a48-36a: 91.7s text 2373 chars audio 7613654 bytes
+req a48-17a: 91.9s text 2372 chars audio 7659734 bytes
+req a48-41a: 91.9s text 2373 chars audio 7644374 bytes
+req a48-7a: 92.2s text 2397 chars audio 7728854 bytes
+req a48-22a: 92.3s text 2372 chars audio 7736534 bytes
+req a48-43a: 92.4s text 2373 chars audio 7744214 bytes
+req a48-8a: 92.8s text 2372 chars audio 7847894 bytes
+req a48-26a: 93.1s text 2372 chars audio 7917014 bytes
+req a48-33a: 93.5s text 2373 chars audio 7963094 bytes
+req a48-23a: 93.5s text 2372 chars audio 7974614 bytes
+req a48-42a: 93.5s text 2373 chars audio 8001494 bytes
+req a48-31a: 93.8s text 2373 chars audio 8055254 bytes
+req a48-35a: 94.1s text 2373 chars audio 8132054 bytes
+req a48-37a: 94.4s text 2373 chars audio 8193494 bytes
+req a48-14a: 94.4s text 2372 chars audio 8212694 bytes
+req a48-44a: 94.5s text 2373 chars audio 8224214 bytes
+req a48-34a: 94.6s text 2373 chars audio 8254934 bytes
+req a48-27a: 97.6s text 2372 chars audio 9038294 bytes
+req a64-60a: 23.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-64a: 29.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-62a: 34.8s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-61a: 35.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-59a: 40.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-63a: 40.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-58a: 46.4s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-57a: 52.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-54a: 58.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-52a: 65.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-56a: 71.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-53a: 78.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-55a: 85.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-38a: 91.3s text 2256 chars audio 6342614 bytes
+req a64-18a: 92.1s text 2256 chars audio 6430934 bytes
+req a64-28a: 92.1s text 2256 chars audio 6427094 bytes
+req a64-21a: 92.7s text 2256 chars audio 6492374 bytes
+req a64-29a: 93.6s text 2256 chars audio 6573014 bytes
+req a64-48a: 94.1s text 2356 chars audio 6603734 bytes
+req a64-27a: 94.7s text 2256 chars audio 6672854 bytes
+req a64-5a: 94.8s text 2211 chars audio 6695894 bytes
+req a64-19a: 94.9s text 2211 chars audio 6715094 bytes
+req a64-25a: 95.0s text 2256 chars audio 6718934 bytes
+req a64-31a: 95.2s text 2256 chars audio 6718934 bytes
+req a64-39a: 95.4s text 2256 chars audio 6734294 bytes
+req a64-37a: 95.6s text 2256 chars audio 6761174 bytes
+req a64-47a: 95.7s text 2356 chars audio 6761174 bytes
+req a64-23a: 95.8s text 2256 chars audio 6799574 bytes
+req a64-11a: 96.3s text 2460 chars audio 6837974 bytes
+req a64-6a: 96.7s text 2211 chars audio 6887894 bytes
+req a64-33a: 96.7s text 2256 chars audio 6884054 bytes
+req a64-24a: 97.0s text 2256 chars audio 6914774 bytes
+req a64-42a: 97.1s text 2256 chars audio 6918614 bytes
+req a64-13a: 97.3s text 2211 chars audio 6964694 bytes
+req a64-22a: 97.5s text 2256 chars audio 6968534 bytes
+req a64-45a: 97.5s text 2356 chars audio 6953174 bytes
+req a64-50a: 97.6s text 2356 chars audio 6968534 bytes
+req a64-14a: 97.6s text 2211 chars audio 7006934 bytes
+req a64-17a: 97.8s text 2460 chars audio 7026134 bytes
+req a64-15a: 98.0s text 2211 chars audio 7064534 bytes
+req a64-35a: 98.1s text 2256 chars audio 7068374 bytes
+req a64-30a: 98.2s text 2256 chars audio 7091414 bytes
+req a64-34a: 98.7s text 2256 chars audio 7172054 bytes
+req a64-9a: 98.8s text 2455 chars audio 7195094 bytes
+req a64-36a: 99.1s text 2256 chars audio 7225814 bytes
+req a64-3a: 99.1s text 2211 chars audio 7248854 bytes
+req a64-40a: 99.4s text 2256 chars audio 7268054 bytes
+req a64-32a: 99.7s text 2256 chars audio 7317974 bytes
+req a64-8a: 99.9s text 2460 chars audio 7383254 bytes
+req a64-16a: 100.0s text 2460 chars audio 7387094 bytes
+req a64-20a: 100.2s text 2256 chars audio 7417814 bytes
+req a64-43a: 100.2s text 2356 chars audio 7410134 bytes
+req a64-2a: 100.4s text 2436 chars audio 7490774 bytes
+req a64-4a: 100.5s text 2436 chars audio 7502294 bytes
+req a64-51a: 100.8s text 2356 chars audio 7552214 bytes
+req a64-49a: 100.9s text 2356 chars audio 7556054 bytes
+req a64-26a: 100.9s text 2256 chars audio 7579094 bytes
+req a64-44a: 101.0s text 2356 chars audio 7602134 bytes
+req a64-41a: 101.1s text 2356 chars audio 7632854 bytes
+req a64-12a: 101.3s text 2460 chars audio 7705814 bytes
+req a64-10a: 102.1s text 2460 chars audio 7893974 bytes
+req a64-7a: 102.5s text 2436 chars audio 7989974 bytes
+req a64-1a: 103.1s text 2436 chars audio 8147414 bytes
+req a64-46a: 103.2s text 2356 chars audio 8132054 bytes
+req b32-4b: 9.3s text 238 chars audio 659414 bytes
+req b32-3b: 10.4s text 238 chars audio 674774 bytes
+req b32-9b: 10.6s text 238 chars audio 705494 bytes
+req b32-5b: 10.7s text 238 chars audio 713174 bytes
+req b32-6b: 13.1s text 238 chars audio 628694 bytes
+req b32-7b: 13.5s text 238 chars audio 697814 bytes
+req b32-1b: 13.5s text 238 chars audio 701654 bytes
+req b32-14b: 17.6s text 238 chars audio 686294 bytes
+req b32-15b: 17.8s text 246 chars audio 713174 bytes
+req b32-2b: 17.8s text 247 chars audio 720854 bytes
+req b32-16b: 19.2s text 238 chars audio 682454 bytes
+req b32-12b: 19.2s text 238 chars audio 690134 bytes
+req b32-19b: 19.9s text 238 chars audio 655574 bytes
+req b32-11b: 21.4s text 238 chars audio 655574 bytes
+req b32-8b: 21.5s text 229 chars audio 670934 bytes
+req b32-13b: 21.6s text 238 chars audio 678614 bytes
+req b32-20b: 21.9s text 238 chars audio 693974 bytes
+req b32-18b: 25.0s text 238 chars audio 697814 bytes
+req b32-10b: 25.1s text 238 chars audio 736214 bytes
+req b32-25b: 25.5s text 238 chars audio 667094 bytes
+req b32-24b: 25.8s text 238 chars audio 713174 bytes
+req b32-23b: 26.4s text 239 chars audio 632534 bytes
+req b32-21b: 26.6s text 238 chars audio 659414 bytes
+req b32-29b: 26.8s text 229 chars audio 670934 bytes
+req b32-31b: 27.0s text 238 chars audio 690134 bytes
+req b32-26b: 27.0s text 238 chars audio 693974 bytes
+req b32-30b: 27.0s text 238 chars audio 705494 bytes
+req b32-22b: 27.0s text 229 chars audio 693974 bytes
+req b32-32b: 27.0s text 255 chars audio 709334 bytes
+req b32-27b: 27.0s text 238 chars audio 720854 bytes
+req b32-28b: 27.1s text 238 chars audio 755414 bytes
+req b32-17b: 27.2s text 238 chars audio 778454 bytes
+req b48-4b: 9.0s text 229 chars audio 740054 bytes
+req b48-1b: 10.0s text 239 chars audio 674774 bytes
+req b48-8b: 10.2s text 238 chars audio 697814 bytes
+req b48-2b: 10.5s text 238 chars audio 751574 bytes
+req b48-3b: 10.8s text 238 chars audio 801494 bytes
+req b48-15b: 13.9s text 238 chars audio 670934 bytes
+req b48-5b: 14.0s text 238 chars audio 678614 bytes
+req b48-9b: 14.3s text 238 chars audio 690134 bytes
+req b48-12b: 14.5s text 238 chars audio 709334 bytes
+req b48-6b: 16.8s text 238 chars audio 693974 bytes
+req b48-14b: 19.2s text 238 chars audio 740054 bytes
+req b48-11b: 19.9s text 238 chars audio 686294 bytes
+req b48-7b: 19.9s text 238 chars audio 701654 bytes
+req b48-16b: 20.3s text 238 chars audio 786134 bytes
+req b48-25b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9e824c661841383c', 'error_stage_id': 
+req b48-29b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-89e42c542a99aeb3', 'error_stage_id': 
+req b48-28b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-906d7dee2e648b89', 'error_stage_id': 
+req b48-31b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9d203284bf71afd0', 'error_stage_id': 
+req b48-23b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b7d112942dc97ab1', 'error_stage_id': 
+req b48-26b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-808b669f50e1bd86', 'error_stage_id': 
+req b48-19b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ba2131795922d59f', 'error_stage_id': 
+req b48-35b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-837eb34ae2a89820', 'error_stage_id': 
+req b48-37b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b98952fa7b86df88', 'error_stage_id': 
+req b48-30b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aff3ad24a0ad6b0c', 'error_stage_id': 
+req b48-34b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae824649744a22e0', 'error_stage_id': 
+req b48-36b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9c5d398d77652d35', 'error_stage_id': 
+req b48-41b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a92747880107db88', 'error_stage_id': 
+req b48-42b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ab22f61ae69f920c', 'error_stage_id': 
+req b48-39b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-88032877aaeb1b05', 'error_stage_id': 
+req b48-32b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b4b59245d36f4d9d', 'error_stage_id': 
+req b48-40b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a458bfc3ae5e52ae', 'error_stage_id': 
+req b48-43b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8cde80d176be90d8', 'error_stage_id': 
+req b48-10b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-856236149652207f', 'error_stage_id': 
+req b48-22b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-83799db6604edbdc', 'error_stage_id': 
+req b48-24b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8b170262344527ef', 'error_stage_id': 
+req b48-17b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9ca665a9b67160e0', 'error_stage_id': 
+req b48-38b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b8653423280de9e4', 'error_stage_id': 
+req b48-46b: 21.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b06e9c1279efc8eb', 'error_stage_id': 
+req b48-13b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9b7875489446628b', 'error_stage_id': 
+req b48-27b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-82b9c29ba86382c4', 'error_stage_id': 
+req b48-20b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a0656b326c09b53b', 'error_stage_id': 
+req b48-45b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9db10f0c6e4d1e38', 'error_stage_id': 
+req b48-44b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae5f966ecd7c886f', 'error_stage_id': 
+req b48-18b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9c8e9b31c6307597', 'error_stage_id': 
+req b48-33b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8be9f1b4139c8f43', 'error_stage_id': 
+req b48-21b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bf60937589d7a4e0', 'error_stage_id': 
+req b48-48b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a3349f270d0209c7', 'error_stage_id': 
+req b48-47b: 21.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-adf74ef72d6c425f', 'error_stage_id': 
+req t32-2t: 24.6s text 2249 chars audio 0 bytes
+req t32-5t: 24.7s text 2282 chars audio 0 bytes
+req t32-1t: 24.7s text 2234 chars audio 0 bytes
+req t32-4t: 24.7s text 2191 chars audio 0 bytes
+req t32-3t: 24.7s text 2209 chars audio 0 bytes
+req t32-8t: 25.0s text 2379 chars audio 0 bytes
+req t32-12t: 25.0s text 2203 chars audio 0 bytes
+req t32-7t: 25.0s text 2228 chars audio 0 bytes
+req t32-6t: 25.0s text 2218 chars audio 0 bytes
+req t32-13t: 26.6s text 2320 chars audio 0 bytes
+req t32-10t: 26.6s text 2155 chars audio 0 bytes
+req t32-11t: 26.6s text 2328 chars audio 0 bytes
+req t32-16t: 28.1s text 2236 chars audio 0 bytes
+req t32-9t: 28.2s text 2179 chars audio 0 bytes
+req t32-14t: 28.2s text 2277 chars audio 0 bytes
+req t32-17t: 28.2s text 2218 chars audio 0 bytes
+req t32-15t: 28.2s text 2215 chars audio 0 bytes
+req t32-18t: 28.2s text 2225 chars audio 0 bytes
+req t32-21t: 28.3s text 2167 chars audio 0 bytes
+req t32-19t: 28.3s text 2200 chars audio 0 bytes
+req t32-22t: 28.3s text 2160 chars audio 0 bytes
+req t32-26t: 28.3s text 2216 chars audio 0 bytes
+req t32-23t: 28.3s text 2210 chars audio 0 bytes
+req t32-20t: 32.5s text 2239 chars audio 0 bytes
+req t32-29t: 37.8s text 2235 chars audio 0 bytes
+req t32-28t: 37.8s text 2198 chars audio 0 bytes
+req t32-24t: 37.8s text 2192 chars audio 0 bytes
+req t32-27t: 37.8s text 2255 chars audio 0 bytes
+req t32-30t: 37.8s text 2248 chars audio 0 bytes
+req t32-31t: 37.8s text 2231 chars audio 0 bytes
+req t32-32t: 37.8s text 2275 chars audio 0 bytes
+req t32-25t: 37.8s text 2187 chars audio 0 bytes
+req t64-1t: 25.1s text 2294 chars audio 0 bytes
+req t64-4t: 25.2s text 2220 chars audio 0 bytes
+req t64-3t: 25.2s text 2190 chars audio 0 bytes
+req t64-6t: 25.2s text 2232 chars audio 0 bytes
+req t64-7t: 25.2s text 2293 chars audio 0 bytes
+req t64-2t: 25.5s text 2250 chars audio 0 bytes
+req t64-8t: 25.5s text 2233 chars audio 0 bytes
+req t64-5t: 25.5s text 2255 chars audio 0 bytes
+req t64-16t: 25.5s text 2281 chars audio 0 bytes
+req t64-10t: 27.1s text 2225 chars audio 0 bytes
+req t64-11t: 27.1s text 2231 chars audio 0 bytes
+req t64-13t: 27.1s text 2200 chars audio 0 bytes
+req t64-9t: 28.6s text 2233 chars audio 0 bytes
+req t64-17t: 30.2s text 2245 chars audio 0 bytes
+req t64-12t: 30.2s text 2239 chars audio 0 bytes
+req t64-21t: 30.5s text 2256 chars audio 0 bytes
+req t64-19t: 31.4s text 2324 chars audio 0 bytes
+req t64-15t: 31.4s text 2235 chars audio 0 bytes
+req t64-18t: 31.8s text 2286 chars audio 0 bytes
+req t64-23t: 32.6s text 2243 chars audio 0 bytes
+req t64-14t: 32.6s text 2237 chars audio 0 bytes
+req t64-20t: 33.0s text 2169 chars audio 0 bytes
+req t64-24t: 33.8s text 2285 chars audio 0 bytes
+req t64-27t: 41.0s text 2266 chars audio 0 bytes
+req t64-25t: 51.2s text 2249 chars audio 0 bytes
+req t64-22t: 51.2s text 2191 chars audio 0 bytes
+req t64-30t: 51.2s text 2242 chars audio 0 bytes
+req t64-28t: 51.2s text 2227 chars audio 0 bytes
+req t64-32t: 51.3s text 2250 chars audio 0 bytes
+req t64-26t: 51.3s text 2219 chars audio 0 bytes
+req t64-31t: 51.3s text 2217 chars audio 0 bytes
+req t64-29t: 51.3s text 2267 chars audio 0 bytes
+req t64-33t: 52.8s text 2209 chars audio 0 bytes
+req t64-36t: 52.8s text 2196 chars audio 0 bytes
+req t64-35t: 52.8s text 2269 chars audio 0 bytes
+req t64-34t: 52.8s text 2185 chars audio 0 bytes
+req t64-39t: 54.3s text 2226 chars audio 0 bytes
+req t64-40t: 56.0s text 2221 chars audio 0 bytes
+req t64-37t: 56.0s text 2203 chars audio 0 bytes
+req t64-38t: 56.6s text 2212 chars audio 0 bytes
+req t64-41t: 57.4s text 2200 chars audio 0 bytes
+req t64-43t: 57.4s text 2225 chars audio 0 bytes
+req t64-42t: 57.8s text 2143 chars audio 0 bytes
+req t64-45t: 57.9s text 2091 chars audio 0 bytes
+req t64-48t: 57.9s text 2248 chars audio 0 bytes
+req t64-44t: 57.9s text 2191 chars audio 0 bytes
+req t64-50t: 57.9s text 2162 chars audio 0 bytes
+req t64-47t: 68.7s text 2310 chars audio 0 bytes
+req t64-52t: 71.0s text 2307 chars audio 0 bytes
+req t64-51t: 71.0s text 2257 chars audio 0 bytes
+req t64-54t: 71.0s text 2252 chars audio 0 bytes
+req t64-46t: 71.0s text 2237 chars audio 0 bytes
+req t64-53t: 71.0s text 2172 chars audio 0 bytes
+req t64-49t: 71.0s text 2212 chars audio 0 bytes
+req t64-57t: 71.0s text 2212 chars audio 0 bytes
+req t64-60t: 71.1s text 2183 chars audio 0 bytes
+req t64-55t: 71.1s text 2194 chars audio 0 bytes
+req t64-59t: 71.1s text 2268 chars audio 0 bytes
+req t64-56t: 71.1s text 2272 chars audio 0 bytes
+req t64-58t: 71.1s text 2306 chars audio 0 bytes
+req t64-64t: 71.1s text 2220 chars audio 0 bytes
+req t64-62t: 71.2s text 2225 chars audio 0 bytes
+req t64-61t: 71.2s text 2188 chars audio 0 bytes
+req t64-63t: 71.2s text 2206 chars audio 0 bytes
+req m64-1a: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b0e3f43c796ea554', 'error_stage_id': 
+req m64-3a: 0.0s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-812c32f56800fc69', 'error_stage_id': 
+req m64-6b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b008d03b147d8f1c', 'error_stage_id': 
+req m64-2b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-944f5144c0224b9a', 'error_stage_id': 
+req m64-7a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8566cebdbd5b5785', 'error_stage_id': 
+req m64-10b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ad9712a17cb0e885', 'error_stage_id': 
+req m64-4b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-82a1019617180c34', 'error_stage_id': 
+req m64-9a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bd47edd4882ba8e2', 'error_stage_id': 
+req m64-5a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-83beba524abcbcde', 'error_stage_id': 
+req m64-8b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aa613ac3e4c111c6', 'error_stage_id': 
+req m64-13a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-965379590ec30298', 'error_stage_id': 
+req m64-17a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8eb213d91f1ac9f1', 'error_stage_id': 
+req m64-12b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a56fde919b57de8d', 'error_stage_id': 
+req m64-14b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-85fd4469a1c1775e', 'error_stage_id': 
+req m64-11a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a26eb3ad59f7112e', 'error_stage_id': 
+req m64-21a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-898d9d3c0c4ec646', 'error_stage_id': 
+req m64-19a: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9eb8c9a0e9d4e251', 'error_stage_id': 
+req m64-16b: 0.1s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9bcc089b4eb52485', 'error_stage_id': 
+req m64-18b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8d0e04798e7fb71b', 'error_stage_id': 
+req m64-15a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-96f4d0252c9c21de', 'error_stage_id': 
+req m64-20b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b6e68d01c4fb5564', 'error_stage_id': 
+req m64-22b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ab6d60acb1ebbfbd', 'error_stage_id': 
+req m64-25a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a134aa06a03e927c', 'error_stage_id': 
+req m64-23a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-be56eed3aedad458', 'error_stage_id': 
+req m64-24b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8bb7665149a2e577', 'error_stage_id': 
+req m64-26b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b7624c66e6a994c2', 'error_stage_id': 
+req m64-27a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bfb36060cb7b87ee', 'error_stage_id': 
+req m64-28b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-85111b0b8a84ecef', 'error_stage_id': 
+req m64-29a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9532587e67ffc9ce', 'error_stage_id': 
+req m64-31a: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ba01ddddf28a057f', 'error_stage_id': 
+req m64-32b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a88f90a3217eb7ad', 'error_stage_id': 
+req m64-30b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-82a6b149dce5a720', 'error_stage_id': 
+req m64-34b: 0.2s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-abcb62194f223128', 'error_stage_id': 
+req m64-33a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ac73a9985e9c6049', 'error_stage_id': 
+req m64-35a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bae637f953347c1c', 'error_stage_id': 
+req m64-37a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8de482527d26959a', 'error_stage_id': 
+req m64-39a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-aa50032635af93c9', 'error_stage_id': 
+req m64-36b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9014fe71c45bf47c', 'error_stage_id': 
+req m64-38b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9460cd1c3d3e02c1', 'error_stage_id': 
+req m64-40b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-abf8a05187e47364', 'error_stage_id': 
+req m64-43a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9fa3a95c8d3d7997', 'error_stage_id': 
+req m64-45a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a3615ef2620cc85a', 'error_stage_id': 
+req m64-41a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-990efbce50e4fdd3', 'error_stage_id': 
+req m64-44b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bc72c69b21160684', 'error_stage_id': 
+req m64-47a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b1b4adea73323bca', 'error_stage_id': 
+req m64-46b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8752e0e7618706bc', 'error_stage_id': 
+req m64-49a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-867d6d0e2e3a56fb', 'error_stage_id': 
+req m64-42b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a00ed075b28650a9', 'error_stage_id': 
+req m64-51a: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8a49e02a4706fc1c', 'error_stage_id': 
+req m64-50b: 0.3s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-ae4c147fc2819152', 'error_stage_id': 
+req m64-48b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9cca097dd199688a', 'error_stage_id': 
+req m64-53a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-8ade3f711e88c49e', 'error_stage_id': 
+req m64-52b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-94681035bccd9f69', 'error_stage_id': 
+req m64-55a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9c776b11e04ac10c', 'error_stage_id': 
+req m64-57a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9218c2316465dbfe', 'error_stage_id': 
+req m64-54b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b747f1af1f5bec21', 'error_stage_id': 
+req m64-56b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-99ca7ab160c2f7ca', 'error_stage_id': 
+req m64-61a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b20760392e25e6be', 'error_stage_id': 
+req m64-59a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bf8fe1f227d7b07c', 'error_stage_id': 
+req m64-63a: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-9d5b718f30a4a541', 'error_stage_id': 
+req m64-60b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-bc64c12f1e25d86e', 'error_stage_id': 
+req m64-64b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-b25a8c9fb66cb90e', 'error_stage_id': 
+req m64-62b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-84b1cd2a2ceb60c3', 'error_stage_id': 
+req m64-58b: 0.4s text 0 chars audio 0 bytes ERROR {'error': {'message': 'The server had an error while processing your request.', 'type': 'InternalServerError', 'param': None, 'code': 500, 'request_id': 'chatcmpl-a5236e4c2c6552e5', 'error_stage_id': 

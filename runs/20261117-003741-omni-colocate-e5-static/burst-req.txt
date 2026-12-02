@@ -1,0 +1,144 @@
+req b32-24: 58.9s text 2323 chars audio 6619094 bytes
+req b32-8: 59.2s text 2323 chars audio 6680534 bytes
+req b32-7: 59.4s text 2268 chars audio 6718934 bytes
+req b32-29: 59.7s text 2262 chars audio 6722774 bytes
+req b32-2: 60.2s text 2268 chars audio 6826454 bytes
+req b32-17: 60.2s text 2323 chars audio 6814934 bytes
+req b32-4: 60.3s text 2352 chars audio 6837974 bytes
+req b32-12: 60.6s text 2323 chars audio 6887894 bytes
+req b32-18: 60.8s text 2323 chars audio 6907094 bytes
+req b32-30: 61.2s text 2323 chars audio 6960854 bytes
+req b32-5: 61.3s text 2268 chars audio 7006934 bytes
+req b32-19: 61.6s text 2323 chars audio 7022294 bytes
+req b32-20: 61.6s text 2323 chars audio 7041494 bytes
+req b32-27: 61.8s text 2323 chars audio 7072214 bytes
+req b32-3: 61.9s text 2323 chars audio 7095254 bytes
+req b32-9: 61.9s text 2323 chars audio 7106774 bytes
+req b32-15: 62.1s text 2323 chars audio 7137494 bytes
+req b32-25: 62.2s text 2323 chars audio 7160534 bytes
+req b32-16: 62.4s text 2323 chars audio 7206614 bytes
+req b32-32: 62.6s text 2262 chars audio 7221974 bytes
+req b32-28: 63.0s text 2323 chars audio 7302614 bytes
+req b32-14: 63.6s text 2352 chars audio 7460054 bytes
+req b32-31: 63.7s text 2323 chars audio 7452374 bytes
+req b32-6: 63.7s text 2352 chars audio 7483094 bytes
+req b32-10: 64.1s text 2352 chars audio 7567574 bytes
+req b32-26: 64.3s text 2323 chars audio 7582934 bytes
+req b32-1: 64.5s text 2476 chars audio 7609814 bytes
+req b32-11: 64.5s text 2323 chars audio 7609814 bytes
+req b32-13: 64.6s text 2323 chars audio 7655894 bytes
+req b32-22: 64.6s text 2323 chars audio 7625174 bytes
+req b32-21: 64.8s text 2323 chars audio 7701974 bytes
+req b32-23: 64.8s text 2323 chars audio 7694294 bytes
+req b48-44: 22.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-39: 28.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-43: 29.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-40: 35.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-46: 36.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-41: 43.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-47: 44.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-38: 51.4s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-45: 52.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-34: 59.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-37: 60.8s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-32: 68.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-48: 69.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b48-25: 75.0s text 2402 chars audio 6189014 bytes
+req b48-17: 75.7s text 2275 chars audio 6261974 bytes
+req b48-12: 75.8s text 2275 chars audio 6269654 bytes
+req b48-23: 76.1s text 2402 chars audio 6323414 bytes
+req b48-31: 76.4s text 2402 chars audio 6346454 bytes
+req b48-36: 76.6s text 2402 chars audio 6381014 bytes
+req b48-16: 78.7s text 2275 chars audio 6715094 bytes
+req b48-35: 79.3s text 2402 chars audio 6784214 bytes
+req b48-11: 79.3s text 2310 chars audio 6803414 bytes
+req b48-30: 79.7s text 2402 chars audio 6834134 bytes
+req b48-13: 79.7s text 2310 chars audio 6857174 bytes
+req b48-22: 80.4s text 2402 chars audio 6968534 bytes
+req b48-4: 80.5s text 2310 chars audio 6980054 bytes
+req b48-15: 80.5s text 2275 chars audio 6980054 bytes
+req b48-28: 80.9s text 2402 chars audio 7037654 bytes
+req b48-1: 81.1s text 2365 chars audio 7083734 bytes
+req b48-10: 81.1s text 2413 chars audio 7095254 bytes
+req b48-7: 81.5s text 2310 chars audio 7133654 bytes
+req b48-29: 81.5s text 2402 chars audio 7125974 bytes
+req b48-21: 81.8s text 2402 chars audio 7202774 bytes
+req b48-20: 81.9s text 2402 chars audio 7218134 bytes
+req b48-6: 82.3s text 2310 chars audio 7317974 bytes
+req b48-27: 82.4s text 2402 chars audio 7333334 bytes
+req b48-18: 82.6s text 2275 chars audio 7344854 bytes
+req b48-9: 82.6s text 2310 chars audio 7344854 bytes
+req b48-14: 82.6s text 2275 chars audio 7367894 bytes
+req b48-5: 82.6s text 2413 chars audio 7406294 bytes
+req b48-19: 82.8s text 2402 chars audio 7437014 bytes
+req b48-33: 82.8s text 2402 chars audio 7452374 bytes
+req b48-2: 82.9s text 2413 chars audio 7483094 bytes
+req b48-8: 83.2s text 2413 chars audio 7556054 bytes
+req b48-24: 83.3s text 2402 chars audio 7540694 bytes
+req b48-26: 83.3s text 2402 chars audio 7552214 bytes
+req b48-3: 83.5s text 2413 chars audio 7644374 bytes
+req b48-42: 102.3s text 2402 chars audio 7091414 bytes
+req b64-14: 24.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-13: 31.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-39: 31.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-2: 38.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-40: 38.8s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-9: 45.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-35: 46.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-12: 53.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-47: 54.4s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-15: 61.8s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-43: 63.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-6: 70.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-44: 72.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-46: 79.8s text 2307 chars audio 6450134 bytes
+req b64-23: 81.0s text 2307 chars audio 6588374 bytes
+req b64-3: 81.7s text 2267 chars audio 6657494 bytes
+req b64-8: 82.6s text 2232 chars audio 6757334 bytes
+req b64-25: 83.0s text 2307 chars audio 6788054 bytes
+req b64-38: 83.2s text 2307 chars audio 6784214 bytes
+req b64-58: 83.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req b64-42: 83.7s text 2307 chars audio 6818774 bytes
+req b64-10: 84.0s text 2232 chars audio 6857174 bytes
+req b64-26: 84.2s text 2307 chars audio 6861014 bytes
+req b64-34: 84.4s text 2307 chars audio 6868694 bytes
+req b64-17: 84.7s text 2337 chars audio 6895574 bytes
+req b64-5: 84.7s text 2267 chars audio 6899414 bytes
+req b64-4: 85.3s text 2232 chars audio 6941654 bytes
+req b64-36: 85.7s text 2307 chars audio 6964694 bytes
+req b64-28: 85.9s text 2307 chars audio 6983894 bytes
+req b64-37: 86.3s text 2307 chars audio 7018454 bytes
+req b64-20: 86.4s text 2337 chars audio 7049174 bytes
+req b64-24: 86.7s text 2307 chars audio 7064534 bytes
+req b64-19: 86.7s text 2337 chars audio 7083734 bytes
+req b64-18: 87.2s text 2307 chars audio 7137494 bytes
+req b64-22: 87.3s text 2307 chars audio 7160534 bytes
+req b64-29: 88.2s text 2307 chars audio 7291094 bytes
+req b64-33: 88.6s text 2307 chars audio 7329494 bytes
+req b64-32: 88.6s text 2307 chars audio 7321814 bytes
+req b64-7: 89.5s text 2232 chars audio 7490774 bytes
+req b64-41: 89.6s text 2307 chars audio 7479254 bytes
+req b64-11: 89.7s text 2337 chars audio 7509974 bytes
+req b64-31: 89.8s text 2307 chars audio 7509974 bytes
+req b64-30: 90.0s text 2307 chars audio 7552214 bytes
+req b64-27: 90.2s text 2307 chars audio 7582934 bytes
+req b64-21: 90.3s text 2337 chars audio 7621334 bytes
+req b64-16: 91.3s text 2337 chars audio 7790294 bytes
+req b64-1: 91.4s text 2337 chars audio 7797974 bytes
+req b64-48: 93.5s text 2307 chars audio 8178134 bytes
+req b64-64: 116.9s text 2341 chars audio 6434774 bytes
+req b64-49: 117.9s text 2341 chars audio 7076054 bytes
+req b64-50: 118.1s text 2341 chars audio 6949334 bytes
+req b64-59: 118.2s text 2341 chars audio 6776534 bytes
+req b64-55: 119.5s text 2341 chars audio 7129814 bytes
+req b64-56: 120.1s text 2341 chars audio 7191254 bytes
+req b64-45: 120.3s text 2341 chars audio 7371734 bytes
+req b64-62: 120.3s text 2341 chars audio 7241174 bytes
+req b64-57: 120.8s text 2341 chars audio 7279574 bytes
+req b64-51: 120.9s text 2341 chars audio 7475414 bytes
+req b64-54: 120.9s text 2341 chars audio 7406294 bytes
+req b64-52: 121.1s text 2341 chars audio 7740374 bytes
+req b64-53: 121.2s text 2341 chars audio 7540694 bytes
+req b64-61: 121.5s text 2341 chars audio 7598294 bytes
+req b64-63: 122.0s text 2341 chars audio 7652054 bytes
+req b64-60: 122.0s text 2341 chars audio 7751894 bytes

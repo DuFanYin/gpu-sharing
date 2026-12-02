@@ -1,0 +1,191 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 17.8,
+    "profile": 20.9,
+    "startup": 108.4,
+    "warm": 111.4,
+    "kv_tokens": 111.4,
+    "extended": 111.4,
+    "ready": 112.4
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.879651
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 6.12 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    92.82,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.76
+   ],
+   "warm": [
+    85.23,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    192.0,
+    1.31,
+    5.7
+   ],
+   "kv_tokens": [
+    12288.0
+   ],
+   "extended": [
+    192.0,
+    1.31
+   ],
+   "ready": [],
+   "launch": 0.6,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 7.54,
+   "proc_mib_ready": 4418.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 17.8,
+    "profile": 20.9,
+    "startup": 108.3,
+    "warm": 111.4,
+    "kv_tokens": 111.4,
+    "extended": 111.4,
+    "ready": 112.4
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.867132
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 3.81 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    92.82,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.47
+   ],
+   "warm": [
+    85.24,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    192.0,
+    1.31,
+    5.7
+   ],
+   "kv_tokens": [
+    12288.0
+   ],
+   "extended": [
+    192.0,
+    1.31
+   ],
+   "ready": [],
+   "launch": 0.5,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 7.53,
+   "proc_mib_ready": 4418.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "0",
+   "t": {
+    "load_done": 17.8,
+    "profile": 20.8,
+    "startup": 108.3,
+    "warm": 111.4,
+    "kv_tokens": 111.4,
+    "extended": 111.4,
+    "ready": 112.4
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.859134
+   ],
+   "other_procs": [
+    "Other processes on cuda:0 changed their device memory usage by 8.49 GiB while this instance was loading and profiling"
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    92.89,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.23
+   ],
+   "warm": [
+    85.64,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    192.0,
+    1.31,
+    5.7
+   ],
+   "kv_tokens": [
+    12288.0
+   ],
+   "extended": [
+    192.0,
+    1.31
+   ],
+   "ready": [],
+   "launch": 0.5,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 7.2,
+   "proc_mib_ready": 4418.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795057620.7085006,
+  "launch c": 1795057621.1707304,
+  "launch b": 1795057621.2344675,
+  "launch a": 1795057621.2686474,
+  "ready c": 1795057733.8928468,
+  "ready a": 1795057733.9149714,
+  "ready b": 1795057733.9161782
+ },
+ "total_mib": 97887.0
+}

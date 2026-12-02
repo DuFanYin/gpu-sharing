@@ -1,0 +1,12 @@
+id: 20261116-233545-26-graphremap-gb10
+script: gpu-sharing/bench/scripts/26-graphremap.sh 
+env: LABEL=gb10 
+start: 2026-11-16T23:35:45+08:00
+repo: 8783e95 main (script dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 32186 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-16T23:36:47+08:00
+exit: 0

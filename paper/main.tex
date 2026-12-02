@@ -1,0 +1,84 @@
+% Anonymous review version (sigconf, as used by ACM workshops / conferences such as EuroMLSys; drop review,anonymous for the camera-ready version)
+\documentclass[sigconf,review,anonymous]{acmart}
+\settopmatter{printfolios=true}
+\setcopyright{none}
+\acmConference[Under review]{}{}{}
+
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta}
+% Shared figure style: palette (blue / orange for the two kinds of series, blue shades for configurations that add features step by step), light grid, only left / bottom axes
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{gridc}{HTML}{E4E3DF}
+\definecolor{fillc}{HTML}{F0EFEC}
+\definecolor{cBlue}{HTML}{2A78D6}
+\definecolor{cOrange}{HTML}{EB6834}
+\definecolor{cB250}{HTML}{86B6EF}
+\definecolor{cB400}{HTML}{3987E5}
+\definecolor{cB600}{HTML}{184F95}
+\definecolor{cO150}{HTML}{F7C3AE}
+\pgfplotsset{paper/.style={
+  axis lines*=left, axis line style={ink2, line width=0.4pt},
+  tick style={ink2, line width=0.4pt}, major tick length=2pt,
+  ymajorgrids, grid style={gridc, line width=0.4pt},
+  tick label style={font=\scriptsize, text=ink2}, label style={font=\scriptsize, text=ink},
+  legend style={font=\scriptsize, draw=none, fill=none, text=ink},
+  legend cell align=left}}
+\usepackage{xcolor}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\sys}{\textsc{Ebb}} % working name, to be decided later
+
+\begin{document}
+
+\title{\sys: Pipeline-Aware Elastic GPU Memory for Single-GPU Omni-Modal Serving}
+
+\author{Anonymous}
+\affiliation{\institution{Anonymous}\country{}}
+
+\begin{abstract}
+Omni-modal models such as Qwen3-Omni run as a pipeline of stages---a Thinker
+that writes text, a Talker that turns it into audio codes, and a
+vocoder---and serving systems give each stage a fixed slice of GPU memory at
+startup. On a single 96\,GB GPU we find that which stage runs out of memory
+depends on the workload and changes within a run: with a shared prompt the
+Talker's KV pool is 93\% full while the Thinker's is empty, and with distinct
+prompts the Thinker is full. Static splits also fail outright, in two ways
+with simple fixes: a Talker that runs out of KV preempts requests it cannot
+replay, which admission control prevents, and the vocoder's CUDA-graph warmup
+leaves about \SI{3}{GiB} of cache that crashes Thinker-favoring splits, which
+one re-capture after startup removes. Even with both fixes, no static split
+is best for every phase: the split that serves spoken answers fastest slows
+long text answers, and vice versa. \sys{} starts from the default split and
+lets co-located stages lend and reclaim memory at run time through CUDA
+virtual memory, reclaiming through the scheduler's own preemption on stages
+that can replay. Against the best static split for each phase, an oracle no
+single split reaches, \sys{} finishes bursts of long text answers 17--21\%
+sooner and the largest spoken-answer burst 7\% sooner, stays within 4\% on
+the other phases, and under Poisson arrivals delivers the first audio as fast
+as the best static split with shorter tails, at the cost of Thinker
+recomputation.
+\end{abstract}
+
+\ccsdesc[500]{Computer systems organization~Cloud computing}
+\ccsdesc[300]{Software and its engineering~Memory management}
+\keywords{LLM serving, omni-modal models, GPU memory management, CUDA virtual memory}
+
+\maketitle
+
+\input{sections/intro}
+\input{sections/background}
+\input{sections/design}
+\input{sections/impl}
+\input{sections/eval}
+\input{sections/related}
+\input{sections/discussion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}

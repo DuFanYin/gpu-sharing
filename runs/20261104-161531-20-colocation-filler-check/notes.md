@@ -1,0 +1,1 @@
+- Filler client check (lib/filler.py): the filler starts sending requests 29 ms after e1 finishes measuring, and completes 256 requests with 0 errors in the remaining 27.4 s; pmon shows SM activity on e1 in 24/26 s of that time. The new filler is usable.

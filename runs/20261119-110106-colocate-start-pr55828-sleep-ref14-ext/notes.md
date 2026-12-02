@@ -1,0 +1,1 @@
+With the vLLM #55828 (per-process accounting) patch ported to v0.34.0 (local:vllm-upstream/patches/pr55828-v0.34.0, not in this repo; 5 files mounted read-only). Neighbor A sleeps at B start +14 s (AssertionError on main): B ready, KV 1.31 GiB = baseline, process 4.31 GiB, within its share; warning 'Other processes released 23.82 GiB'. A wakes normally.

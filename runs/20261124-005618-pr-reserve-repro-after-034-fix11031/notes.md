@@ -1,0 +1,1 @@
+The PR side of the Recovery table in the vllm-omni#10508 description: PR `84456179f` + #11031 cherry-picked for the test (`c130ea457`): 48 concurrent 104.2 s, 48/48; 64 concurrent 130.3 s, 64/64; 0 preemptions on the PR side (28 on main).

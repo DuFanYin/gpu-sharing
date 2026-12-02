@@ -1,0 +1,1 @@
+L1 plus `--sleep-mode-offload-cudagraph`. Awake / asleep: e0 4986 / 1190 MiB, e1 7634 / 1690 MiB (in 124424, e1 was 7232 / 1328). Sleep e1 0.105–0.112 s, e0 0.053–0.055 s; wake e0 0.059–0.064 s, e1 0.110–0.113 s. init 20.9 / 21.0 s, compile 9.35 / 9.28 s (0.09 s in the other two runs; with this option on, the compile cache missed). All output correct.

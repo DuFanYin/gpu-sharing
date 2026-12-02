@@ -1,0 +1,1 @@
+With the vLLM #55828 (per-process accounting) patch ported to v0.34.0 (local:vllm-upstream/patches/pr55828-v0.34.0, not in this repo; 5 files mounted read-only). Serial, extensible KV off: KV 17.72 / 1.45 / 1.45 GiB, process memory 29.27 / 6.41 / 6.41 GiB, exactly the same as main: single-instance behavior is unchanged.

@@ -1,0 +1,12 @@
+id: 20261105-190822-22-timeslice-smoke
+script: bench/scripts/22-timeslice.sh 
+env: LABEL=smoke 
+start: 2026-11-05T19:08:22+08:00
+repo: e3bef54 main
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-05T19:08:34+08:00
+exit: 0

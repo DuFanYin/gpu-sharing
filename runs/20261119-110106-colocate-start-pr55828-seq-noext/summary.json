@@ -1,0 +1,131 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "seq",
+   "t": {
+    "load_done": 18.8,
+    "profile": 43.5,
+    "kv_tokens": 43.5,
+    "startup": 105.7,
+    "ready": 107.4
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.004864
+   ],
+   "profile": [
+    17.72
+   ],
+   "kv_tokens": [
+    128960.0
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.52,
+    0.22
+   ],
+   "ready": [],
+   "launch": 2.2,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "proc_mib_ready": 29976.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "seq",
+   "t": {
+    "load_done": 125.2,
+    "profile": 150.4,
+    "kv_tokens": 150.4,
+    "startup": 213.5,
+    "ready": 215.2
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.697442
+   ],
+   "profile": [
+    1.45
+   ],
+   "kv_tokens": [
+    13568.0
+   ],
+   "startup": [
+    65.02,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.36,
+    0.12
+   ],
+   "ready": [],
+   "launch": 109.6,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "proc_mib_ready": 6562.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "seq",
+   "t": {
+    "load_done": 236.5,
+    "profile": 259.4,
+    "kv_tokens": 259.4,
+    "startup": 319.5,
+    "ready": 321.2
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.858938
+   ],
+   "profile": [
+    1.45
+   ],
+   "kv_tokens": [
+    13568.0
+   ],
+   "startup": [
+    58.61,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.36,
+    0.12
+   ],
+   "ready": [],
+   "launch": 219.6,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "proc_mib_ready": 6562.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795057270.3931844,
+  "launch a": 1795057272.543338,
+  "ready a": 1795057378.2178206,
+  "launch b": 1795057380.0181031,
+  "ready b": 1795057485.729949,
+  "launch c": 1795057490.0029504,
+  "ready c": 1795057591.6554544
+ },
+ "total_mib": 97887.0
+}

@@ -1,0 +1,1 @@
+START=together KV=bytes (2g) UTIL=0.15: all three started at once. All ready (23–24 s), 17,424 tokens each, requests normal. Checking processes right after the script ended, the three vllm serve were still listed; a few seconds later they were gone and memory was back at 74,803 MiB, so they were most likely still exiting at the first check.

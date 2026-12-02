@@ -1,0 +1,352 @@
+req a48-38a: 16.0s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-41a: 17.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-1a: 26.4s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-45a: 26.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-42a: 33.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-44a: 33.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-39a: 40.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-47a: 41.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-24a: 48.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-43a: 49.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-40a: 56.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-46a: 57.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-36a: 64.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-48a: 66.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a48-5a: 73.4s text 2105 chars audio 6108374 bytes
+req a48-2a: 74.0s text 2105 chars audio 6165974 bytes
+req a48-4a: 74.3s text 2105 chars audio 6223574 bytes
+req a48-11a: 74.9s text 2105 chars audio 6311894 bytes
+req a48-30a: 78.1s text 2352 chars audio 6761174 bytes
+req a48-14a: 78.8s text 2352 chars audio 6876374 bytes
+req a48-26a: 79.3s text 2352 chars audio 6933974 bytes
+req a48-22a: 79.3s text 2352 chars audio 6957014 bytes
+req a48-23a: 79.7s text 2352 chars audio 7003094 bytes
+req a48-7a: 80.5s text 2403 chars audio 7133654 bytes
+req a48-13a: 80.8s text 2403 chars audio 7160534 bytes
+req a48-33a: 80.8s text 2352 chars audio 7141334 bytes
+req a48-29a: 80.8s text 2352 chars audio 7160534 bytes
+req a48-25a: 80.8s text 2352 chars audio 7149014 bytes
+req a48-3a: 81.0s text 2349 chars audio 7225814 bytes
+req a48-16a: 81.2s text 2352 chars audio 7218134 bytes
+req a48-18a: 81.2s text 2352 chars audio 7214294 bytes
+req a48-17a: 81.2s text 2352 chars audio 7218134 bytes
+req a48-9a: 81.3s text 2403 chars audio 7294934 bytes
+req a48-32a: 81.4s text 2352 chars audio 7283414 bytes
+req a48-31a: 81.5s text 2352 chars audio 7294934 bytes
+req a48-12a: 81.6s text 2403 chars audio 7337174 bytes
+req a48-19a: 81.7s text 2352 chars audio 7333334 bytes
+req a48-10a: 81.7s text 2403 chars audio 7352534 bytes
+req a48-6a: 82.2s text 2403 chars audio 7475414 bytes
+req a48-27a: 82.2s text 2352 chars audio 7471574 bytes
+req a48-34a: 82.4s text 2346 chars audio 7483094 bytes
+req a48-35a: 82.4s text 2352 chars audio 7479254 bytes
+req a48-37a: 82.5s text 2352 chars audio 7517654 bytes
+req a48-20a: 82.9s text 2352 chars audio 7671254 bytes
+req a48-15a: 83.3s text 2352 chars audio 7771094 bytes
+req a48-21a: 83.5s text 2352 chars audio 7809494 bytes
+req a48-8a: 84.0s text 2403 chars audio 7932374 bytes
+req a48-28a: 85.5s text 2352 chars audio 8308694 bytes
+req a64-7a: 16.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-43a: 17.7s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-3a: 33.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-44a: 34.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-4a: 40.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-41a: 41.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-2a: 48.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-46a: 49.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-42a: 56.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-45a: 57.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-39a: 64.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-47a: 65.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-40a: 72.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-49a: 74.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-38a: 81.8s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-48a: 83.5s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req a64-32a: 87.7s text 2413 chars audio 6749654 bytes
+req a64-6a: 88.2s text 2410 chars audio 6818774 bytes
+req a64-5a: 89.7s text 2392 chars audio 6968534 bytes
+req a64-36a: 89.8s text 2413 chars audio 6957014 bytes
+req a64-26a: 90.8s text 2413 chars audio 7056854 bytes
+req a64-1a: 91.0s text 2314 chars audio 7110614 bytes
+req a64-30a: 91.4s text 2413 chars audio 7099094 bytes
+req a64-17a: 91.7s text 2392 chars audio 7125974 bytes
+req a64-8a: 92.1s text 2392 chars audio 7168214 bytes
+req a64-16a: 92.6s text 2392 chars audio 7210454 bytes
+req a64-10a: 93.1s text 2392 chars audio 7252694 bytes
+req a64-28a: 93.7s text 2413 chars audio 7298774 bytes
+req a64-20a: 93.9s text 2413 chars audio 7317974 bytes
+req a64-12a: 94.1s text 2410 chars audio 7337174 bytes
+req a64-23a: 94.2s text 2413 chars audio 7352534 bytes
+req a64-13a: 94.3s text 2410 chars audio 7364054 bytes
+req a64-31a: 94.4s text 2413 chars audio 7356374 bytes
+req a64-14a: 94.6s text 2392 chars audio 7402454 bytes
+req a64-18a: 94.7s text 2413 chars audio 7398614 bytes
+req a64-29a: 94.9s text 2413 chars audio 7440854 bytes
+req a64-37a: 95.5s text 2413 chars audio 7513814 bytes
+req a64-15a: 95.9s text 2410 chars audio 7586774 bytes
+req a64-9a: 96.2s text 2410 chars audio 7632854 bytes
+req a64-21a: 96.2s text 2392 chars audio 7632854 bytes
+req a64-11a: 96.5s text 2410 chars audio 7655894 bytes
+req a64-25a: 96.5s text 2413 chars audio 7640534 bytes
+req a64-24a: 96.5s text 2413 chars audio 7663574 bytes
+req a64-22a: 96.8s text 2413 chars audio 7725014 bytes
+req a64-19a: 98.7s text 2413 chars audio 8055254 bytes
+req a64-35a: 99.1s text 2413 chars audio 8116694 bytes
+req a64-34a: 99.6s text 2413 chars audio 8197334 bytes
+req a64-33a: 99.8s text 2413 chars audio 8235734 bytes
+req a64-27a: 101.0s text 2413 chars audio 8489174 bytes
+req a64-50a: 124.7s text 2403 chars audio 6945494 bytes
+req a64-52a: 126.7s text 2418 chars audio 7145174 bytes
+req a64-56a: 127.1s text 2414 chars audio 7252694 bytes
+req a64-54a: 127.6s text 2429 chars audio 7509974 bytes
+req a64-61a: 127.7s text 2414 chars audio 7225814 bytes
+req a64-59a: 128.1s text 2405 chars audio 7125974 bytes
+req a64-62a: 128.2s text 2426 chars audio 7152854 bytes
+req a64-51a: 128.4s text 2405 chars audio 7556054 bytes
+req a64-53a: 129.1s text 2415 chars audio 7609814 bytes
+req a64-55a: 129.4s text 2424 chars audio 7705814 bytes
+req a64-57a: 129.5s text 2418 chars audio 7682774 bytes
+req a64-60a: 129.8s text 2427 chars audio 7705814 bytes
+req a64-58a: 130.1s text 2430 chars audio 7832534 bytes
+req a64-63a: 130.4s text 2398 chars audio 7821014 bytes
+req a64-64a: 133.0s text 2413 chars audio 8516054 bytes
+req b32-1b: 4.8s text 229 chars audio 613334 bytes
+req b32-5b: 5.3s text 238 chars audio 690134 bytes
+req b32-4b: 7.7s text 238 chars audio 736214 bytes
+req b32-10b: 8.4s text 238 chars audio 663254 bytes
+req b32-12b: 8.5s text 238 chars audio 678614 bytes
+req b32-2b: 10.5s text 247 chars audio 763094 bytes
+req b32-13b: 12.8s text 238 chars audio 697814 bytes
+req b32-6b: 14.2s text 239 chars audio 717014 bytes
+req b32-8b: 14.9s text 239 chars audio 659414 bytes
+req b32-3b: 15.9s text 238 chars audio 701654 bytes
+req b32-7b: 16.3s text 247 chars audio 663254 bytes
+req b32-16b: 17.8s text 238 chars audio 697814 bytes
+req b32-18b: 19.1s text 238 chars audio 717014 bytes
+req b32-9b: 20.0s text 238 chars audio 693974 bytes
+req b32-15b: 21.1s text 238 chars audio 766934 bytes
+req b32-17b: 21.4s text 238 chars audio 682454 bytes
+req b32-23b: 22.9s text 238 chars audio 728534 bytes
+req b32-11b: 23.7s text 239 chars audio 682454 bytes
+req b32-14b: 24.8s text 229 chars audio 670934 bytes
+req b32-21b: 25.4s text 229 chars audio 644054 bytes
+req b32-19b: 26.4s text 238 chars audio 693974 bytes
+req b32-27b: 27.8s text 238 chars audio 686294 bytes
+req b32-25b: 28.7s text 238 chars audio 663254 bytes
+req b32-24b: 29.7s text 238 chars audio 663254 bytes
+req b32-22b: 31.1s text 238 chars audio 717014 bytes
+req b32-20b: 31.8s text 238 chars audio 720854 bytes
+req b32-28b: 32.7s text 240 chars audio 693974 bytes
+req b32-26b: 32.8s text 247 chars audio 717014 bytes
+req b32-29b: 33.1s text 238 chars audio 647894 bytes
+req b32-31b: 33.5s text 238 chars audio 740054 bytes
+req b32-30b: 33.6s text 238 chars audio 759254 bytes
+req b32-32b: 33.8s text 238 chars audio 705494 bytes
+req b48-1b: 6.1s text 238 chars audio 717014 bytes
+req b48-3b: 6.7s text 238 chars audio 640214 bytes
+req b48-5b: 6.8s text 238 chars audio 644054 bytes
+req b48-9b: 6.8s text 238 chars audio 644054 bytes
+req b48-2b: 6.9s text 238 chars audio 693974 bytes
+req b48-6b: 11.5s text 238 chars audio 755414 bytes
+req b48-15b: 12.6s text 238 chars audio 678614 bytes
+req b48-4b: 12.9s text 238 chars audio 743894 bytes
+req b48-7b: 13.1s text 238 chars audio 774614 bytes
+req b48-13b: 15.3s text 246 chars audio 713174 bytes
+req b48-10b: 15.3s text 229 chars audio 597974 bytes
+req b48-14b: 17.2s text 238 chars audio 732374 bytes
+req b48-20b: 17.6s text 238 chars audio 659414 bytes
+req b48-12b: 17.9s text 239 chars audio 690134 bytes
+req b48-8b: 18.0s text 239 chars audio 701654 bytes
+req b48-16b: 21.5s text 238 chars audio 717014 bytes
+req b48-17b: 22.2s text 238 chars audio 678614 bytes
+req b48-18b: 23.7s text 238 chars audio 690134 bytes
+req b48-26b: 24.1s text 238 chars audio 728534 bytes
+req b48-22b: 24.3s text 238 chars audio 763094 bytes
+req b48-21b: 26.3s text 238 chars audio 705494 bytes
+req b48-24b: 27.1s text 238 chars audio 636374 bytes
+req b48-11b: 28.8s text 238 chars audio 747734 bytes
+req b48-19b: 29.3s text 238 chars audio 713174 bytes
+req b48-29b: 30.5s text 239 chars audio 697814 bytes
+req b48-23b: 30.7s text 246 chars audio 740054 bytes
+req b48-27b: 32.2s text 238 chars audio 690134 bytes
+req b48-30b: 33.2s text 221 chars audio 628694 bytes
+req b48-25b: 33.4s text 239 chars audio 678614 bytes
+req b48-28b: 36.1s text 239 chars audio 774614 bytes
+req b48-31b: 36.4s text 238 chars audio 682454 bytes
+req b48-34b: 36.7s text 238 chars audio 751574 bytes
+req b48-35b: 38.4s text 238 chars audio 747734 bytes
+req b48-32b: 39.4s text 238 chars audio 701654 bytes
+req b48-36b: 40.8s text 246 chars audio 701654 bytes
+req b48-39b: 41.6s text 239 chars audio 690134 bytes
+req b48-33b: 41.6s text 238 chars audio 690134 bytes
+req b48-38b: 41.8s text 238 chars audio 705494 bytes
+req b48-41b: 44.1s text 239 chars audio 667094 bytes
+req b48-37b: 46.0s text 239 chars audio 740054 bytes
+req b48-40b: 46.0s text 238 chars audio 751574 bytes
+req b48-42b: 47.0s text 238 chars audio 644054 bytes
+req b48-43b: 47.3s text 238 chars audio 736214 bytes
+req b48-44b: 47.4s text 238 chars audio 655574 bytes
+req b48-45b: 47.5s text 239 chars audio 674774 bytes
+req b48-47b: 47.8s text 238 chars audio 667094 bytes
+req b48-48b: 47.9s text 238 chars audio 686294 bytes
+req b48-46b: 48.1s text 238 chars audio 747734 bytes
+req t32-1t: 10.0s text 2253 chars audio 0 bytes
+req t32-4t: 10.1s text 2209 chars audio 0 bytes
+req t32-7t: 10.1s text 2268 chars audio 0 bytes
+req t32-6t: 10.1s text 2173 chars audio 0 bytes
+req t32-12t: 10.1s text 2227 chars audio 0 bytes
+req t32-3t: 10.5s text 2152 chars audio 0 bytes
+req t32-10t: 20.1s text 2165 chars audio 0 bytes
+req t32-11t: 20.2s text 2255 chars audio 0 bytes
+req t32-5t: 20.2s text 2255 chars audio 0 bytes
+req t32-15t: 20.2s text 2210 chars audio 0 bytes
+req t32-9t: 20.2s text 2226 chars audio 0 bytes
+req t32-2t: 20.6s text 2272 chars audio 0 bytes
+req t32-8t: 30.2s text 2270 chars audio 0 bytes
+req t32-16t: 30.2s text 2300 chars audio 0 bytes
+req t32-14t: 30.2s text 2195 chars audio 0 bytes
+req t32-17t: 30.2s text 2209 chars audio 0 bytes
+req t32-13t: 30.2s text 2277 chars audio 0 bytes
+req t32-20t: 30.6s text 2211 chars audio 0 bytes
+req t32-24t: 40.2s text 2200 chars audio 0 bytes
+req t32-21t: 40.2s text 2210 chars audio 0 bytes
+req t32-19t: 40.2s text 2195 chars audio 0 bytes
+req t32-18t: 40.2s text 2175 chars audio 0 bytes
+req t32-22t: 40.2s text 2251 chars audio 0 bytes
+req t32-28t: 40.6s text 2217 chars audio 0 bytes
+req t32-27t: 50.2s text 2201 chars audio 0 bytes
+req t32-30t: 50.3s text 2175 chars audio 0 bytes
+req t32-25t: 50.3s text 2193 chars audio 0 bytes
+req t32-23t: 50.3s text 2167 chars audio 0 bytes
+req t32-26t: 50.3s text 2260 chars audio 0 bytes
+req t32-31t: 50.7s text 2298 chars audio 0 bytes
+req t32-32t: 56.1s text 2293 chars audio 0 bytes
+req t32-29t: 56.1s text 2210 chars audio 0 bytes
+req t64-5t: 9.9s text 2282 chars audio 0 bytes
+req t64-3t: 10.0s text 2202 chars audio 0 bytes
+req t64-2t: 10.0s text 2171 chars audio 0 bytes
+req t64-11t: 10.0s text 2291 chars audio 0 bytes
+req t64-1t: 10.0s text 2226 chars audio 0 bytes
+req t64-7t: 10.4s text 2367 chars audio 0 bytes
+req t64-4t: 20.0s text 2222 chars audio 0 bytes
+req t64-6t: 20.1s text 2173 chars audio 0 bytes
+req t64-15t: 20.1s text 2193 chars audio 0 bytes
+req t64-9t: 20.1s text 2390 chars audio 0 bytes
+req t64-8t: 20.1s text 2276 chars audio 0 bytes
+req t64-13t: 20.5s text 2264 chars audio 0 bytes
+req t64-10t: 30.0s text 2138 chars audio 0 bytes
+req t64-18t: 30.0s text 2193 chars audio 0 bytes
+req t64-14t: 30.0s text 2217 chars audio 0 bytes
+req t64-16t: 30.0s text 2268 chars audio 0 bytes
+req t64-12t: 30.0s text 2208 chars audio 0 bytes
+req t64-17t: 30.4s text 2260 chars audio 0 bytes
+req t64-21t: 40.3s text 2198 chars audio 0 bytes
+req t64-25t: 40.4s text 2273 chars audio 0 bytes
+req t64-22t: 40.4s text 2233 chars audio 0 bytes
+req t64-23t: 40.4s text 2239 chars audio 0 bytes
+req t64-19t: 40.4s text 2338 chars audio 0 bytes
+req t64-27t: 40.8s text 2261 chars audio 0 bytes
+req t64-20t: 50.5s text 2227 chars audio 0 bytes
+req t64-34t: 50.5s text 2315 chars audio 0 bytes
+req t64-29t: 50.5s text 2232 chars audio 0 bytes
+req t64-24t: 50.5s text 2242 chars audio 0 bytes
+req t64-26t: 50.5s text 2157 chars audio 0 bytes
+req t64-30t: 50.9s text 2260 chars audio 0 bytes
+req t64-28t: 60.6s text 2284 chars audio 0 bytes
+req t64-40t: 60.7s text 2197 chars audio 0 bytes
+req t64-31t: 60.7s text 2239 chars audio 0 bytes
+req t64-32t: 60.7s text 2162 chars audio 0 bytes
+req t64-37t: 60.7s text 2215 chars audio 0 bytes
+req t64-35t: 61.1s text 2205 chars audio 0 bytes
+req t64-33t: 70.9s text 2271 chars audio 0 bytes
+req t64-36t: 70.9s text 2294 chars audio 0 bytes
+req t64-42t: 70.9s text 2282 chars audio 0 bytes
+req t64-45t: 70.9s text 2241 chars audio 0 bytes
+req t64-39t: 70.9s text 2301 chars audio 0 bytes
+req t64-41t: 71.3s text 2316 chars audio 0 bytes
+req t64-38t: 80.9s text 2340 chars audio 0 bytes
+req t64-47t: 80.9s text 2200 chars audio 0 bytes
+req t64-46t: 80.9s text 2171 chars audio 0 bytes
+req t64-49t: 80.9s text 2185 chars audio 0 bytes
+req t64-43t: 80.9s text 2242 chars audio 0 bytes
+req t64-44t: 81.3s text 2224 chars audio 0 bytes
+req t64-51t: 90.9s text 2258 chars audio 0 bytes
+req t64-54t: 90.9s text 2199 chars audio 0 bytes
+req t64-53t: 90.9s text 2205 chars audio 0 bytes
+req t64-48t: 90.9s text 2238 chars audio 0 bytes
+req t64-50t: 90.9s text 2170 chars audio 0 bytes
+req t64-52t: 91.3s text 2234 chars audio 0 bytes
+req t64-57t: 101.0s text 2267 chars audio 0 bytes
+req t64-56t: 101.1s text 2241 chars audio 0 bytes
+req t64-55t: 101.1s text 2401 chars audio 0 bytes
+req t64-61t: 101.1s text 2140 chars audio 0 bytes
+req t64-58t: 101.1s text 2294 chars audio 0 bytes
+req t64-60t: 101.5s text 2150 chars audio 0 bytes
+req t64-59t: 109.5s text 2251 chars audio 0 bytes
+req t64-62t: 109.5s text 2178 chars audio 0 bytes
+req t64-64t: 109.5s text 2246 chars audio 0 bytes
+req t64-63t: 109.5s text 2209 chars audio 0 bytes
+req m64-4b: 8.4s text 229 chars audio 644054 bytes
+req m64-6b: 9.3s text 238 chars audio 690134 bytes
+req m64-8b: 11.4s text 229 chars audio 655574 bytes
+req m64-12b: 14.0s text 246 chars audio 663254 bytes
+req m64-10b: 14.8s text 229 chars audio 663254 bytes
+req m64-2b: 15.8s text 238 chars audio 1120214 bytes
+req m64-14b: 16.2s text 239 chars audio 674774 bytes
+req m64-18b: 16.5s text 238 chars audio 732374 bytes
+req m64-20b: 17.2s text 229 chars audio 693974 bytes
+req m64-16b: 19.1s text 247 chars audio 759254 bytes
+req m64-24b: 21.0s text 229 chars audio 682454 bytes
+req m64-30b: 21.1s text 229 chars audio 693974 bytes
+req m64-22b: 21.3s text 246 chars audio 740054 bytes
+req m64-26b: 26.5s text 238 chars audio 717014 bytes
+req m64-32b: 27.0s text 229 chars audio 586454 bytes
+req m64-28b: 27.2s text 238 chars audio 755414 bytes
+req m64-34b: 29.0s text 239 chars audio 717014 bytes
+req m64-42b: 29.6s text 238 chars audio 697814 bytes
+req m64-38b: 29.8s text 239 chars audio 720854 bytes
+req m64-40b: 30.0s text 247 chars audio 755414 bytes
+req m64-36b: 33.4s text 239 chars audio 678614 bytes
+req m64-46b: 33.8s text 229 chars audio 663254 bytes
+req m64-44b: 34.1s text 238 chars audio 709334 bytes
+req m64-50b: 42.8s text 247 chars audio 678614 bytes
+req m64-54b: 43.8s text 238 chars audio 740054 bytes
+req m64-52b: 47.6s text 239 chars audio 674774 bytes
+req m64-48b: 48.0s text 238 chars audio 686294 bytes
+req m64-60b: 50.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-56b: 53.9s text 221 chars audio 690134 bytes
+req m64-58b: 55.2s text 229 chars audio 663254 bytes
+req m64-61a: 58.9s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-64b: 59.1s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-62b: 59.5s text 229 chars audio 609494 bytes
+req m64-63a: 72.3s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-51a: 79.6s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-7a: 90.2s text 0 chars audio 0 bytes ERROR {'error': {'message': "Request was preempted and this stage cannot replay its decode state; the output generated so far is truncated. Raise the stage's gpu_memory_utilization or lower max_num_seqs to 
+req m64-49a: 96.7s text 2190 chars audio 6208214 bytes
+req m64-17a: 97.0s text 2246 chars audio 6584534 bytes
+req m64-25a: 98.6s text 2403 chars audio 6757334 bytes
+req m64-33a: 98.7s text 2270 chars audio 6772694 bytes
+req m64-1a: 98.9s text 2394 chars audio 6918614 bytes
+req m64-21a: 99.1s text 2246 chars audio 6891734 bytes
+req m64-5a: 99.1s text 2338 chars audio 6949334 bytes
+req m64-11a: 99.3s text 2338 chars audio 6968534 bytes
+req m64-57a: 99.3s text 2190 chars audio 6592214 bytes
+req m64-9a: 99.5s text 2338 chars audio 6999254 bytes
+req m64-3a: 99.7s text 2394 chars audio 7049174 bytes
+req m64-13a: 100.0s text 2338 chars audio 7102934 bytes
+req m64-55a: 100.1s text 2190 chars audio 6799574 bytes
+req m64-15a: 100.2s text 2338 chars audio 7141334 bytes
+req m64-19a: 100.6s text 2246 chars audio 7191254 bytes
+req m64-59a: 101.6s text 2190 chars audio 7083734 bytes
+req m64-29a: 101.8s text 2403 chars audio 7390934 bytes
+req m64-23a: 102.0s text 2246 chars audio 7502294 bytes
+req m64-53a: 102.1s text 2282 chars audio 7268054 bytes
+req m64-31a: 102.2s text 2320 chars audio 7429334 bytes
+req m64-41a: 102.3s text 2407 chars audio 7371734 bytes
+req m64-45a: 102.4s text 2389 chars audio 7387094 bytes
+req m64-35a: 102.5s text 2320 chars audio 7479254 bytes
+req m64-39a: 103.0s text 2357 chars audio 7594454 bytes
+req m64-37a: 103.1s text 2407 chars audio 7571414 bytes
+req m64-47a: 103.1s text 2389 chars audio 7571414 bytes
+req m64-27a: 104.1s text 2403 chars audio 7982294 bytes
+req m64-43a: 105.0s text 2407 chars audio 8132054 bytes

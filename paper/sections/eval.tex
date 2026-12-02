@@ -1,0 +1,236 @@
+\section{Evaluation}
+\label{sec:eval}
+
+\paragraph{Setup.} One NVIDIA RTX PRO 6000 Blackwell Max-Q (96\,GB, driver
+610.43, CUDA~13.0) serves Qwen3-Omni-30B-A3B-Instruct with all three stages
+on the GPU, using vLLM~0.33.0 and vLLM-Omni \texttt{d64649c41} with the
+project's single-GPU stage configuration plus the batched codec graphs and
+fused sampling proposed in vLLM-Omni PR~9584. The Thinker's maximum context is set
+to 16{,}384 tokens: at the default 65{,}536 a single request needs \SI{6}{GiB}
+of KV, and the Thinker does not start below a 0.74 share. Each run sends a
+sequence of bursts to one server, \SI{10}{s} apart, of four kinds:
+\textbf{a}, long spoken answers (the same $\approx$7.4k-token prompt, 512
+tokens, text and audio), which load the Talker;
+\textbf{b}, a unique $\approx$7.5k-token prompt per request with a 64-token
+answer, which loads Thinker prefill;
+\textbf{t}, unique long prompts with 512-token text-only answers, which load
+the Thinker's KV; and \textbf{m}, a and b alternating. A phase is named by
+kind and concurrency (a64: 64 concurrent a-requests); a run executes a48 a64
+b32 b48 t32 t64 m64. A second workload (\S\ref{sec:e7}) uses distinct prompts,
+streaming and Poisson arrivals. Unless noted, every configuration ran three
+times per workload. We report \emph{burst wall time} (first request sent to
+last response) and latency percentiles.
+
+\paragraph{Baselines.} The static splits S1, S2 and S3 give the Thinker and
+Talker 0.75 and 0.15 (vLLM-Omni's single-GPU default), 0.72 and 0.18, and
+0.70 and 0.20; Code2Wav keeps 0.05. Plain static splits fail in two ways
+(\S\ref{sec:background}), and each has a static fix: \sys{}'s admission rule
+on the Talker (\S\ref{sec:admission}) removes preemption failures, and
+dropping and re-capturing Code2Wav's graphs once after startup removes about
+\SI{3}{GiB} of warmup cache. With both, the default split no longer crashes;
+we call it \textbf{S1*}. A static split can reassign only part of the freed
+memory: 0.72/0.20 with both fixes (shares sum to 0.97) survives but peaks
+within \SI{0.7}{GB} of the GPU's capacity, and 0.75/0.18 crashes in all three
+runs. No static split is best everywhere (\S\ref{sec:latency}), so we compare
+\sys{} with the \emph{best static split for each phase}, an oracle no single
+deployment reaches. \sys{} uses the same two fixes, starts at S1*'s KV sizes
+as bases (Thinker \SI{7.4}{GiB}, Talker \SI{5.9}{GiB}) and reserves virtual
+capacity for shares of 0.85/0.24.
+
+\subsection{Failures and crashes}
+
+\begin{table}[t]
+\centering\small
+\caption{Successful a-requests per run and runs in which the server crashed (out of memory) on the phase sequence; after ``/'': runs of the distinct-prompt workload. S1 and S2 partly ran an earlier sequence without t phases.}
+\label{tab:fail}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Configuration & a48 & a64 & Crashed \\
+\midrule
+S1 0.75/0.15 & 34/48 & 49--51/64 & 3 of 3 \\
+S2 0.72/0.18 & 48/48 & 50--51/64 & 2 of 3 \\
+S3 0.70/0.20 & 48/48 & 62/64 & 0 of 3 \\
+S3 + admission & 48/48 & 64/64 & 0 of 3/3 \\
+\quad + re-capture & 48/48 & 64/64 & 0 of 2/1 \\
+\quad + eager Code2Wav, 0.74/0.20 & 48/48 & 64/64 & 3 of 3 \\
+\quad + eager Code2Wav, 0.72/0.20 & 48/48 & 64/64 & 1 of 3 \\
+\quad + re-capture, 0.72/0.20 & 48/48 & 64/64 & 0 of 3/3 \\
+\quad + re-capture, 0.75/0.18 & -- & -- & 3 of 3 \\
+S1* (S1 + admission + re-capture) & 48/48 & 64/64 & 0 of 3/4 \\
+\sys{} & 48/48 & 64/64 & 0 of 3/3 \\
+\quad with S3's bases & 48/48 & 64/64 & 0 of 3/4 \\
+\quad without admission\textsuperscript{a} & 48/48 & 64/64 & 0 of 2 \\
+\bottomrule
+\end{tabular}\\[1pt]
+{\scriptsize \textsuperscript{a}\,S3's bases, no startup re-capture. 4th distinct-prompt run: 0.5\,req/s Poisson only.}
+\end{table}
+
+Every a-request failure in Table~\ref{tab:fail} is a Talker preemption that
+could not be replayed; admission removes all of them. The crashes are
+out-of-memory errors in the first b phase after the long spoken answers
+(\S\ref{sec:background}). No stage budget covers Code2Wav's allocator
+cache, most of which vLLM-Omni's graph warmup leaves behind by running every
+shape eagerly before capturing it. Dropping and re-capturing the graphs once after startup
+leaves Code2Wav at \SI{2.2}{GiB} instead of \SI{5.3}{GiB}, and at most
+\SI{2.6}{GiB} through all phases; S1 then survives all seven runs. Eager
+Code2Wav saves only \SI{2}{GiB} (its cache grows to \SI{3.3}{GiB}); with
+PyTorch's expandable segments its graph pools take \SI{10}{GiB} during warmup
+and the server does not start.
+
+\subsection{Latency}
+\label{sec:latency}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[paper, ybar=0.8pt, width=\columnwidth, height=4.1cm, bar width=4.2pt,
+  symbolic x coords={a48,a64,b32,b48,t32,t64,m64}, xtick=data, x tick label style={font=\scriptsize, text=ink},
+  ymin=0.6, ymax=1.3, ytick={0.6,0.7,0.8,0.9,1,1.1,1.2,1.3}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+  ylabel={Wall time / best static}, enlarge x limits=0.07,
+  legend columns=3, legend style={at={(0.5,1.02)}, anchor=south, /tikz/every even column/.append style={column sep=5pt}}, legend image code/.code={\fill[#1] (0cm,-0.06cm) rectangle (0.22cm,0.1cm);},
+  error bars/y dir=both, error bars/y explicit, error bars/error bar style={ink2, line width=0.4pt}, error bars/error mark options={rotate=90, ink2, mark size=1pt}]
+\addplot[fill=gridc!60!ink2, draw=none] table[x=burst, y expr=\thisrow{static_s1rcp_wall}/\thisrow{best_static_wall}, y error plus expr=(\thisrow{static_s1rcp_wall_max}-\thisrow{static_s1rcp_wall})/\thisrow{best_static_wall}, y error minus expr=(\thisrow{static_s1rcp_wall}-\thisrow{static_s1rcp_wall_min})/\thisrow{best_static_wall}, col sep=comma] {data/e6_bursts.csv};
+\addplot[fill=cO150, draw=none] table[x=burst, y expr=\thisrow{static_rcp72_wall}/\thisrow{best_static_wall}, y error plus expr=(\thisrow{static_rcp72_wall_max}-\thisrow{static_rcp72_wall})/\thisrow{best_static_wall}, y error minus expr=(\thisrow{static_rcp72_wall}-\thisrow{static_rcp72_wall_min})/\thisrow{best_static_wall}, col sep=comma] {data/e6_bursts.csv};
+\addplot[fill=cB600, draw=none] table[x=burst, y expr=\thisrow{elastic_s1_wall}/\thisrow{best_static_wall}, y error plus expr=(\thisrow{elastic_s1_wall_max}-\thisrow{elastic_s1_wall})/\thisrow{best_static_wall}, y error minus expr=(\thisrow{elastic_s1_wall}-\thisrow{elastic_s1_wall_min})/\thisrow{best_static_wall}, col sep=comma] {data/e6_bursts.csv};
+\draw[ink, line width=0.6pt, dashed] (rel axis cs:0,0.5714) -- (rel axis cs:1,0.5714);
+\legend{{S1* (0.75/0.15)}, {0.72/0.20 + fixes}, \sys{}}
+\end{axis}
+\end{tikzpicture}
+\Description{Grouped bar chart of burst wall time relative to the best static split for each phase (dashed line at 1), for seven phases: S1*, the 0.72/0.20 split with both fixes, and Ebb, with min-max error bars. Each static split is at 1 on some phases and 1.1 to 1.2 on others; Ebb is near 1 on a48, b32, b48 and m64 and about 0.8 to 0.93 on a64, t32 and t64.}
+\caption{Burst wall time relative to the best static split for each phase (dashed line; S3 with admission is never best), mean and min--max of 3 runs.}
+\label{fig:e6}
+\end{figure}
+
+No static split is best for every phase (Fig.~\ref{fig:e6}): giving the
+Talker 0.20 makes spoken-answer bursts faster (a48 \SI{89}{s} instead of
+S1*'s 109) but text bursts slower (t64 109 instead of \SI{94}{s}), and on
+distinct prompts it delays the first audio (\S\ref{sec:e7}). \sys{} starts
+from the default split and follows the demand:
+\begin{itemize}
+\item \textbf{Long text answers.} The Thinker borrows the idle Talker's KV
+and Code2Wav's released graphs: t32 takes \SI{38}{s} and t64 \SI{78}{s},
+21\% and 17\% less than the best static split (S1*, 48 and \SI{94}{s}), with
+lower median and p90 latency.
+\item \textbf{Long spoken answers.} On a64 the Talker borrows from the idle
+Thinker (\SI{12}{GiB} of KV instead of S1*'s \SI{5.9}{GiB}) and the burst
+takes \SI{116}{s} instead of 125; on a48 \sys{} is within the best static
+split's run-to-run range (93 vs.\ 86--\SI{94}{s}). Running more requests at
+once makes the median spoken answer 6--\SI{9}{s} slower than under 0.72/0.20.
+\item \textbf{Unique long prompts and mixed bursts.} b32, b48 and m64 are
+within 3\% of the best static split. In m64 the Thinker is preempted 27--112
+times per run as its pool shrinks back, against none under S1*.
+\end{itemize}
+The bases decide where \sys{} starts: with S3's KV sizes as bases instead,
+a64 takes 99--\SI{111}{s} but b32 and b48 are 6--10\% slower than S1*,
+because the Thinker starts small.
+
+\subsection{Distinct prompts and continuous arrivals}
+\label{sec:e7}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Distinct prompts, streamed (3 runs each, 0 failures). Times in s; first audio (TTFA) and first token (TTFT) are p50 / p90.}
+\label{tab:e7}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Phase & Metric & S1* & 0.72/0.20 & \sys{} \\
+\midrule
+u48 & wall & 101--106 & 117--122 & 99--107 \\
+    & TTFA & 23.6 / 42.8 & 27.6 / 66.2 & 11.1 / 40.5 \\
+u64 & wall & 135--137 & 154--156 & 136--140 \\
+    & TTFA & 29.3 / 66.5 & 42.7 / 91.1 & 29.4 / 65.1 \\
+t64 & wall & 92--93 & 109--110 & 75--77 \\
+Poisson, spoken & TTFA & 1.0 / 2.7 & 1.7 / 11.5 & 1.0 / 2.1 \\
+Poisson, short & TTFT & 0.9 / 2.5 & 1.7 / 11.7 & 0.9 / 1.6 \\
+Poisson, text & TTFT & 0.9 / 1.9 & 1.0 / 8.1 & 0.9 / 1.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The a-phases send one prompt to every request, so the Thinker's prefix cache
+serves most of the prefill. The second workload streams responses and gives
+each spoken answer (u) a distinct prompt of 2.5k--7.4k tokens and one of
+three questions; bursts u48 and u64 are followed by t64 and then
+\SI{300}{s} of Poisson arrivals at 0.4 requests/s (40\% u, 30\% t, 30\%
+b). No configuration fails a request or preempts the Talker.
+
+Here the Thinker is under pressure: under S3 its KV pool averages
+66--81\% while the Talker never exceeds 32\%, and under continuous load the
+first audio arrives after \SI{14.4}{s} at the median (TTFA p90
+\SI{44.5}{s}). S1*, which favors the Thinker, is the best static split on
+this workload, and 0.72/0.20 is clearly worse (Table~\ref{tab:e7}). \sys{}
+finishes the u-bursts in the same time as S1*, halves u48's median
+first-audio time, takes 18\% less on t64, and has the shortest tails under
+Poisson arrivals. Its cost is Thinker recomputation: up to 62 preemptions per
+u-burst against 2--5 under S1*.
+
+\paragraph{Arrival rate.} We swept the Poisson rate from 0.1 to 0.5
+requests/s (same request sequence, Poisson phase alone, one run per rate;
+at 0.4 the Poisson phases above; below 0.4 only S3 with admission and \sys{}
+with S3's bases and no startup re-capture). At 0.1 and 0.2 both deliver the
+first audio in 0.5--\SI{0.6}{s} at the median, \sys{}'s end-to-end latency
+up to 8\% higher. S3 saturates
+between 0.3 and 0.4 requests/s: at 0.3 its TTFA p90 is \SI{3.1}{s}
+(\sys{}: 1.4), and the median request in the last quarter of the phase waits
+\SI{43}{s} for its first audio at 0.4 and \SI{73}{s} at 0.5. S1* and \sys{}
+(with S3's bases) keep up at 0.5 requests/s (TTFA 1.2 / 3.3 and
+1.1 / \SI{2.6}{s}).
+
+\subsection{Ablations}
+\label{sec:ablation}
+
+\paragraph{Admission.} Without admission, S3 loses 6 of 192 a64 requests
+across three runs; with it, none, at the cost of queueing (a64 113.3 vs.\
+\SI{129.0}{s}). Under \sys{} (S3's bases, no startup re-capture) two runs
+without admission lose nothing and a64 takes 107--\SI{113}{s} instead of
+117--123: the Talker borrows enough for all 64 requests. Admission guards the
+case where memory cannot be borrowed: an earlier policy, under which the
+Talker could not get its base back in time, lost 8 of 384 requests without it.
+
+\paragraph{Graph release, cancellation and squeeze.} Before the startup
+re-capture, releasing the idle graph pool (then \SI{4.4}{GiB}) cut t64 from
+91.0 to \SI{77.7}{s} but made m64 regress to 101--\SI{147}{s} through
+uncancelled drains; cancelling them and squeezing restored 97.9--\SI{102.9}{s}.
+An idle release now frees only \SI{1.5}{GiB}; we did not ablate it again.
+
+\paragraph{Sensitivity.} One run each of \sys{} without the startup
+re-capture, all without failures. With the GPU headroom at 2 or \SI{4}{GiB}
+instead of 3, phases differ from the default mean by at most 4\,s (b32 \SI{37}{s} at 4\,GiB,
+default 33--34; m64 104--105, default 98--103). The hunger threshold matters
+more: at 75\% a64 is faster (114 vs.\ 117--\SI{123}{s}) and at 95\% m64
+slows to \SI{119}{s}; at both, the Thinker is preempted 171--174 times in
+m64 instead of 39--76.
+
+\paragraph{Admission upstream.}
+\label{sec:eval-admission}
+Ported to vLLM-Omni main (\texttt{0781f0f9a}) for every
+\texttt{recompute\_preemption: fail} stage, on the default split, admission
+turns 34/48 and 50/64 successful spoken answers into 48/48 and 64/64 (bursts
+take 108.9 instead of 83.1 and 129.2 instead of \SI{117.5}{s}, one pair of
+runs; in three earlier pairs the unmodified a48 burst took 82--\SI{101}{s}).
+
+\subsection{Mechanism costs}
+\label{sec:costs}
+
+Mapping \SI{1}{GiB} on the RTX PRO 6000 takes about \SI{2}{ms} with
+\SI{32}{MiB} handles and \SI{16}{ms} with \SI{2}{MiB} handles; repeated
+mapping slows a concurrent bandwidth-bound kernel by 1.7--13.8\% (20--47\%
+on the GB10). With \sys{}'s \SI{8}{MiB} chunks,
+growing a stage by \SI{1}{GiB} took a median of 14--\SI{24}{ms} in serving
+(9--\SI{156}{ms}).
+
+\paragraph{Reclaim waits.} We count how long a stage's published demand
+stays non-zero. A Talker demand stands 3--13 times per run, for a median of
+0.3--\SI{1.9}{s} and at most \SI{26}{s}, while admission queues its
+requests. Thinker demands stand 2--\SI{5}{s} at the median and up to
+\SI{33}{s}; a squeeze drains in 0.07--\SI{4.0}{s}.
+
+\paragraph{Controller and graph costs.} In one run with tick timing (without
+the startup re-capture), a controller tick takes a median of 0.7--\SI{1.0}{ms}
+and \SI{14}{ms} at p99; the longest (up to \SI{0.98}{s}) are cache trims and
+graph re-capture. Ticks run between engine steps and take about 2.5\% of each
+process's time. A single spoken answer on an idle server takes 15\% longer
+per byte of audio than under S1* (3 runs each); ticks explain only part of
+this, and we have not isolated the rest. While its graphs are released Code2Wav decodes
+eagerly, which in one run each was not slower (median 8.68 vs.\ \SI{9.03}{s}
+with graphs for 32 concurrent spoken answers).

@@ -1,0 +1,7 @@
+# The defaults vllm-omni#9584 proposes: the default qwen3_omni_moe.yaml plus batched codec graphs and fused sampling only.
+base_config: /opt/vllm-omni/vllm_omni/deploy/qwen3_omni_moe.yaml
+connectors:
+  connector_of_shared_memory:
+    extra:
+      code_predictor_fused_sampling: true
+      codec_graph_batch_sizes: [2, 4]

@@ -1,0 +1,1 @@
+With `VLLM_USE_FLASHINFER_SAMPLER=0` it starts and outputs " Paris. …", 32 tokens in 66.7 ms. Cold cache: init 102.85 s (compile 9.65 s), two CUDA graph captures of 20 s and 38 s, memory 0.24 / 0.12 GiB; KV cache 4.38 GiB (41,008 tokens).

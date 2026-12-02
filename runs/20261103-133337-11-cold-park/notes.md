@@ -1,0 +1,1 @@
+TIER=cold LEVEL=2 (wake in steps), Qwen3-4B and Qwen3-8B-FP8 (weights 8.85 GiB, load 9.9 s). Awake / RSS → parked: e0 11712 / 2708 → 0 / 4095, e1 14094 / 3165 → 0 / 5598 MiB. 3 rounds of rotation, all output correct. Parking the previous one 0.432–0.630 s; restore e0 1.010–1.081 s, e1 2.065 s (first time) / 1.189–1.194 s; requests e0 0.219, e1 0.226 s.

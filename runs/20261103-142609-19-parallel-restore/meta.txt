@@ -1,0 +1,9 @@
+id: 20261103-142609-19-parallel-restore
+script: bench/scripts/19-parallel-restore.sh 
+env: TIER=cold 
+start: 2026-11-03T14:26:09+08:00
+repo: eebf583 main (src dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T14:27:17+08:00
+exit: 0

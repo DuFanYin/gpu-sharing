@@ -1,0 +1,30 @@
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\paragraph{Scope.} We evaluated one GPU and one model family on synthetic
+phases; burst times vary by up to 18\% between runs (a64 under S3:
+116--\SI{137}{s}), so we report ranges. The best static split per phase
+is chosen among three splits that survive.
+We used no production traces, other pipelines with non-replayable stages,
+or a smaller GPU. The admission and
+sensitivity ablations and the rate sweep below 0.4 requests/s ran \sys{}
+without the startup re-capture.
+
+\paragraph{When a static split suffices.} Most of the fragility we first
+attributed to static splits came from preemption failures and the warmup
+cache, which static fixes remove. What remains for elasticity is demand that
+moves between stages: a deployment with a steady, known mix can tune a static
+split for it, while one whose mix shifts would need a different split per
+phase, which \sys{} approximates from the default.
+
+\paragraph{Other limits.} Admission is a heuristic: a request that grows more
+than any before it can still be preempted, and stages that can bound output
+length would allow a hard guarantee. On the GB10, elasticity should act per
+phase.
+
+\section{Conclusion}
+
+Admission control and a one-time graph re-capture make a static split of an
+omni-modal pipeline survive; \sys{} also
+follows the demand and, from the default split, matches or beats the best
+static split for each phase.

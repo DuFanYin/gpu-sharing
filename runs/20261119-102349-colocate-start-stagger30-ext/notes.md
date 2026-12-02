@@ -1,0 +1,1 @@
+B 30 s later. Extensible KV: B's snapshot is taken while A has blocks temporarily mapped for warmup (init_free 73.48); A then frees them and grows, B non_kv 5.66 GiB, and the post-warmup measurement fails; A KV 14.62 GiB.

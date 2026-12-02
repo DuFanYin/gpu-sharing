@@ -1,0 +1,12 @@
+id: 20261105-133032-20-colocation-light-split-r1
+script: bench/scripts/20-colocation.sh 
+env: ARM=split KV_BYTES=8g LABEL=light-split-r1 MEAS_0=512 256 4 160 MEAS_1=512 256 4 160 MODELS=Qwen/Qwen3-4B Qwen/Qwen3-1.7B 
+start: 2026-11-05T13:30:32+08:00
+repo: e3bef54 main
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-05T13:32:59+08:00
+exit: 0

@@ -1,0 +1,1 @@
+`POOL=10g`. No WARN/ERROR; B came up normally. `nixie status`: after B, Device 0 82.40 GiB (managed processes about 9.35 GiB), SHM 2.88 GiB; at the end 83.28 GiB (about 10.23 GiB, slightly over 10 GiB), SHM 2.00 GiB. All 14 requests correct. Times: requests after switching engines 0.337–0.403 s; back-to-back requests to the same engine 0.064 s; the first request 0.173 s.

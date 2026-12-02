@@ -1,0 +1,10 @@
+id: 20261103-115423-04-switch-latency
+script: scripts/04-switch-latency.sh 
+env: MODEL=Qwen/Qwen3-4B 
+start: 2026-11-03T11:54:23+08:00
+repo: none (dirty)
+nixie: eebf583 ours (dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T11:57:14+08:00
+exit: 0

@@ -1,0 +1,1 @@
+TIER=cold (L2 + checkpoint, wake in steps), Qwen3-0.6B and 1.7B, with the script's wait fixed. Restore one after another: e0 0.395–0.438 s, e1 0.620–0.627 s, total 1.015–1.065 s; restore at the same time: total 0.835–1.023 s, of which e0 0.610–0.712 s, e1 0.832–1.020 s. After each round, requests to both engines were normal.

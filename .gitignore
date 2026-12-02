@@ -1,0 +1,14 @@
+# build outputs
+third_party/nixie/target/
+paper/*.pdf
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out
+__pycache__/
+.DS_Store
+cache/
+local/

@@ -1,0 +1,1 @@
+Plain vLLM, out-of-the-box config. The model loaded (1.12 GiB, 23.6 s), then EngineCore failed to start: the FlashInfer sampler's JIT compile could not find `ninja` (`FileNotFoundError: 'ninja'`), and the host has no nvcc either.

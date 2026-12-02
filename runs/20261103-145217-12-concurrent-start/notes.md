@@ -1,0 +1,1 @@
+main as is. START=seq KV=util UTIL=0.06, three Qwen3-0.6B started one after another: all ready (e0 42 s, the rest 24–26 s), each got 2.80–2.81 GiB of KV (23,040 tokens); free memory read at startup 21.25 / 15.72 / … GiB. Requests normal.

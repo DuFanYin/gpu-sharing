@@ -1,0 +1,182 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "seq",
+   "t": {
+    "load_done": 19.6,
+    "profile": 21.8,
+    "startup": 105.0,
+    "warm": 115.1,
+    "kv_tokens": 115.1,
+    "extended": 115.1,
+    "ready": 119.2
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.142441
+   ],
+   "profile": [
+    18.16
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.08,
+    0.46
+   ],
+   "warm": [
+    85.39,
+    0.07,
+    2.08,
+    2.08,
+    1.04,
+    2000.0,
+    17.58,
+    28.5
+   ],
+   "kv_tokens": [
+    128000.0
+   ],
+   "extended": [
+    2000.0,
+    17.58
+   ],
+   "ready": [],
+   "launch": 1.7,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "non_kv_used_gib": 8.84,
+   "proc_mib_ready": 27768.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "seq",
+   "t": {
+    "load_done": 143.0,
+    "profile": 146.2,
+    "startup": 225.5,
+    "warm": 228.6,
+    "kv_tokens": 228.6,
+    "extended": 228.6,
+    "ready": 229.6
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.869306
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    67.18,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.31
+   ],
+   "warm": [
+    64.82,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    192.0,
+    1.31,
+    5.7
+   ],
+   "kv_tokens": [
+    12288.0
+   ],
+   "extended": [
+    192.0,
+    1.31
+   ],
+   "ready": [],
+   "launch": 121.6,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 2.31,
+   "proc_mib_ready": 4418.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "c",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "seq",
+   "t": {
+    "load_done": 247.7,
+    "profile": 250.8,
+    "startup": 329.6,
+    "warm": 332.3,
+    "kv_tokens": 332.3,
+    "extended": 332.3,
+    "ready": 333.2
+   },
+   "errors": [],
+   "load_done": [
+    1.12,
+    2.716304
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    62.86,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    0.31
+   ],
+   "warm": [
+    60.5,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    192.0,
+    1.31,
+    5.7
+   ],
+   "kv_tokens": [
+    12288.0
+   ],
+   "extended": [
+    192.0,
+    1.31
+   ],
+   "ready": [],
+   "launch": 231.8,
+   "status": "ready",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 2.31,
+   "proc_mib_ready": 4418.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795054132.0992775,
+  "launch a": 1795054133.782209,
+  "ready a": 1795054251.6173155,
+  "launch b": 1795054253.689788,
+  "ready b": 1795054362.449633,
+  "launch c": 1795054363.940621,
+  "ready c": 1795054465.570931
+ },
+ "total_mib": 97887.0
+}

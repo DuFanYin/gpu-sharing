@@ -1,0 +1,1 @@
+Idle-machine control: 0.34 main `964e65d5d`, still very slow (48 concurrent not finished after 320.9 s). Stopped by hand (exit 143); the 48-concurrent line in the output (41 server errors, 7 preemptions) comes from stopping the service and is not valid.

@@ -1,0 +1,1 @@
+vllm-omni#10508 normal-load A/B (24 concurrent; in one service lifetime: burst-A → one long answer → burst-B), tight KV (Talker `num_gpu_blocks_override: 3700`), main side `2280fd690` (the merge commit of #11031): burst-A 24/24, 52.2 s (held/preempt log lines 0 / 0); long 1/1, 42.4 s (held/preempt 0 / 0); burst-B 24/24, 52.2 s (held/preempt 0 / 0). Cited in the PR description.

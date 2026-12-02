@@ -1,0 +1,1 @@
+Failed on the first restart, for the same reason as 114420-02: only `--kv-cache-memory-bytes 2g` was set, and the default `--gpu-memory-utilization 0.92` still does the startup check, which requires 87.41 GiB free; 21.25 GiB was actually free.

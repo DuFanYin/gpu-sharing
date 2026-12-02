@@ -1,0 +1,1 @@
+L1, Qwen3-0.6B (e0) and 1.7B (e1), KV 2g, util 0.15. Awake / asleep: e0 4986 / 1216 MiB, e1 7232 / 1328 MiB. 3 rounds of rotation, all output correct. Putting the previous engine to sleep: e1→sleep 0.097–0.105 s, e0→sleep 0.049–0.052 s; waking e0 0.055–0.063 s, e1 0.107–0.121 s; requests e0 0.064–0.065 s, e1 0.112–0.116 s.

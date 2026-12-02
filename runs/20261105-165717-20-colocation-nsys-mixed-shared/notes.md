@@ -1,0 +1,2 @@
+# Observations (2026-11-05)
+- mixed load (half the requests) + nsys, shared (default time slice). The two engines alternate by start time, segment length p50 about 2.1–2.3 ms. e0 (4B, prefill-heavy) has few kernels per segment (p50 11), including real long GEMMs (969 longer than 500 µs; some are real long kernels, some were swapped out). Throughput 263 / 1745 tok/s (nsys overhead and a different request count; rough look only).

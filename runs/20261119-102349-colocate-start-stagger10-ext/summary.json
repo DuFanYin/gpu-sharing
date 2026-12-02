@@ -1,0 +1,117 @@
+{
+ "rows": [
+  {
+   "name": "a",
+   "model": "Qwen/Qwen3-4B",
+   "util": 0.3,
+   "start": "0",
+   "t": {
+    "load_done": 17.0,
+    "profile": 20.1,
+    "startup": 104.8,
+    "warm": 107.7,
+    "kv_tokens": 107.7,
+    "extended": 107.7,
+    "ready": 108.6
+   },
+   "errors": [],
+   "load_done": [
+    7.56,
+    3.215245
+   ],
+   "profile": [
+    18.16
+   ],
+   "startup": [
+    94.3,
+    95.01,
+    0.3,
+    28.5,
+    8.27,
+    2.08,
+    -1.78
+   ],
+   "warm": [
+    82.45,
+    0.07,
+    2.08,
+    2.08,
+    1.04,
+    1664.0,
+    14.62,
+    28.5
+   ],
+   "kv_tokens": [
+    106496.0
+   ],
+   "extended": [
+    1664.0,
+    14.62
+   ],
+   "ready": [],
+   "launch": 0.3,
+   "status": "ready",
+   "budget_gib": 28.5,
+   "non_kv_used_gib": 11.78,
+   "proc_mib_ready": 24744.0,
+   "proc_mib_woken": null
+  },
+  {
+   "name": "b",
+   "model": "Qwen/Qwen3-0.6B",
+   "util": 0.06,
+   "start": "10",
+   "t": {
+    "load_done": 25.6,
+    "profile": 28.5,
+    "startup": 109.8,
+    "warm": 112.6
+   },
+   "errors": [
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cach",
+    "ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.06; increase it (with the extensible KV cach",
+    "RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+   ],
+   "load_done": [
+    1.12,
+    2.587928
+   ],
+   "profile": [
+    1.76
+   ],
+   "startup": [
+    84.96,
+    95.01,
+    0.06,
+    5.7,
+    1.89,
+    2.05,
+    15.0
+   ],
+   "warm": [
+    67.77,
+    0.05,
+    2.05,
+    2.05,
+    0.47,
+    0.0,
+    0.0,
+    5.7
+   ],
+   "launch": 10.2,
+   "status": "exit",
+   "budget_gib": 5.7,
+   "non_kv_used_gib": 17.14,
+   "proc_mib_ready": 0.0,
+   "proc_mib_woken": null
+  }
+ ],
+ "events": {
+  "t0": 1795055032.6277347,
+  "launch a": 1795055032.890451,
+  "launch b": 1795055042.8518047,
+  "ready a": 1795055141.4604418,
+  "exit b": 1795055147.5931408
+ },
+ "total_mib": 97887.0
+}

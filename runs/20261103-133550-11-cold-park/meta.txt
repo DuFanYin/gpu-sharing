@@ -1,0 +1,9 @@
+id: 20261103-133550-11-cold-park
+script: bench/scripts/11-cold-park.sh 
+env: MODELS=Qwen/Qwen3-4B Qwen/Qwen3-8B-FP8 TIER=warm 
+start: 2026-11-03T13:35:50+08:00
+repo: eebf583 main (src dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 74803 MiB, 97887 MiB
+end: 2026-11-03T13:37:06+08:00
+exit: 0

@@ -1,0 +1,1 @@
+Idle-machine control: 0.33 (omni-dev:v0.33.0) + main `0781f0f9a`: 48 concurrent 87.2 s, 34 ok / 14 failed on preemption; 64 concurrent 121.7 s, 50 / 14. Matches the 0.33 numbers of 11-17, so the slowness on 11-23 was not a busy machine. exit=1 is only the last grep.

@@ -1,0 +1,1 @@
+Baseline: started one after another, extensible KV. KV A 17.58, B / C 1.31 GiB; process memory 27.12 / 4.31 / 4.31 GiB, all within their shares (28.50 / 5.70). A's timeline: loaded at 20 s, profiling 22 s, post-warmup measurement + KV growth 115 s, ready 119 s; the 0.6B models are ready at about 108 s.

@@ -1,0 +1,1 @@
+Engine B (0.6B) failed to start: with A (1.7B) awake, about 14 GB was free, and B's `--gpu-memory-utilization 0.15` requires 14.25 GiB free, so the startup check failed. No interference data measured.

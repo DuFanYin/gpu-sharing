@@ -1,0 +1,1 @@
+TIER=warm control (sleep L1 only), otherwise same as 130011. Parked memory / RSS: e0 1216 / 5640, e1 1328 / 8378, e2 1408 / 14090 MiB (awake RSS about 2.64–2.71 GB). 3 rounds of rotation, all output correct. Parking the previous one: e0 0.048–0.050, e1 0.098–0.104, e2 0.195–0.196 s (by the engine being parked); restore e0 0.055–0.062, e1 0.105–0.114, e2 0.218–0.256 s.

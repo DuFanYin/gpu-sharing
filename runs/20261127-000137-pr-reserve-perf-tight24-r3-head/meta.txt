@@ -1,0 +1,12 @@
+id: 20261127-000137-pr-reserve-perf-tight24-r3-head
+script: bench/scripts/pr-reserve-perf.sh 
+env: LABEL=tight24-r3-head SRC=<src>/vllm-omni-wt/perf-head-bdaff518 
+start: 2026-11-27T00:01:37+08:00
+repo: 6db0327 main (script dirty)
+vllm: 0.33.0 torch 2.14.0+cu130
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 21804 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 46669 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, 2 MiB, 97887 MiB
+end: 2026-11-27T00:09:51+08:00
+exit: 0

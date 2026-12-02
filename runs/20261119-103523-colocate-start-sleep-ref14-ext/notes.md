@@ -1,0 +1,1 @@
+After A (sleep mode) is ready, B starts; at B start +14 s (t=132.1) A goes to sleep level 1. Extensible KV: B gets AssertionError at profiling: Initial free memory 67.24 GiB, current free memory 91.06 GiB (#56830). A wakes normally.

@@ -1,0 +1,65 @@
+#!/usr/bin/env bash
+# Matrix for 20-colocation: placement × load × repeat; one record per cell (each with its own run directory).
+# Each repeat rotates the placement order, so time / temperature drift does not favor one group. Stops if the machine is not clean.
+# Usage: MODELS="…" REPEATS=3 [ARMS="split shared mps"] bench/matrix-20 [load name …]   (default ARMS="solo split shared")
+# Placements: solo / split / shared, see 20-colocation.sh; plus same-GPU co-location in three MPS variants and more:
+#   mps    MPS, no cap           mps50  MPS, active thread 50% per engine
+#   mpssm  MPS static SM partitions 12 / 10 chunks (96 / 92 SM; this machine cannot split 11 / 11)
+#   ts1 / ts2 / ts3  no MPS, cross-process time slice set to SHORT / MEDIUM / LONG (needs sudo, see 20-colocation.sh; measured: no effect)
+#   sl<a>x<b>  no MPS, the two engines rewrite their time slices to a × 1024 µs and b × 1024 µs (LD_PRELOAD shim, no privileges needed),
+#              e.g. sl8x2 = 4B 8192 µs, 1.7B 2048 µs; sl2x2 = the same values as the default, only to confirm the shim itself has no effect
+# A placement name can take an execution-mode suffix (default = vLLM default: torch.compile + CUDA graph):
+#   _eager  --enforce-eager (neither torch.compile nor CUDA graph)
+#   _nog    -cc.cudagraph_mode=NONE (keeps torch.compile, drops only CUDA graph)
+#   e.g. ARMS="split_eager shared_eager mps_eager mps50_eager"
+# Other suffixes (placed last): _sen  attach the GPU steal-time sentinel; _w<watts>  power cap, e.g. mps_w250
+set -uo pipefail
+cd "$(dirname "$0")/.."   # project directory
+repo=$(git rev-parse --show-toplevel)
+export MODELS=${MODELS:-Qwen/Qwen3-4B Qwen/Qwen3-1.7B}
+export KV_BYTES=${KV_BYTES:-8g}
+repeats=${REPEATS:-3}
+
+# load: per engine "input output concurrency requests"; requests = concurrency × requests per concurrency slot
+declare -A L0 L1
+L0[light]="512 256 4 160";      L1[light]="512 256 4 160"        # both light (latency-sensitive)
+L0[saturated]="512 256 32 640"; L1[saturated]="512 256 32 640"   # both saturated (throughput-oriented)
+L0[mixed]="2048 64 16 960";     L1[mixed]="128 512 16 320"       # prefill-heavy paired with decode-heavy
+L0[pp]="2048 64 16 960";        L1[pp]="2048 64 16 960"          # both prefill-heavy (compute-bound, high power)
+L0[dd]="128 512 16 320";        L1[dd]="128 512 16 320"          # both decode-heavy (bandwidth-bound, low power)
+loads=("${@:-light saturated mixed}")
+read -r -a loads <<< "${loads[*]}"
+
+read -r -a all_arms <<< "${ARMS:-solo split shared}"
+arm_env() {  # placement name → env vars for 20-colocation.sh, one per line
+  case $1 in
+    *_eager) printf '%s\n' EXTRA=--enforce-eager; arm_env "${1%_eager}"; return ;;
+    *_nog)   printf '%s\n' EXTRA=-cc.cudagraph_mode=NONE; arm_env "${1%_nog}"; return ;;
+    *_sen)   printf '%s\n' SENTINEL=1; arm_env "${1%_sen}"; return ;;
+    *_w[0-9]*) printf '%s\n' "POWER_W=${1##*_w}"; arm_env "${1%_w*}"; return ;;
+    solo|split|shared) printf '%s\n' "ARM=$1" ;;
+    mps)   printf '%s\n' ARM=shared MPS=1 ;;
+    mps50) printf '%s\n' ARM=shared MPS=1 MPS_PCT_0=50 MPS_PCT_1=50 ;;
+    mpssm) printf '%s\n' ARM=shared MPS=1 "MPS_SM=12 10" ;;
+    ts1|ts2|ts3) printf '%s\n' ARM=shared "TIMESLICE=${1#ts}" ;;
+    sl[0-9]*x[0-9]*) local a=${1#sl}; printf '%s\n' ARM=shared "TS_0=$(( ${a%x*} * 1024 ))" "TS_1=$(( ${a#*x} * 1024 ))" ;;
+    *) echo "unknown placement $1" >&2; exit 2 ;;
+  esac
+}
+for rep in $(seq "$repeats"); do
+  # each repeat rotates the placement order by one, so time / temperature drift does not favor one group
+  k=$(( (rep - 1) % ${#all_arms[@]} ))
+  arms=("${all_arms[@]:$k}" "${all_arms[@]:0:$k}")
+  for load in "${loads[@]}"; do
+    for arm in "${arms[@]}"; do
+      if nvidia-smi --query-compute-apps=pid --format=csv,noheader | grep -q .; then
+        echo "machine not clean, stopping at rep=$rep load=$load arm=$arm"; nvidia-smi; exit 1
+      fi
+      echo "== rep $rep · $load · $arm · $(date +%H:%M:%S)"
+      mapfile -t envs < <(arm_env "$arm"); [ ${#envs[@]} -gt 0 ] || exit 2
+      env "${envs[@]}" LABEL="$load-$arm-r$rep" MEAS_0="${L0[$load]}" MEAS_1="${L1[$load]}" \
+        timeout 1800 "$repo/tools/record" bench/scripts/20-colocation.sh
+      sleep 10
+    done
+  done
+done

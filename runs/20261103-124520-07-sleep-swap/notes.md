@@ -1,0 +1,1 @@
+L2, otherwise same as 124424. Awake / asleep same as L1 (e0 4986 / 1216, e1 7232 / 1328 MiB). Sleep 0.016–0.023 s; wake plus `reload_weights`: e0 0.155–0.173 s, e1 0.327–0.376 s; requests same as L1. All output correct.

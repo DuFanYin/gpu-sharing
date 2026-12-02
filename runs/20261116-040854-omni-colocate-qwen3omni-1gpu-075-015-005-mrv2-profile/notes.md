@@ -1,0 +1,1 @@
+Direction C mitigation, the mrv2 profile (codec_graph_batch_sizes [2..16]): Code2Wav is at 9.4 GiB right after startup (the private pool of the multi-row graphs); 64 concurrent, two rounds, 64/64, 9.6–9.8 GiB, health 200.
